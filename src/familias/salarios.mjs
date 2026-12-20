@@ -16,7 +16,7 @@ import { fatorInflacao } from "../cesta/contas.mjs";
 import { montarCesta } from "../cesta/montar.mjs";
 import { casoBRCasa } from "../salarios/impostos_br.mjs";
 import { federalUSCasa, situacaoUS } from "../salarios/impostos_us.mjs";
-import { novaYork, minnesota, indiana, texas } from "../salarios/impostos_us_estados.mjs";
+import { novaYork, minnesota, indiana, texas, pennsylvania } from "../salarios/impostos_us_estados.mjs";
 import { casoCNCasa, LUGARES_CN, PRIVADAS_CN, PESO_PRIVADAS, salarioPonderado } from "../salarios/impostos_cn.mjs";
 import { tiposDeCasa, composicoes, lerEntrada } from "./cesta.mjs";
 
@@ -40,6 +40,8 @@ const ESTADO_US = {
   "US-POBRE": { conta: () => texas(), eitcEstadual: 0 },
   // Aluguel anual da cesta acima de US$ 3.000 em todos os tamanhos de imóvel, então a dedução fica no teto.
   "US-RURAL": { conta: (agi, sit, casa, _s, variante) => indiana(agi, sit, casa.filhos, variante === "aluguel" ? 3000 : 0), eitcEstadual: 0.10 },
+  // Butler County (tarefa 1.6.3): o chefe de família usa a tabela do perdão de quem não é casado.
+  "US-MEDALTA": { conta: (agi, sit, casa, salarios) => pennsylvania(agi, sit, casa.filhos, salarios), eitcEstadual: 0.10 },
 };
 
 // Linhas da cesta de um tipo que valem para o número de trabalhadores (sem `trabalhadores`, valem sempre).

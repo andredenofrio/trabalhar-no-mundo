@@ -13,7 +13,7 @@ import { readObjects, toCSV } from "../dlh/csv.mjs";
 import { fatorInflacao } from "../cesta/contas.mjs";
 import { casoBR, FONTES_BR } from "./impostos_br.mjs";
 import { federalUS, FONTES_US_FEDERAL } from "./impostos_us.mjs";
-import { novaYork, minnesota, indiana, texas } from "./impostos_us_estados.mjs";
+import { novaYork, minnesota, indiana, texas, pennsylvania } from "./impostos_us_estados.mjs";
 import { casoCN, LUGARES_CN, FONTES_CN, PRIVADAS_CN, PESO_PRIVADAS, salarioPonderado } from "./impostos_cn.mjs";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -31,6 +31,8 @@ const ESTADO_US = {
   "US-POBRE": { conta: () => texas(), fontes: ["us-tx-const-art8-24a"], eitcEstadual: 0 },
   // Aluguel anual da cesta acima de US$ 3.000 nos dois tamanhos de imóvel, então a dedução fica no teto.
   "US-RURAL": { conta: (agi, sit, filhos, _s, variante) => indiana(agi, sit, filhos, variante === "aluguel" ? 3000 : 0), fontes: ["us-in-dor-it40-2025", "us-in-dor-ct40-2025"], variantes: ["aluguel"], eitcEstadual: 0.10 },
+  // Butler County (tarefa 1.6.3): estado, imposto municipal de 1%, LST e seguro-desemprego; sem dedução de aluguel.
+  "US-MEDALTA": { conta: (agi, sit, filhos, salarios) => pennsylvania(agi, sit, filhos, salarios), fontes: ["us-pa-dor-pit", "us-pa-dor-pa40in-2025", "us-pa-dor-pa40sp-2025", "us-pa-dor-forgiveness", "us-pa-dor-wptc", "us-pa-dor-wptc-anuncio-2025", "us-butler-orcamento-2024", "us-butler-orcamento-2026", "us-pa-dced-lst", "us-pa-dced-retencao-faq", "us-pa-dli-uc-empregado"], eitcEstadual: 0.10 },
 };
 
 // Parte do trabalhador no plano de saúde do empregador, no ano (E7): sai antes do imposto (revisão 1.1.7, S10).
@@ -128,7 +130,8 @@ export function montar() {
         if (fp.aviso) faltas.push(`${l.lugar}: ${fp.aviso}`);
         const wPrivadas = pv.salarioAno / 12 * fp.fator;
         w = salarioPonderado({ naoPrivadas: wNaoPrivadas, privadas: wPrivadas, empregNaoPrivadas: 1 - PESO_PRIVADAS.valor, empregPrivadas: PESO_PRIVADAS.valor });
-        fontesPrivadas = [pv.fonte, ...PESO_PRIVADAS.fontes];
+        fontesPrivadas = [pv.fonte, ...(pv.fontesExtra || []), ...PESO_PRIVADAS.fontes];
+        if (pv.provisorio) faltas.push(`${l.lugar}: salário das privadas provisório (${pv.fonte}), sem o número da cidade`);
       }
       const h = horas("CN");
       const variantes = ["", ...(LUGARES_CN[l.lugar].aluguelMes != null ? ["aluguel"] : [])];

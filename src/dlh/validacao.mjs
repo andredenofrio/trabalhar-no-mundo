@@ -41,6 +41,7 @@ export const MAPA = {
   "us-mit-hennepin": { tipo: "familia", diverge: "mit", nota: "MIT Living Wage: renda antes de impostos" },
   "us-mit-jefferson": { tipo: "familia", diverge: "mit", nota: "MIT Living Wage: renda antes de impostos" },
   "us-mit-fountain": { tipo: "familia", diverge: "mit", nota: "MIT Living Wage: renda antes de impostos" },
+  "us-butler-mit": { tipo: "familia", diverge: "mit", nota: "MIT Living Wage: renda antes de impostos" },
 };
 
 const dois = (x) => x.toFixed(2);

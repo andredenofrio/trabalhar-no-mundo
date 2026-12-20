@@ -7,7 +7,7 @@
 import collections, csv, glob, os, statistics, sys
 
 sys.stdout.reconfigure(encoding="utf-8")
-LUGARES = {"355030": "BR-SP", "351040": "BR-MED", "310620": "BR-RICO", "130190": "BR-POBRE", "260220": "BR-RURAL"}
+LUGARES = {"355030": "BR-SP", "351040": "BR-MED", "310620": "BR-RICO", "130190": "BR-POBRE", "260220": "BR-RURAL", "421190": "BR-MEDALTA"}
 # Tipo de vínculo com carteira: CLT urbano e rural, por prazo indeterminado (10, 15, 20, 25) e determinado
 # (60, 65, 70, 75), temporário da Lei 6.019 (50), aprendiz (55) e prazo determinado da Lei 9.601 (90).
 # Estatutários (30, 31, 35) entram desde a E83. Ficam fora avulsos (40), diretores (80) e contratos temporários de

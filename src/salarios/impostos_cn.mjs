@@ -34,6 +34,11 @@ export const LUGARES_CN = {
   // 郯城县: previdência pela regra nacional; saúde de Linyi; base de Shandong; fundo de Linyi (nove condados).
   "CN-RURAL": { previdencia: 0.08, saude: 0.02, desemprego: 0.003, base: [4504, 22518], baseFundo: [1820, 24420], aluguelMes: null,
     fontes: ["cn-gov-guofa-2005-38", "cn-ly-yibao", "cn-sd-shiye-2024", "cn-sd-base2025", "cn-ly-gjj-2025"] },
+  // 丽水 (tarefa 1.6.3): alíquotas e base da seguridade de Zhejiang, saúde de 丽水, fundo de 丽水 (07/2025 a 06/2026).
+  // Aluguel: pela regra seria 800 (市辖区 com menos de 1 milhão de registrados: 莲都区 tem 430.561), mas falta a fonte
+  // de que 莲都区 é o único distrito; sem efeito hoje, porque a cesta de 丽水 não tem o caminho do aluguel.
+  "CN-MEDALTA": { previdencia: 0.08, saude: 0.02, desemprego: 0.005, base: [4986, 25299], baseFundo: [2010, 36405], aluguelMes: null,
+    fontes: ["cn-zj-base2025-jiedu", "cn-lishui-yibao-banfa-2017", "cn-zj-shiye-2024", "cn-zj-base2025", "cn-lishui-gjj-jishu-2025"] },
 };
 // E75: peso das unidades privadas no emprego urbano. Nenhum nível publica o número de empregados das privadas
 // desde 2020; o peso sai de Shandong, a província com os três números oficiais do mesmo ano (2024): o salário
@@ -48,6 +53,10 @@ export const PRIVADAS_CN = {
   "CN-POBRE": { salarioAno: 51724, periodo: "2025", fonte: "cn-hb-tjj-gongzi-2025" },
   // E76 e E79: no rural, o salário do inventário já é o das privadas de 临沂, levado a 2025.
   "CN-RURAL": { soPrivadas: true, fontes: ["cn-sd-tjj-gongzi-2025"] },
+  // 丽水 não publica o salário das privadas fora do anuário, que recusou o acesso: provisório, o das privadas de
+  // Zhejiang em 2025, que inclui Hangzhou (95.545) e deve ficar acima do de 丽水. `fontesExtra`: o boletim de 2024 de
+  // Zhejiang, que dá o crescimento das não privadas de 丽水 até 2025 (E79, no inventário).
+  "CN-MEDALTA": { salarioAno: 80384, periodo: "2025", fonte: "cn-zj-pjgz-2025", fontesExtra: ["cn-zj-pjgz-2024"], provisorio: true },
 };
 // E75: salário médio da cidade pelas unidades não privadas e privadas, ponderado pelo número de empregados de
 // cada uma (anuário da cidade, da província ou do país). Os dois salários já vêm no mesmo ano (corrigidos antes).

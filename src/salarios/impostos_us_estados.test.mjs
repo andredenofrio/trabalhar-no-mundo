@@ -2,7 +2,7 @@
 // US$ 77.768 em Minnesota). Família de referência: filhos de 2 e 8 anos.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { novaYork, minnesota, texas, indiana } from "./impostos_us_estados.mjs";
+import { novaYork, minnesota, texas, indiana, pennsylvania, perdaoPA } from "./impostos_us_estados.mjs";
 
 const perto = (a, b, tol = 0.02) => assert.ok(Math.abs(a - b) <= tol, `${a} não está perto de ${b}`);
 const w = 77148;
@@ -66,4 +66,36 @@ test("Indiana: estado 3% e Fountain County 2,1% sobre a renda menos as isençõe
 
 test("Indiana, caminho do aluguel: a dedução de até US$ 3.000 sai da mesma base", () => {
   perto(indiana(50823, "casal", 2, 3000).imposto, 0.051 * 40823);
+});
+
+test("Pensilvânia: perdão pelas tabelas 1 e 2 do Schedule SP de 2025", () => {
+  assert.equal(perdaoPA(6500, "solteiro", 0), 1);
+  assert.equal(perdaoPA(8750, "solteiro", 0), 0.1); // último degrau da tabela 1, sem filhos
+  assert.equal(perdaoPA(8751, "solteiro", 0), 0);
+  assert.equal(perdaoPA(27750, "chefe", 2), 0.1); // "single-parent, two-child family with income of up to $27,750"
+  assert.equal(perdaoPA(32000, "casal", 2), 1);
+  assert.equal(perdaoPA(32001, "casal", 2), 0.9);
+  assert.equal(perdaoPA(34250, "casal", 2), 0.1); // "a family of four ... can earn up to $34,250"
+  assert.equal(perdaoPA(34251, "casal", 2), 0);
+  assert.equal(perdaoPA(53250, "casal", 4), 0.1); // último degrau da tabela 2, 4 filhos
+});
+
+test("Pensilvânia, solteiro: 3,07% e 1% sobre o salário menos o plano, US$ 52 e 0,07% do bruto", () => {
+  const r = pennsylvania(72487 - 1923, "solteiro", 0, [72487]);
+  // base 70.564: estado 2.166,31; município 705,64; LST 52; seguro-desemprego 50,74
+  perto(r.imposto, 2166.3148 + 705.64 + 52);
+  perto(r.contribuicoes, 50.7409);
+  perto(r.transferencia, 0);
+});
+
+test("Pensilvânia, casal com 2 filhos e renda baixa: perdão de 100%, mas o imposto municipal fica", () => {
+  const r = pennsylvania(30000 - 7115, "casal", 2, [30000]);
+  perto(r.imposto, 228.85 + 52);
+  perto(r.contribuicoes, 21);
+});
+
+test("Pensilvânia: a renda de elegibilidade é o bruto (o plano volta), e a LST só acima de US$ 12.000", () => {
+  // bruto 32.999 > 32.000 + 750: 4 degraus, perdão de 60%; base 25.885; só o primeiro salário paga a LST
+  const r = pennsylvania(33000 - 7115, "casal", 2, [21000, 12000 - 1]);
+  perto(r.imposto, 0.0307 * 25885 * 0.4 + 258.85 + 52, 0.03);
 });

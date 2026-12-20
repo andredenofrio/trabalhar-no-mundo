@@ -137,3 +137,31 @@ export function indiana(agi, situacao, filhos, deducaoAluguel = 0) {
 export function texas() {
   return { imposto: 0, contribuicoes: 0, transferencia: 0 };
 }
+
+// ---------- Pensilvânia (Butler County, tarefa 1.6.3) [us-pa-dor-pit; us-pa-dor-pa40in-2025; us-pa-dor-pa40sp-2025;
+// us-pa-dor-forgiveness; us-butler-orcamento-2024; us-butler-orcamento-2026; us-pa-dced-lst; us-pa-dced-retencao-faq;
+// us-pa-dli-uc-empregado]. Regras e trechos em src/salarios/insumos/novos_lugares_2025.md, seção 1.
+// Estado: 3,07% sobre o salário menos a parte do trabalhador no plano de saúde do artigo 125, sem dedução padrão nem
+// isenção por pessoa. Perdão para renda baixa (Schedule SP): 100% do imposto até 6.500 (não casado, também o chefe de
+// família) ou 13.000 (casados) mais 9.500 por filho, de renda de elegibilidade; cada US$ 250 acima tira 10 pontos.
+// A renda de elegibilidade soma de volta o prêmio do plano que saiu da base, então é o salário bruto da casa.
+// Município: imposto sobre o salário (EIT) de 1%, o da sede do condado, sobre a mesma base do estado (suposição, a confirmar:
+// que o plano de saúde do artigo 125 também sai da base local; no máximo US$ 71 por ano); taxa de serviços locais (LST) de US$ 52 por trabalhador que ganha
+// US$ 12.000 ou mais no ano. Seguro-desemprego do empregado: 0,07% do salário bruto, sem teto. O imposto por cabeça
+// de US$ 10 da cidade de Butler fica de fora: não é sobre o salário e só vale para quem mora na cidade.
+// O crédito estadual sobre o EITC (Working Pennsylvanians Tax Credit, 10% do federal) entra no líquido em salarios.mjs.
+export function perdaoPA(elegibilidade, situacao, filhos) {
+  const limite = (situacao === "casal" ? 13000 : 6500) + 9500 * filhos;
+  if (elegibilidade <= limite) return 1;
+  const faixas = Math.ceil((elegibilidade - limite) / 250);
+  return Math.max(0, (10 - faixas) / 10);
+}
+export function pennsylvania(agi, situacao, filhos, salarios) {
+  if (!["solteiro", "casal", "chefe"].includes(situacao)) throw new Error(`Pensilvânia: situação ${situacao}`);
+  const bruto = salarios.reduce((s, x) => s + x, 0);
+  const base = Math.max(0, agi);
+  const estadual = 0.0307 * base * (1 - perdaoPA(bruto, situacao, filhos));
+  const eit = 0.01 * base;
+  const lst = 52 * salarios.filter((x) => x >= 12000).length;
+  return { imposto: estadual + eit + lst, contribuicoes: 0.0007 * bruto, transferencia: 0 };
+}
