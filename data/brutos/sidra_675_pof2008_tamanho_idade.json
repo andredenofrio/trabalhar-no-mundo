@@ -1,0 +1,62 @@
+[
+  {
+    "NC": "Nível Territorial (Código)",
+    "NN": "Nível Territorial",
+    "MC": "Unidade de Medida (Código)",
+    "MN": "Unidade de Medida",
+    "V": "Valor",
+    "D1C": "Brasil (Código)",
+    "D1N": "Brasil",
+    "D2C": "Variável (Código)",
+    "D2N": "Variável",
+    "D3C": "Ano (Código)",
+    "D3N": "Ano",
+    "D4C": "Grupos de idade da pessoa de referência da família (Código)",
+    "D4N": "Grupos de idade da pessoa de referência da família"
+  },
+  {
+    "NC": "1",
+    "NN": "Brasil",
+    "MC": "45",
+    "MN": "Pessoas",
+    "V": "3.30",
+    "D1C": "1",
+    "D1N": "Brasil",
+    "D2C": "170",
+    "D2N": "Tamanho médio das famílias",
+    "D3C": "2008",
+    "D3N": "2008",
+    "D4C": "111434",
+    "D4N": "Total"
+  },
+  {
+    "NC": "1",
+    "NN": "Brasil",
+    "MC": "45",
+    "MN": "Pessoas",
+    "V": "3.57",
+    "D1C": "1",
+    "D1N": "Brasil",
+    "D2C": "170",
+    "D2N": "Tamanho médio das famílias",
+    "D3C": "2008",
+    "D3N": "2008",
+    "D4C": "111437",
+    "D4N": "De 30 a 39 anos"
+  },
+  {
+    "NC": "1",
+    "NN": "Brasil",
+    "MC": "45",
+    "MN": "Pessoas",
+    "V": "3.68",
+    "D1C": "1",
+    "D1N": "Brasil",
+    "D2C": "170",
+    "D2N": "Tamanho médio das famílias",
+    "D3C": "2008",
+    "D3N": "2008",
+    "D4C": "111438",
+    "D4N": "De 40 a 49 anos"
+  }
+]

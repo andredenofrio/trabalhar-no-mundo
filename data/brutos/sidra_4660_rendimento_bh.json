@@ -1,0 +1,54 @@
+[
+  {
+    "NC": "Nível Territorial (Código)",
+    "NN": "Nível Territorial",
+    "MC": "Unidade de Medida (Código)",
+    "MN": "Unidade de Medida",
+    "V": "Valor",
+    "D1C": "Município (Código)",
+    "D1N": "Município",
+    "D2C": "Variável (Código)",
+    "D2N": "Variável",
+    "D3C": "Ano (Código)",
+    "D3N": "Ano"
+  },
+  {
+    "NC": "6",
+    "NN": "Município",
+    "MC": "38",
+    "MN": "Reais",
+    "V": "5072",
+    "D1C": "3106200",
+    "D1N": "Belo Horizonte (MG)",
+    "D2C": "5929",
+    "D2N": "Rendimento médio mensal nominal das pessoas de 14 anos ou mais de idade ocupadas na semana de referência com rendimento de trabalho, habitualmente recebido em todos os trabalhos",
+    "D3C": "2025",
+    "D3N": "2025"
+  },
+  {
+    "NC": "6",
+    "NN": "Município",
+    "MC": "2",
+    "MN": "%",
+    "V": "6.5",
+    "D1C": "3106200",
+    "D1N": "Belo Horizonte (MG)",
+    "D2C": "5937",
+    "D2N": "Coeficiente de variação - Rendimento médio mensal nominal das pessoas de 14 anos ou mais de idade ocupadas na semana de referência com rendimento de trabalho, habitualmente recebido em todos os trabalhos",
+    "D3C": "2025",
+    "D3N": "2025"
+  },
+  {
+    "NC": "6",
+    "NN": "Município",
+    "MC": "38",
+    "MN": "Reais",
+    "V": "5079",
+    "D1C": "3106200",
+    "D1N": "Belo Horizonte (MG)",
+    "D2C": "5933",
+    "D2N": "Rendimento médio mensal real das pessoas de 14 anos ou mais de idade ocupadas na semana de referência com rendimento de trabalho, habitualmente recebido em todos os trabalhos",
+    "D3C": "2025",
+    "D3N": "2025"
+  }
+]

@@ -1,0 +1,1794 @@
+fonte_id,lugar_da_fonte,como_se_sabe
+br-ibge-pnadc-4660,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-pnadc-10369,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-censo-10289,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-cempre-9509,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-pof-6715,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-censo2022-t10295,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-dieese-cesta,BR-SP,"título: DIEESE, São Paulo"
+br-cepea-icb,outro:Piracicaba,título: ICB de Piracicaba
+br-fipezap,BR-SP;BR-RICO;outro:Campinas;outro:Manaus;outro:Recife;outro:Jaboatão dos Guararapes,"índice FipeZAP de dezenas de cidades: entre elas São Paulo, Belo Horizonte, Campinas, Manaus, Recife e Jaboatão dos Guararapes; Capivari, Itacoatiara e Bom Jardim não estão"
+br-bcb-20774,nacional,"instituição: Banco Central, série nacional"
+br-bcb-20773,nacional,"instituição: Banco Central, série nacional"
+br-bcb-20772,nacional,"instituição: Banco Central, série nacional"
+br-bcb-20913,nacional,"instituição: Banco Central, série nacional"
+br-bcb-20912,nacional,"instituição: Banco Central, série nacional"
+br-caixa-cota,nacional,"CAIXA, política federal de crédito"
+br-planalto-lei7418,nacional,norma federal (Planalto)
+br-pmsp-portaria31,BR-SP,instituição: Prefeitura de São Paulo
+br-capivari-tarifa2023,BR-MED,instituição: Prefeitura de Capivari
+br-portalcapivari-tarifa,BR-MED,título: tarifa de Capivari
+br-anp-lpc,nacional,"ANP, série por município de todo o país"
+br-aneel-enelsp,BR-SP,"título: Eletropaulo (Enel SP), área de São Paulo capital"
+br-aneel-cpflpaulista,BR-MED,"título: CPFL-Paulista, distribuidora de Capivari"
+br-bidsfactory-saae,BR-MED,título: SAAE de Capivari
+br-semil-anuario,BR-SP;BR-MED,título: Anuário por municípios do Estado de SP
+br-sabesp-comunicado-0126,BR-SP,instituição: Sabesp (capital; Capivari é atendida pelo SAAE)
+br-arsesp-1749,BR-SP,"instituição: Arsesp, tarifa da Sabesp"
+br-arespcj-611,BR-MED,título: SAAE de Capivari
+br-anatel-buscaofertas,nacional,Busca Ofertas da Anatel: plataforma com as ofertas registradas pelas operadoras em cada município do país (por_que da fonte); o título cita as duas cidades da primeira consulta
+br-planalto-d12342,nacional,norma federal (Planalto)
+br-alesp-piso,BR-SP;BR-MED,"instituição: Alesp, piso paulista (estado de SP)"
+br-dou-portaria6-2025,nacional,portaria interministerial federal
+br-rfb-irpf-2025,nacional,Receita Federal
+br-planalto-lei14601,nacional,"dado do país inteiro: Presidência da República — Lei nº 14.601/2023 (Programa Bolsa Família), arts. 5º a 7º"
+br-glwc-nonmetro-sp,BR-MED,"título: non-metropolitan, estado de SP (exclui a região metropolitana da capital)"
+br-jornalusp-salariodigno,nacional,"título: Projeto Salário Digno Brasil, estimativas do país"
+br-melhorescola-creche,BR-SP;BR-MED,por_que da fonte: valor médio para o estado de São Paulo
+us-acs-b20018,nacional,"link: Census, ACS 1 ano, tabela com todas as geografias do país"
+us-acs-b25031,nacional,"link: Census, ACS 1 ano, tabela com todas as geografias do país"
+us-acs-b25077,nacional,"link: Census, ACS 1 ano, tabela com todas as geografias do país"
+us-census-acs2024-b19301,nacional,"link: Census, ACS 5 anos, tabela com todas as geografias do país"
+us-hud-fmr-ny,US-NY,"título: HUD Metro FMR Area de New York, NY"
+us-hud-fmr-fw,US-MED,"título: HUD Metro FMR Area de Fort Worth-Arlington, TX"
+us-mit-ny,US-NY,"link/título: MIT, metro 35620 (New York-Newark-Jersey City)"
+us-mit-tarrant,US-MED,"título: MIT, Tarrant County, Texas"
+us-mit-metodo,nacional,"título: página de método da calculadora MIT, sem recorte de lugar"
+us-usda-tfp,nacional,"instituição: USDA, custo do Thrifty Food Plan nacional"
+us-zillow-metro-1q,nacional,"título: Zillow, todas as regiões metropolitanas do país"
+us-zillow-metro-2q,nacional,"título: Zillow, todas as regiões metropolitanas do país"
+us-zillow-condado-1q,nacional,"título: Zillow, todos os condados do país"
+us-zillow-condado-2q,nacional,"título: Zillow, todos os condados do país"
+us-freddiemac-pmms,nacional,"instituição: Freddie Mac, pesquisa semanal nacional de hipoteca"
+us-freddiemac-sobre,nacional,"instituição: Freddie Mac, critérios da pesquisa nacional"
+us-meps-ic-ny2025,US-NY,"título: MEPS-IC, estado de Nova York"
+us-meps-ic-tx2025,US-MED;US-POBRE,"título: MEPS-IC, estado do Texas"
+us-nrf-volta-aulas2025,nacional,"instituição: NRF, pesquisa de compradores dos EUA"
+us-nycps-refeicoes,US-NY,"instituição: NYC Public Schools, cidade de Nova York"
+us-krld-fwisd-refeicoes,US-MED,"título: Fort Worth ISD, Fort Worth"
+us-nyc-acs-fs023,US-NY,"instituição: NYC Administration for Children's Services, cidade de Nova York"
+us-twc-creche2025,US-MED;US-POBRE,"instituição: Texas Workforce Commission, estado do Texas (tabelas por área)"
+us-ny1-tarifa-mta,US-NY,"título: MTA, metrô e ônibus de Nova York"
+us-trinity-tarifa,US-MED,"instituição: Trinity Metro, Fort Worth"
+us-bls-gasolina-ny,US-NY,"título: BLS, gasolina em New York-Newark-Jersey City"
+us-bls-gasolina-dfw,US-MED,"título: BLS, gasolina em Dallas-Fort Worth-Arlington (área inclui Tarrant)"
+us-irs-milhagem,nacional,"instituição: IRS, regra federal"
+us-eia-conta-luz2024,nacional,"título: EIA, tabela com todos os estados"
+us-nyc-tarifa-agua,US-NY,"instituição: NYC Water Board, cidade de Nova York"
+us-fw-tarifa-agua,US-MED,"instituição: City of Fort Worth, Water Department"
+us-bls-ce-ny,US-NY,"título: BLS, Consumer Expenditures na área metropolitana de Nova York"
+us-bls-ce-dfw,US-MED,"título: BLS, área metropolitana de Dallas (Dallas-Fort Worth-Arlington, que inclui Tarrant); conferir se a publicação inclui Fort Worth"
+us-bls-cps-horas,nacional,"título: BLS, CPS médias anuais do país"
+us-irs-fica,nacional,"instituição: IRS, regra federal"
+us-irs-eitc,nacional,dado do país inteiro: Internal Revenue Service (IRS) — Earned income and earned income tax credit (EITC) tables
+us-nydol-minimo,US-NY,"instituição: NY State Department of Labor, estado de NY"
+us-dol-minimo-estados,nacional,"instituição: Departamento do Trabalho dos EUA, tabela com todos os estados"
+cn-sh-tjgb-2025,CN-SH,instituição: 上海
+cn-sh-tjnj-2025-c0912,CN-SH,instituição: 上海
+cn-sh-tjnj-2025-c0223,CN-SH,instituição: 上海
+cn-sh-rsj-pjgz-2025,CN-SH,instituição: 上海
+cn-sh-rsj-zdgz-2025,CN-SH,instituição: 上海
+cn-sh-fgw-cailanzi-202512,CN-SH,instituição: 上海
+cn-sh-fgw-oil-20251222,CN-SH,instituição: 上海
+cn-sh-fgw-water-2021,CN-SH,instituição: 上海
+cn-sh-gov-en-utilities,CN-SH,instituição: 上海
+cn-sh-fgw-elec-2012,CN-SH,instituição: 上海
+cn-sh-gov-metro-2026,CN-SH,instituição: 上海
+cn-sh-zhongzhi-rent,CN-SH;outro:Beijing 北京;outro:Guangzhou 广州;outro:Shenzhen 深圳,"título: aluguel das cidades de primeira linha (一线城市), Xangai entre elas; as outras três são suposição pelo termo"
+cn-sh-house-2024,CN-SH,instituição: 上海
+cn-pbc-q4-2025,nacional,"instituição: 人民银行, relatório do país"
+cn-gov-gjj-2025,nacional,"instituição: 人民银行, norma central"
+cn-gov-shoufu-2024,nacional,"instituição: 人民银行 e 金融监管总局, norma central"
+cn-sh-pt-kg-2025,CN-SH,instituição: 上海
+cn-sh-pt-school-2025,CN-SH,instituição: 上海
+cn-glwc-shanghai,internacional,país da fonte: INT; Global Living Wage Coalition e Anker Research Institute
+cn-glwc-zhengzhou,internacional,país da fonte: INT; Global Living Wage Coalition e Anker Research Institute
+cn-nbs-2025,nacional,"instituição: 国家统计局, dado do país"
+cn-gov-40h,nacional,"instituição: 国务院, norma central (texto no site de Hunan)"
+cn-mca-dibao-2025q3,nacional,"dado do país inteiro: 民政部（via 网易, reportagem da 央视） — 前三季度全国共实施临时救助372万人次（coletiva do 民政部, 27/10/2025）"
+cn-sh-rsj-shebao,CN-SH,instituição: 上海
+cn-sh-ybj-2025,CN-SH,instituição: 上海
+cn-zz-tjgb-2025,CN-MED,instituição: 郑州
+cn-zz-tjnj-2024-0505,CN-MED,instituição: 郑州
+cn-zz-tjnj-2024-0202,CN-MED,instituição: 郑州
+cn-zz-tjnj-2024-0314,CN-MED,instituição: 郑州
+cn-zz-tjnj-2024-0602,CN-MED,instituição: 郑州
+cn-zz-fgw-jgjc-59,CN-MED,instituição: 郑州
+cn-zz-rsj-zdgz-2025,CN-MED,instituição: 郑州
+cn-zz-water-2016,CN-MED,instituição: 郑州
+cn-zz-water-qa,CN-MED,instituição: 郑州
+cn-zz-kg-2021,CN-MED,instituição: 郑州
+cn-zz-xz-lunch-2020,CN-MED,loja ou local de Zhengzhou
+br-ari-cebrap-subnacional-sp-2024,BR-SP;BR-MED,título: estado de São Paulo
+br-ari-nonmetro-sp-2025,BR-MED,título: non-metropolitan São Paulo State (exclui região metropolitana da capital)
+br-ibge-censo2022-t9923,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+us-usda-rucc-2023,nacional,"instituição: USDA ERS, códigos para todos os condados do país"
+cn-hz-tjgb-2025,CN-RICO,instituição: 杭州
+cn-hb-tjnj-2025,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-ly-tjsc-2025,CN-RURAL,"instituição: 临沂市统计局, cidade de Linyi inclui 郯城"
+cn-ly-tjgb-2025,CN-RURAL,"instituição: 临沂市统计局, cidade de Linyi inclui 郯城"
+cn-sd-tjnj-2025-0304,CN-RURAL,instituição: 山东 (província de Linyi)
+cn-ly-xq-tjgb-2025,CN-RURAL,"instituição: condados de 临沂, link tancheng.gov.cn"
+br-glwc-mg-sul,outro:Minas Gerais Sul/Sudoeste,título: região Sul/Sudoeste de MG (BH fica fora)
+br-cebrap-seminario-salariodigno,nacional,"título: salário digno no Brasil, 60% da população"
+br-melhorescola-infantil-uf,nacional,título: tabela de preços por estado
+br-melhorescola-infantil-bh,BR-RICO,título: Belo Horizonte
+br-pbh-tarifa2025,BR-RICO,instituição: Prefeitura de Belo Horizonte
+br-ibge-munic2024,nacional,"MUNIC, base de todos os municípios"
+br-aneel-samp2025,BR-RICO;BR-POBRE;BR-RURAL,"título: CEMIG-D (MG), Âmbar Amazonas (AM), Neoenergia PE (PE)"
+br-aneel-cemig,BR-RICO,"título: CEMIG-D, MG"
+br-aneel-ambaramazonas,BR-POBRE,título: Âmbar Amazonas (AM)
+br-aneel-neoenergiape,BR-RURAL,título: Neoenergia PE
+br-arsae-197-2024,BR-RICO,"instituição: Arsae-MG, regulador de MG"
+br-arpe-compesa-2025,BR-RURAL,"instituição: ARPE/Compesa, Pernambuco"
+br-ibge-censo2022-6805,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ari-cebrap-subnacional-pe-2024,BR-RURAL,título: estado de Pernambuco
+us-acs5-2024-b20018,nacional,"link: Census, ACS 5 anos, tabela com todas as geografias do país"
+us-acs5-2024-b25077,nacional,"link: Census, ACS 5 anos, tabela com todas as geografias do país"
+us-acs5-2024-b25031-fountain,US-RURAL,título: ACS B25031 de Fountain County (g=050XX00US18045)
+us-mit-hennepin,US-RICO,"título: MIT, Hennepin County, Minnesota"
+us-mit-jefferson,US-POBRE,"título: MIT, Jefferson County, Texas"
+us-mit-fountain,US-RURAL,"título: MIT, Fountain County, Indiana"
+us-meps-ic-mn2025,US-RICO,"título: MEPS-IC, estado de Minnesota"
+us-meps-ic-in2025,US-RURAL,"título: MEPS-IC, estado de Indiana"
+us-dol-ndcp2022,nacional,"título: base nacional de preços de creche (o extrato tem condados do projeto, mas a fonte cobre o país)"
+us-msr-tarifa-metrotransit,US-RICO,"título: Metro Transit, Minneapolis-St. Paul"
+us-bmt-tarifa,US-POBRE,"instituição: City of Beaumont, Beaumont Municipal Transit"
+us-bls-gasolina-msp,US-RICO,"título: BLS, gasolina em Minneapolis-St.Paul-Bloomington"
+us-bls-gasolina-sul-bc,US-MED;US-POBRE,"título: BLS, gasolina na região South (classe B/C)"
+us-bls-gasolina-meiooeste-bc,US-RICO;US-RURAL,"título: BLS, gasolina na região Midwest (classe B/C)"
+us-bls-ce-msp,US-RICO,"título: BLS, Consumer Expenditures na área de Minneapolis"
+us-fred-ce-sul,US-MED;US-POBRE,"título: FRED/BLS, região South do Census"
+us-fred-ce-meiooeste,US-RICO;US-RURAL,"título: FRED/BLS, região Midwest do Census"
+us-mpls-tarifa-agua,US-RICO,"instituição: City of Minneapolis, Utility Billing"
+us-iheart-beaumont-agua,US-POBRE,título: nota da Prefeitura de Beaumont
+us-mn-lei-refeicoes,US-RICO,"instituição: Minnesota Office of the Revisor, lei do estado de Minnesota"
+us-mndli-minimo,US-RICO,"instituição: Minnesota Department of Labor and Industry, estado de Minnesota"
+us-iurc-water-2025,US-RURAL,"instituição: Indiana Utility Regulatory Commission, estado de Indiana"
+cn-hz-tjj-pjgz-2025,CN-RICO,instituição: 杭州
+cn-hz-rsj-zdgz,CN-RICO,instituição: 杭州
+cn-glwc-hangzhou,internacional,país da fonte: INT; Global Living Wage Coalition e Anker Research Institute
+cn-nbs-tjnj-2025-c1916,nacional,"instituição: 国家统计局, tabela de 35 cidades grandes e médias"
+cn-nbs-tjnj-2025-c0627,nacional,"instituição: 国家统计局, tabela por província"
+cn-hz-sww-grain-20250820,CN-RICO,instituição: 杭州市商务局
+cn-hz-drc-kg-2021,CN-RICO,instituição: 杭州
+cn-hz-lunch-qiantang-2025,CN-RICO,"título: 杭州 钱塘, distrito de Hangzhou"
+cn-hz-metro-2012,CN-RICO,instituição: 杭州
+cn-zj-fgw-oil-20250826,CN-RICO,instituição: 浙江 (província de Hangzhou)
+cn-zj-elec-sgcc-2026,CN-RICO,"instituição: 国网浙江电力, Zhejiang (via portal de 湖州)"
+cn-hz-water-2014,CN-RICO,instituição: 杭州
+cn-hb-tjnj-2025-0408,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-hb-tjnj-2025-0604,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-hb-tjnj-2025-0614,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-hb-tjnj-2025-1708,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-hb-tjnj-2025-1709,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-hs-rsj-zdgz-2025,CN-POBRE,"instituição: 衡水市人社局, aviso de 衡水 (reportagem sobre 4 cidades de Hebei)"
+cn-hs-bus-2025,CN-POBRE,instituição: 衡水
+cn-hs-bus-verao-2025,CN-POBRE,instituição: 衡水
+cn-hs-tuoyu-2024,CN-POBRE,instituição: 衡水
+cn-hb-sgcc-tariff-2021,CN-POBRE,título: tabela de tarifas do 河北电网 (publicada pela filial de 石家庄)
+cn-hs-water-2018,CN-POBRE,instituição: 衡水
+br-bcb-mi-ltv,nacional,"instituição: Banco Central, série nacional"
+br-fenabrave-2025-12,nacional,"Fenabrave, emplacamentos do país"
+br-fipe-dez2025,nacional,"dado do país inteiro: FIPE (Fundação Instituto de Pesquisas Econômicas) — Tabela FIPE de preço médio de veículos, referência dezembro"
+br-bcb-20749,nacional,"dado do país inteiro: Banco Central do Brasil — SGS, série 20749: taxa média de juros das operações de crédi"
+br-bcb-20886,nacional,"dado do país inteiro: Banco Central do Brasil — SGS, série 20886: prazo médio das concessões de crédito com"
+br-caixa-credito-auto,nacional,"produto da Caixa, nacional"
+br-cmn-4676,nacional,"resolução do CMN, norma nacional"
+br-bb-financiamento-carro,nacional,dado do país inteiro: Banco do Brasil — Financiamento de Veículos: simule e contrate (página do prod
+br-uber-trajetos,BR-SP;BR-RICO;BR-MED;outro:Piracicaba,"título: lidas para São Paulo, Belo Horizonte, Capivari e Piracicaba"
+us-fhfa-nmdb-2025,nacional,"título: FHFA NMDB, nacional e grandes regiões"
+us-frb-g19,nacional,"instituição: Federal Reserve, G.19 nacional"
+us-carscoops-edmunds-2025t4,nacional,"título: Edmunds, financiamento de carro novo nos EUA"
+us-carpro-mais-vendidos-2025,nacional,título: carros mais vendidos nos EUA
+us-edmunds-trax-2025,nacional,"título: preço de tabela (MSRP) do Chevrolet Trax, nacional"
+us-chevrolet-frete,nacional,"instituição: Chevrolet, frete de destino nacional"
+us-edmunds-corolla-2025,nacional,"título: preço de tabela (MSRP) do Corolla, nacional"
+us-toyota-corolla-2025,nacional,"instituição: Toyota Motor North America, comunicado nacional"
+us-uber-rota-bklyn-manhattan,US-NY,"título: Uber, rota Brooklyn-Manhattan, NY"
+us-uber-rota-bronx-manhattan,US-NY,"título: Uber, rota Bronx-Manhattan, NY"
+us-uber-rota-fw-nrh,US-MED,"título: Uber, rota Fort Worth-North Richland Hills, TX"
+us-uber-rota-fw-westworth,US-MED,"título: Uber, rota Fort Worth-Westworth Village, TX"
+us-uber-rota-mpls-roseville,US-RICO,"título: Uber, rota Minneapolis-Roseville, MN"
+us-uber-rota-mpls-stpaul,US-RICO,"título: Uber, rota Minneapolis-Saint Paul, MN"
+us-acs5-2024-b01003,nacional,"link: Census, ACS 5 anos, tabela com todas as geografias do país"
+us-fanniemae-guia-b2-1.3-01,nacional,"instituição: Fannie Mae, regra nacional"
+us-chase-auto-faq,nacional,"instituição: Chase Auto, regra nacional da financeira"
+cn-pbc-qa-2026-yj,nacional,"instituição: 人民银行, norma central"
+cn-gov-carloan-2017,nacional,"dado do país inteiro: 中国人民银行 e 中国银行业监督管理委员会 (中国政府网, 国务院公报 2018 nº 1) — 汽车贷款管理办法（2017年修订）（中国人民银行 中国银行业监督管理委员会令〔2017〕第2号）"
+cn-gov-carloan-2024,nacional,dado do país inteiro: 中国人民银行 e 国家金融监督管理总局 (中国政府网) — 中国人民银行 国家金融监督管理总局关于调整汽车贷款有关政策的通知 (28/03/2024)
+cn-ccb-carloan,nacional,"instituição: 中国建设银行, produto nacional do banco"
+cn-bocom-carloan,nacional,dado do país inteiro: 交通银行 — 交银车贷 (página do produto no site do banco)
+cn-sohu-xingyuan-2024,nacional,"dado do país inteiro: 搜狐汽车 (base de dados de modelos) — 吉利星愿 2024款 310km 青春版 (preço oficial de fábrica, 厂商指导价)"
+cn-qszc-top10-2025,nacional,título: carros mais vendidos do país em 2025
+cn-sd-tjnj-2025-0408,CN-RURAL,instituição: 山东 (província de Linyi)
+cn-sd-tjnj-2025-0510,CN-RURAL,instituição: 山东 (província de Linyi)
+cn-sd-zdgz-2025,CN-RURAL,instituição: 山东 (província de Linyi)
+cn-sd-fgw-oil-20251222,CN-RURAL,instituição: 山东 (província de Linyi)
+cn-ly-fgw-elec-2025,CN-RURAL,instituição: 临沂
+cn-tc-water-rural-2023,CN-RURAL,loja em 郯城
+cn-ly-fgw-jgjc-20241018,CN-RURAL,instituição: 临沂
+cn-ly-fgw-tuoyu-2025,CN-RURAL,instituição: 临沂
+br-vivareal-capivari,BR-MED,título: imóveis à venda em Capivari
+br-lei-8692-art25,nacional,norma federal (Planalto)
+br-ibge-pnadc-microdados-2025,nacional,microdados PNADC do país
+cesta-norma-dwwf,internacional,país da fonte: INT; DWWF (normas decididas pelo André)
+cesta-fao-who-unu-2004,internacional,país da fonte: INT; FAO/WHO/UNU
+cesta-fao-coahd-2023,internacional,país da fonte: INT; FAO
+cesta-bcb-sgs433,nacional,"instituição: Banco Central, série nacional"
+cesta-bls-cuur0000sa0,nacional,"título: BLS, CPI-U média das cidades dos EUA"
+cesta-fao-who-unu-2004-adultos,internacional,país da fonte: INT; FAO/WHO/UNU
+cesta-fao-2020-mulher-referencia,internacional,país da fonte: INT; FAO
+cesta-oms-2007-altura,internacional,país da fonte: INT; OMS
+cesta-oms-2007-imc,internacional,país da fonte: INT; OMS
+cesta-uk-ndss-2015,internacional,país da fonte: INT; Department for Communities and Local Government (Inglaterra)
+cesta-cn-derfanglv-2022,nacional,"título: 得房率 de prédios novos em geral, reportagem do país (证券时报)"
+cesta-imf-weo-2026-10,internacional,país da fonte: INT; Fundo Monetário Internacional (FMI)
+cesta-us-acs5-2024-b25090,nacional,"link: Census, ACS 5 anos, tabela com todas as geografias do país"
+cesta-us-acs5-2024-b25082,nacional,"link: Census, ACS 5 anos, tabela com todas as geografias do país"
+cesta-us-naic-homeowners-2023,nacional,"título: NAIC, tabela com todos os estados"
+cesta-us-archmi-bpmi-2026,nacional,"instituição: Arch MI, tabela de prêmios nacional"
+cesta-cn-zhongzhi-wuyefei-2024,CN-RICO,"título: 杭州物业费均价, dado de Hangzhou (do levantamento de 20 cidades da 中指研究院)"
+cesta-cn-zz-wuyefei-2014,CN-MED,título: 郑州市物业服务收费管理办法
+cesta-cn-hs-wuyefei-2017,CN-POBRE,"instituição: 衡水市物价局, 衡水市区"
+cesta-cn-sh-fangchanshui-2011,CN-SH,título: 上海市 沪府发〔2011〕3号
+cesta-cn-nfra-zhufangdaikuan-2026,nacional,"instituição: 金融监管总局 e 人民银行, norma central"
+cesta-br-lei-11977-art79,nacional,norma federal (Planalto)
+cesta-br-itau-calculoprestacao-2008,nacional,"Itaú, exemplo de cálculo de financiamento, produto nacional"
+cesta-br-vivareal-condominio-iptu,BR-SP;BR-RICO;BR-MED;outro:Manaus;outro:Jaboatão dos Guararapes,"título: anúncios de SP, BH, Manaus, Jaboatão e Capivari"
+cesta-br-siconfi-iptu-2025,BR-MED;BR-POBRE;BR-RURAL,"título: Capivari, Itacoatiara e Bom Jardim"
+cesta-br-ibge-censo2022-domicilios,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+cesta-bcb-sgs7811,nacional,"instituição: Banco Central, série nacional"
+cesta-nbs-70cidades-2025-12,nacional,"instituição: 国家统计局, tabela de 70 cidades"
+cesta-nbs-70cidades-2024-12,nacional,"instituição: 国家统计局, tabela de 70 cidades"
+cesta-br-pof-677-2008,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+cesta-br-pof-675-2008,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+cesta-cn-hz-ribao-2024-canfei,CN-RICO,instituição: 杭州
+cesta-kcal-br-arroz,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-farinha-mandioca,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-fuba-milho,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-farinha-trigo,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-macarrao,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-pao-frances,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-batata,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-mandioca,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-tomate,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-cebola,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-cenoura,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-repolho,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-abobrinha,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-pepino,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-pimentao,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-couve,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-banana,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-laranja,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-abacate,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-melancia,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-mamao,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-manga,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-ovo,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-leite,outro:EUA (USDA),"instituição: USDA SR28, base americana (composição do leite, valor usado no Brasil)"
+cesta-kcal-br-frango,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-carne-bovina,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-carne-suina,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-figado,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-feijao-carioca,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-feijao-fradinho,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-oleo-soja,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-manteiga,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-kcal-br-azeite,nacional,TACO (tabela brasileira de composição de alimentos)
+cesta-comida-br-sp-arroz-1,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-farinha-trigo-2,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-pao-frances-3,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-batata-4,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-tomate-5,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-banana-6,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-leite-7,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-carne-bovina-8,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-feijao-carioca-9,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-oleo-soja-10,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-sp-manteiga-11,BR-SP,"instituição: DIEESE, cesta de São Paulo"
+cesta-comida-br-rico-arroz-12,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-farinha-trigo-13,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-pao-frances-14,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-batata-15,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-tomate-16,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-banana-17,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-leite-18,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-carne-bovina-19,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-feijao-carioca-20,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-oleo-soja-21,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-rico-manteiga-22,BR-RICO,instituição: DIEESE (Belo Horizonte)
+cesta-comida-br-sp-farinha-mandioca-23,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-fuba-milho-24,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-macarrao-25,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-cebola-27,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-cenoura-28,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-repolho-29,BR-SP,instituição: Mambo Supermercados (São Paulo)
+cesta-comida-br-sp-abobrinha-30,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-pepino-31,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-pimentao-32,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-couve-33,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-laranja-34,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-abacate-35,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-melancia-36,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-mamao-37,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-manga-38,BR-SP,instituição: Mambo Supermercados (São Paulo)
+cesta-comida-br-sp-ovo-39,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-frango-40,BR-SP,instituição: Mambo Supermercados (São Paulo)
+cesta-comida-br-sp-carne-suina-41,BR-SP,instituição: Mambo Supermercados (São Paulo)
+cesta-comida-br-sp-figado-42,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-feijao-fradinho-43,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-sp-azeite-44,BR-SP,"instituição: Sonda, loja Delivery Mooca, São Paulo"
+cesta-comida-br-rico-farinha-mandioca-45,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-fuba-milho-46,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-macarrao-47,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-mandioca-48,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-cebola-49,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-cenoura-50,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-repolho-51,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-abobrinha-52,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-pepino-53,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-pimentao-54,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-couve-55,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-laranja-56,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-abacate-57,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-melancia-58,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-mamao-59,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-manga-60,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-ovo-61,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-frango-62,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-carne-suina-63,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-figado-64,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-feijao-fradinho-65,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-rico-azeite-66,BR-RICO,instituição: Super Nosso (Belo Horizonte)
+cesta-comida-br-med-arroz-67,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-farinha-mandioca-68,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-fuba-milho-69,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-farinha-trigo-70,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-macarrao-71,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-pao-frances-72,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-batata-73,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-tomate-75,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-cebola-76,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-cenoura-77,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-abobrinha-79,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-pepino-80,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-pimentao-81,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-couve-82,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-banana-83,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-laranja-84,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-abacate-85,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-melancia-86,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-mamao-87,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-leite-89,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-ovo-90,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-frango-91,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-carne-bovina-92,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-carne-suina-93,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-figado-94,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-feijao-carioca-95,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-feijao-fradinho-96,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-oleo-soja-97,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-manteiga-98,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-med-azeite-99,BR-MED,"instituição: Covabra, rede com loja em Capivari"
+cesta-comida-br-pobre-arroz-100,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-farinha-mandioca-101,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-pao-frances-102,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-tomate-103,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-banana-104,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-leite-105,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-carne-bovina-106,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-feijao-carioca-107,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-oleo-soja-108,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-manteiga-109,outro:Manaus,instituição: DIEESE (Manaus)
+cesta-comida-br-pobre-farinha-trigo-110,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-fuba-milho-111,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-macarrao-112,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-batata-113,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-cebola-115,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-cenoura-116,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-pepino-119,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-pimentao-120,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-laranja-122,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-abacate-123,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-melancia-124,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-mamao-125,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-manga-126,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-ovo-127,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-frango-128,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-figado-130,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-pobre-azeite-132,outro:Manaus,instituição: Super Nova Era (Manaus)
+cesta-comida-br-rural-arroz-133,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-farinha-mandioca-134,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-pao-frances-135,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-tomate-136,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-banana-137,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-leite-138,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-carne-bovina-139,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-feijao-carioca-140,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-oleo-soja-141,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-manteiga-142,outro:Recife,instituição: DIEESE (Recife)
+cesta-comida-br-rural-cebola-154,outro:Região Metropolitana do Recife,"instituição: Procon-PE, RMR"
+cesta-comida-br-rural-cenoura-155,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-repolho-156,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-abobrinha-157,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-pepino-158,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-pimentao-159,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-laranja-160,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-abacate-161,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-melancia-162,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-mamao-163,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-manga-164,outro:Maceió,"instituição: GBarbosa, loja que atende CEP 57020-000 (Maceió)"
+cesta-comida-br-rural-couve-165,outro:Recife,instituição: CEASA-PE (Recife)
+cesta-kcal-us-arroz,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-farinha-trigo,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-macarrao,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-pao-branco,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-batata,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-aveia,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-tomate,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-alface-romana,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-cenoura,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-cebola,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-repolho,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-pimentao,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-pepino,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-brocolis,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-banana,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-laranja,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-maca,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-toranja,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-morango,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-uva,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-ovo,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-leite-integral,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-frango-inteiro,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-carne-moida,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-costeleta-porco,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-queijo-cheddar,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-feijao-seco,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-lentilha,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-ervilha-seca,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-pasta-amendoim,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-oleo-vegetal,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-margarina,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-kcal-us-manteiga,nacional,"instituição: USDA FoodData Central, composição do alimento sem recorte de lugar"
+cesta-comida-us-med-arroz-1,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-arroz-2,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-med-farinha-trigo-3,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-farinha-trigo-4,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-med-macarrao-5,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-macarrao-6,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-ny-pao-branco-7,US-NY,"link: série BLS APU01, região Northeast"
+cesta-comida-us-rico-pao-branco-8,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-pao-branco-9,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-pao-branco-10,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-pao-branco-11,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-ny-batata-12,US-NY,"link: série BLS APU01, região Northeast"
+cesta-comida-us-rico-batata-13,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-batata-14,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-batata-15,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-batata-16,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-ny-tomate-17,US-NY,"link: série BLS APU01, região Northeast"
+cesta-comida-us-rico-tomate-18,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-tomate-19,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-tomate-20,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-tomate-21,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-med-alface-romana-22,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-alface-romana-23,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-ny-banana-24,US-NY,"link: série BLS APU01, região Northeast"
+cesta-comida-us-rico-banana-25,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-banana-26,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-banana-27,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-banana-28,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-ny-laranja-29,US-NY,"link: série BLS APU01, região Northeast"
+cesta-comida-us-rico-laranja-30,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-laranja-31,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-laranja-32,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-laranja-33,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-med-toranja-34,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-toranja-35,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-med-morango-36,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-morango-37,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-rico-ovo-38,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-ovo-39,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-ovo-40,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-ovo-41,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-med-leite-integral-42,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-leite-integral-43,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-ny-frango-inteiro-44,US-NY,"link: série BLS APU01, região Northeast"
+cesta-comida-us-rico-frango-inteiro-45,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-frango-inteiro-46,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-frango-inteiro-47,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-frango-inteiro-48,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-ny-carne-moida-49,US-NY,"link: série BLS APU01, região Northeast"
+cesta-comida-us-rico-carne-moida-50,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-carne-moida-51,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-carne-moida-52,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-carne-moida-53,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-ny-costeleta-porco-54,US-NY,"link: série BLS APU01, região Northeast"
+cesta-comida-us-rico-costeleta-porco-55,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-costeleta-porco-56,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-costeleta-porco-57,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-costeleta-porco-58,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-rico-queijo-cheddar-59,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-rural-queijo-cheddar-60,US-RICO;US-RURAL,"link: série BLS APU02, região Midwest"
+cesta-comida-us-med-queijo-cheddar-61,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-queijo-cheddar-62,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-med-feijao-seco-63,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-pobre-feijao-seco-64,US-MED;US-POBRE,"link: série BLS APU03, região South"
+cesta-comida-us-rico-arroz-65,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-farinha-trigo-66,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-macarrao-67,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-aveia-68,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-feijao-seco-69,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-lentilha-70,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-pasta-amendoim-71,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-manteiga-72,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-oleo-vegetal-73,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-cebola-74,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-repolho-75,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-brocolis-76,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-cenoura-77,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-uva-78,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rico-leite-integral-79,US-RICO,instituição: Cub (rede de supermercados de Minnesota); loja específica não indicada na linha
+cesta-comida-us-rural-arroz-80,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-farinha-trigo-81,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-aveia-82,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-feijao-seco-83,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-lentilha-84,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-pasta-amendoim-85,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-manteiga-86,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-oleo-vegetal-87,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-repolho-88,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-brocolis-89,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-ny-arroz-90,US-NY,instituição: Food Bazaar (rede da região de Nova York); loja específica não indicada
+cesta-comida-us-ny-ovo-91,US-NY,instituição: Food Bazaar (rede da região de Nova York); loja específica não indicada
+cesta-comida-us-ny-alface-romana-158,nacional,"link: série BLS APU00, média nacional"
+cesta-comida-us-ny-feijao-seco-159,nacional,"link: série BLS APU00, média nacional"
+cesta-comida-us-ny-brocolis-160,US-NY,instituição: Food Bazaar (rede da região de Nova York); loja específica não indicada
+cesta-comida-us-ny-manteiga-161,nacional,"link: série BLS APU00, média nacional"
+cesta-comida-us-med-manteiga-162,nacional,"link: série BLS APU00, média nacional"
+cesta-comida-us-pobre-manteiga-163,nacional,"link: série BLS APU00, média nacional"
+cesta-comida-us-med-repolho-164,outro:Houston,"loja on-line da Fiesta Mart com o CEP padrão 77023 (Houston), loja 46160, lido na página em 2026-11-12 (nota da linha de preço)"
+cesta-comida-us-pobre-repolho-165,outro:Houston,"loja on-line da Fiesta Mart com o CEP padrão 77023 (Houston), loja 46160, lido na página em 2026-11-12 (nota da linha de preço)"
+cesta-kcal-cn-arroz,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-farinha-trigo,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-macarrao,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-fuba-milho,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-painco,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-batata,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-repolho-chines,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-repolho,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-nabo,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-cenoura,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-tomate,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-pepino,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-berinjela,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-abobora-cera,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-cebola,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-couve-chinesa,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-maca,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-banana,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-pera,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-tangerina,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-laranja,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-melancia,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-ovo,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-porco,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-frango,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-carne-bovina,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-leite,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-peixe,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-soja,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-feijao-mungo,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-tofu,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-amendoim,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-oleo-soja,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-oleo-colza,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-kcal-cn-oleo-amendoim,nacional,"composição do alimento (USDA), sem recorte local; vale para qualquer lugar"
+cesta-comida-cn-sh-arroz-1,CN-SH,instituição: 上海市发改委
+cesta-comida-cn-sh-farinha-trigo-2,CN-SH,instituição: 上海市发改委
+cesta-comida-cn-sh-batata-6,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-repolho-chines-7,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-repolho-8,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-nabo-9,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-cenoura-10,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-tomate-11,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-pepino-12,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-berinjela-13,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-abobora-cera-14,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-cebola-15,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-couve-chinesa-16,CN-SH,instituição: 上海市发改委
+cesta-comida-cn-sh-maca-17,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-banana-18,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-pera-19,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-laranja-21,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-melancia-22,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-ovo-23,CN-SH,instituição: 上海市发改委
+cesta-comida-cn-sh-porco-24,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-frango-25,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-carne-bovina-26,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-oleo-soja-30,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-sh-oleo-amendoim-32,CN-SH,"instituição: 普陀区发改委, distrito de Xangai"
+cesta-comida-cn-med-arroz-33,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-med-farinha-trigo-34,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-med-ovo-45,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-med-porco-46,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-med-frango-47,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-med-carne-bovina-48,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-med-oleo-soja-54,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-med-oleo-colza-55,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-med-oleo-amendoim-56,CN-MED,instituição: 郑州市发改委
+cesta-comida-cn-rural-arroz-57,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-farinha-trigo-58,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-macarrao-59,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-fuba-milho-60,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-painco-61,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-batata-62,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-repolho-chines-63,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-repolho-64,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-nabo-65,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-cenoura-66,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-tomate-67,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-pepino-68,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-berinjela-69,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-couve-chinesa-72,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-maca-73,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-banana-74,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-pera-75,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-tangerina-76,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-melancia-78,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-ovo-79,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-porco-80,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-frango-81,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-carne-bovina-82,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-peixe-84,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-soja-85,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-feijao-mungo-86,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-tofu-87,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-amendoim-88,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-oleo-soja-89,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-rural-oleo-amendoim-91,CN-RURAL,"instituição: 临沂市发改委, 12 condados e distritos de Linyi, inclui 郯城"
+cesta-comida-cn-pobre-arroz-92,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-farinha-trigo-93,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-fuba-milho-95,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-batata-97,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-repolho-chines-98,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-repolho-99,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-nabo-100,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-cenoura-101,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-tomate-102,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-pepino-103,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-berinjela-104,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-couve-chinesa-107,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-maca-108,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-banana-109,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-pera-110,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-tangerina-111,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-melancia-113,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-ovo-114,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-frango-116,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-carne-bovina-117,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-peixe-119,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-soja-120,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-feijao-mungo-121,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-amendoim-123,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-oleo-soja-124,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-pobre-oleo-amendoim-126,outro:Dezhou 德州,"instituição: 德州市发改委, outra cidade de Shandong"
+cesta-comida-cn-rico-arroz-127,CN-RICO,"instituição: 杭州粮油物流中心, mercado de Hangzhou"
+cesta-comida-cn-rico-farinha-trigo-128,CN-RICO,"instituição: 杭州粮油物流中心, mercado de Hangzhou"
+cesta-comida-cn-rico-cenoura-133,CN-RICO,instituição: 杭州市商务局
+cesta-comida-cn-rico-pepino-134,CN-RICO,instituição: 杭州市商务局
+cesta-comida-cn-rico-ovo-136,CN-RICO,instituição: 杭州市商务局
+cesta-comida-cn-rico-porco-137,CN-RICO,instituição: 杭州市商务局
+cesta-comida-cn-rico-oleo-soja-144,CN-RICO,"instituição: 杭州粮油物流中心, mercado de Hangzhou"
+cesta-comida-cn-rico-oleo-colza-145,CN-RICO,"instituição: 杭州粮油物流中心, mercado de Hangzhou"
+cesta-comida-cn-sh-soja-147,outro:Suzhou 苏州,instituição: 苏州市发改委
+cesta-comida-cn-sh-feijao-mungo-148,outro:Suzhou 苏州,instituição: 苏州市发改委
+cesta-comida-cn-sh-tofu-149,outro:Suzhou 苏州,instituição: 苏州市发改委
+cesta-comida-cn-med-repolho-chines-150,CN-MED,"instituição: 巩义市, cidade dentro de Zhengzhou"
+cesta-comida-cn-med-nabo-151,CN-MED,"instituição: 巩义市, cidade dentro de Zhengzhou"
+cesta-comida-cn-med-tomate-152,CN-MED,"instituição: 巩义市, cidade dentro de Zhengzhou"
+cesta-comida-cn-med-pepino-153,CN-MED,"instituição: 巩义市, cidade dentro de Zhengzhou"
+cesta-comida-cn-med-berinjela-154,CN-MED,"instituição: 巩义市, cidade dentro de Zhengzhou"
+cesta-comida-cn-med-abobora-cera-155,CN-MED,"instituição: 巩义市, cidade dentro de Zhengzhou"
+cesta-comida-cn-med-couve-chinesa-156,CN-MED,"instituição: 巩义市, cidade dentro de Zhengzhou"
+cesta-comida-cn-med-tofu-157,CN-MED,"instituição: 巩义市, cidade dentro de Zhengzhou"
+cesta-comida-cn-med-maca-158,outro:Xuchang 许昌,"instituição: 许昌市商务局, outra cidade de Henan"
+cesta-comida-cn-med-banana-159,outro:Xuchang 许昌,"instituição: 许昌市商务局, outra cidade de Henan"
+cesta-comida-cn-med-pera-160,outro:Xuchang 许昌,"instituição: 许昌市商务局, outra cidade de Henan"
+cesta-comida-cn-rico-repolho-chines-161,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-repolho-162,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-nabo-163,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-abobora-cera-164,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-cebola-165,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-tomate-166,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-berinjela-167,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-couve-chinesa-168,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-maca-169,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-banana-170,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-pera-171,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-laranja-172,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-melancia-173,outro:Shaoxing 绍兴,"instituição: 绍兴市发改委, outra cidade de Zhejiang"
+cesta-comida-cn-rico-soja-174,outro:Suzhou 苏州,instituição: 苏州市发改委
+cesta-comida-cn-rico-feijao-mungo-175,outro:Suzhou 苏州,instituição: 苏州市发改委
+cesta-comida-us-ny-oleo-vegetal-109,US-NY,instituição: Food Bazaar (rede da região de Nova York); loja específica não indicada
+cesta-comida-us-med-oleo-vegetal-122,US-MED;US-POBRE,"Fiesta Mart, rede só do Texas; a página do produto não diz a loja (a nota da linha de preço diz que ela não foi confirmada como a de Fort Worth)"
+cesta-comida-us-med-cebola-113,US-MED;US-POBRE,"Fiesta Mart, rede só do Texas; a página do produto não diz a loja (a nota da linha de preço diz que ela não foi confirmada como a de Fort Worth)"
+cesta-comida-us-med-cenoura-112,US-MED;US-POBRE,"Fiesta Mart, rede só do Texas; a página do produto não diz a loja (a nota da linha de preço diz que ela não foi confirmada como a de Fort Worth)"
+cesta-comida-us-pobre-oleo-vegetal-143,US-MED;US-POBRE,"Fiesta Mart, rede só do Texas; a página do produto não diz a loja"
+cesta-comida-us-pobre-cebola-134,US-MED;US-POBRE,"Fiesta Mart, rede só do Texas; a página do produto não diz a loja"
+cesta-comida-us-pobre-cenoura-133,US-MED;US-POBRE,"Fiesta Mart, rede só do Texas; a página do produto não diz a loja"
+cesta-comida-us-rural-cenoura-147,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-us-rural-cebola-148,US-RURAL,"County Market (Niemann Foods), rede das lojas de Covington e Attica, em Fountain County (nota das linhas de preço da rede em comida_precos.csv); a loja on-line não diz a unidade"
+cesta-comida-br-rural-ovo-148,outro:Maceió,loja on-line do GBarbosa de Maceió (nota da linha de preço em comida_precos.csv)
+cesta-comida-br-rural-carne-suina-150,outro:Maceió,loja on-line do GBarbosa de Maceió (nota da linha de preço em comida_precos.csv)
+cesta-aneel-bandeiras,nacional,"ANEEL, bandeira tarifária vale para o país"
+cesta-enel-pis-cofins,BR-SP,instituição: Enel Distribuição São Paulo
+cesta-cpfl-pis-cofins,BR-MED,instituição: CPFL Paulista
+cesta-cemig-pis-cofins,BR-RICO,instituição: Cemig Distribuição (MG)
+cesta-neoenergia-faturas,BR-RURAL,título: faturas da Neoenergia Pernambuco (local da fatura não dito)
+cesta-aneel-nt69-ambar,BR-POBRE,título: reajuste da Âmbar Amazonas
+cesta-icms-sp-cpfl,BR-SP;BR-MED,título: ICMS na conta de energia em São Paulo (estado)
+cesta-icms-am,BR-POBRE,instituição: Sefaz Amazonas
+cesta-icms-pe,BR-RURAL,instituição: Sefaz Pernambuco
+cesta-sindigas-glp,nacional,"Sindigás, panorama do GLP no país"
+cesta-ibge-pof-6977,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+cesta-eia-gas-consumo,nacional,"título: EIA, tabela por estado do país inteiro"
+cesta-eia-gas-preco,nacional,"título: EIA, tabela por estado do país inteiro"
+cesta-acs-b11001,nacional,"link: Census, ACS 1 ano, tabela com todas as geografias do país"
+cesta-kff-oop,nacional,"instituição: KFF, dado nacional de planos de empresa"
+cesta-tea-nslp,US-MED;US-POBRE,"instituição: Texas Education Agency, estado do Texas"
+cesta-nces-ccd-fountain,US-RURAL,título: distritos do Fountain County
+cesta-nyc-311-agua,US-NY,"instituição: NYC 311, cidade de Nova York"
+cesta-snis-itacoatiara,BR-POBRE,título: SAAE de Itacoatiara
+cesta-nbs-cpi,nacional,"instituição: 国家统计局, CPI do país"
+cesta-sh-tjnj-energia,CN-SH,instituição: 上海
+cesta-zz-tjnj-energia,CN-MED,instituição: 郑州
+cesta-zj-elec-consumo,CN-RICO,instituição: 浙江 (província de Hangzhou)
+cesta-hb-tjnj-energia,CN-POBRE,instituição: 河北 (província de Hengshui)
+cesta-sd-tjnj-energia,CN-RURAL,instituição: 山东 (província de Linyi)
+cesta-zz-fgw-gas,CN-MED,instituição: 郑州
+cesta-hz-gas-preco,CN-RICO,instituição: 杭州
+cesta-hs-gas-preco,CN-POBRE,instituição: 衡水
+cesta-ly-fgw-gas-aquec,outro:Linyi 临沂 (distritos urbanos),"título: distritos urbanos de 临沂, que não incluem o condado de Tancheng"
+cesta-zz-aquecimento,CN-MED,instituição: 郑州
+cesta-hs-aquecimento,CN-POBRE,instituição: 衡水
+cesta-zz-metro,CN-MED,instituição: 郑州
+cesta-henan-39semanas,nacional,"título: regras de Henan para o 义务教育课程方案 nacional de 2022, que fixa 39 semanas de aula por ano letivo no país inteiro"
+cesta-anjuke-zz,CN-MED,"link: m.anjuke.com/zz, Zhengzhou"
+cesta-anjuke-hz,CN-RICO,"link: m.anjuke.com/hz, Hangzhou"
+cesta-anjuke-hs,CN-POBRE,"título: distrito de 桃城, Hengshui"
+cesta-anjuke-tc,CN-RURAL,título: 郯城县
+cesta-cn-donews-celular-2026,nacional,"título: planos de 中国移动, 联通 e 电信, operadoras nacionais"
+cesta-cn-zhihu-banda-larga-sh,CN-SH,título: relato indica CN-SH; texto do post não conferido
+cesta-cn-zhihu-banda-larga-hz,CN-RICO,título: relato indica CN-RICO; texto do post não conferido
+cesta-cn-zhihu-banda-larga-zz,CN-MED,título: relato indica CN-MED; texto do post não conferido
+cesta-cn-zhihu-banda-larga-hs,CN-POBRE,título: relato indica CN-POBRE; texto do post não conferido
+cesta-cn-zhihu-banda-larga-tc,CN-RURAL,título: relato indica CN-RURAL; texto do post não conferido
+cesta-br-manaus-tarifa-2025,outro:Manaus,"título: Manaus (AM), Diário do Transporte"
+cesta-br-arpe-tarifa-km-2026,BR-RURAL,título: ônibus intermunicipais de Pernambuco
+cesta-us-capwi-mac,US-RURAL,título: serviço de transporte do condado de Fountain
+cesta-us-fueleconomy-corolla-2025,nacional,"instituição: EPA/DOE, consumo do modelo, nacional"
+cesta-us-naic-auto-2023,US-RURAL,"título: NAIC, Indiana"
+cesta-us-in-registro,US-RURAL,título: registro de carro no BMV de Indiana
+cesta-us-in-code-6-6-5-3,US-RURAL,"instituição: Assembleia Geral de Indiana, lei do estado"
+cesta-us-aaa-driving-costs-2025,nacional,"instituição: AAA, custo de dirigir nos EUA"
+cesta-us-usmobile-planos-2026,nacional,título: planos de celular vendidos no país inteiro
+cesta-us-broadbandnow-us-ny,US-NY,"título: BroadbandNow, Nova York (link New-York/New-York)"
+cesta-us-broadbandnow-us-med,US-MED,"título: BroadbandNow, Fort Worth"
+cesta-us-broadbandnow-us-rico,US-RICO,"título: BroadbandNow, Minneapolis"
+cesta-us-broadbandnow-us-pobre,US-POBRE,"título: BroadbandNow, Beaumont"
+cesta-us-broadbandnow-us-rural,US-RURAL,"título: BroadbandNow, Covington, Indiana"
+cesta-us-beaumont-esgoto,US-POBRE,"título: tarifa de esgoto de Beaumont, TX"
+cn-hz-gjj-taxa-2025,nacional,"título: taxa do fundo pela tabela nacional do corte do 人民银行 (a mesma em todas as cidades), publicada pelo fundo de Hangzhou"
+cn-zz-gjj-teto,CN-MED,instituição: 郑州
+cn-hz-gjj-teto,CN-RICO,instituição: 杭州
+cn-ly-gjj-teto,CN-RURAL,instituição: 临沂
+cesta-br-med-147-1,outro:Elias Fausto,"título: Studio Mafercom, Elias Fausto (15 km de Capivari)"
+cesta-br-med-147-2,BR-MED,"instituição: Barbearia Galdino's (Rua Coronel Delfino, 73, Centro, Capiva (Capivari)"
+cesta-br-med-147-3,BR-MED,"instituição: VR Barbearia (Rua General Osório, 883, Capivari) (Capivari)"
+cesta-br-med-148-4,BR-MED,"instituição: VR Barbearia (Rua General Osório, 883, Capivari) (Capivari)"
+cesta-br-med-181-6,BR-MED,"instituição: SkyFit Academia - Capivari (Rua João Gonçalves de Oliveira,  (Capivari)"
+cesta-br-med-182-5,BR-MED,"instituição: Cine Vera Cruz (Praça Cesário Motta, 367, Centro, Capivari) (Capivari)"
+cesta-br-med-r3-183-1,BR-SP,"instituição: Numbeo, São Paulo"
+cesta-br-med-r3-184-1,BR-SP,"instituição: Numbeo, São Paulo"
+cesta-br-med-186-8,outro:Vinhedo,"instituição: Hopi Hari, Vinhedo-SP"
+cesta-br-med-187-7,outro:Praia Grande,"título: Vila Tupi, Praia Grande (SP)"
+cesta-br-med-r3-188-1,outro:Santos,"instituição: Numbeo, Santos-SP"
+cesta-br-pobre-147-2,outro:Manaus,"instituição: Numbeo, Manaus"
+cesta-br-pobre-147-3,outro:Manaus,"instituição: Numbeo, Manaus"
+cesta-br-pobre-147-4,outro:Manaus,"instituição: Numbeo, Manaus"
+cesta-br-pobre-148-5,outro:Manaus,"instituição: Numbeo, Manaus"
+cesta-br-pobre-181-6,BR-POBRE,"instituição: custodevida.com.br, Itacoatiara"
+cesta-br-pobre-183-7,outro:Manaus,"instituição: Numbeo, Manaus"
+cesta-br-pobre-184-8,outro:Manaus,"instituição: Numbeo, Manaus"
+cesta-br-pobre-186-9,outro:Manaus,"instituição: Zoológico do CIGS, Manaus"
+cesta-br-pobre-187-10,outro:Presidente Figueiredo,título: Airbnb em Presidente Figueiredo (AM)
+cesta-br-pobre-188-11,outro:Manaus,"instituição: Numbeo, Manaus"
+cesta-br-rico-147-1,BR-RICO,"instituição: Olimpo_Barbearia, Rua São João Batista do Glória 91, CEP 315"
+cesta-br-rico-147-2,BR-RICO,"instituição: Olimpo_Barbearia, Rua São João Batista do Glória 91, CEP 315"
+cesta-br-rico-147-3,BR-RICO,"instituição: Olimpo_Barbearia, Rua São João Batista do Glória 91, CEP 315"
+cesta-br-rico-148-4,BR-RICO,"instituição: Olimpo_Barbearia, Rua São João Batista do Glória 91, CEP 315"
+cesta-br-rico-181-5,BR-RICO,"instituição: Smart Fit Venda Nova, Rua Lourdes Paula Cordeiro 115, Belo H"
+cesta-br-rico-182-6,BR-RICO,"instituição: Cineart Via (Via Shopping Barreiro), Av. Afonso Vaz de Melo"
+cesta-br-rico-183-7,BR-RICO,instituição: Média de restaurantes de BH pesquisados pelo Mercado Mineiro
+cesta-br-rico-184-8,BR-RICO,instituição: Média de restaurantes de BH pesquisados pelo Mercado Mineiro
+cesta-br-rico-186-9,BR-RICO,instituição: Fundação de Parques Municipais e Zoobotânica de BH (Jardim Z
+cesta-br-rico-187-10,outro:Guarapari,"título: Praia do Morro, Guarapari (ES)"
+cesta-br-rico-188-11,BR-SP;BR-MED;BR-RICO,"instituição: FAC-SP, média da região Sudeste"
+cesta-br-rural-r3-147-1,BR-RICO,"instituição: Olimpo_Barbearia, Belo Horizonte"
+cesta-br-rural-r3-147-2,BR-RICO,"instituição: Olimpo_Barbearia, Belo Horizonte"
+cesta-br-rural-r3-147-3,BR-RICO,"instituição: Olimpo_Barbearia, Belo Horizonte"
+cesta-br-rural-r3-148-1,BR-RICO,"instituição: Olimpo_Barbearia, Belo Horizonte"
+cesta-br-rural-181-6,outro:Caruaru,"instituição: Numbeo, Caruaru (PE)"
+cesta-br-rural-183-7,outro:Caruaru,"instituição: Numbeo, Caruaru (PE)"
+cesta-br-rural-184-8,outro:Caruaru,"instituição: Numbeo, Caruaru (PE)"
+cesta-br-rural-r3-186-1,BR-RICO,instituição: Zoobotânica de BH
+cesta-br-rural-187-11,outro:Ilha de Itamaracá,título: Airbnb em Itamaracá
+cesta-br-rural-188-12,outro:Recife,"instituição: Numbeo, Recife"
+cesta-br-rural-199-16,nacional,"Decathlon, loja on-line"
+cesta-br-rural-199-17,nacional,"Decathlon, loja on-line"
+cesta-br-sp-147-3,BR-SP,instituição: Salão Planalto (via Booksy)
+cesta-br-sp-147-4,BR-SP,instituição: Cris cabeleireiro (via Booksy)
+cesta-br-sp-147-5,BR-SP,instituição: Barbearia Oliveira (via Booksy)
+cesta-br-sp-148-6,BR-SP,instituição: Deby Cabeleireira (via Booksy)
+cesta-br-sp-181-1,nacional,"página de planos da rede Smart Fit, sem unidade nem cidade: preço de tabela da rede"
+cesta-br-sp-182-2,BR-SP,instituição: UCI Cinemas
+cesta-br-sp-183-7,BR-SP,"instituição: Numbeo (média de contribuições, São Paulo)"
+cesta-br-sp-184-8,BR-SP,"instituição: Numbeo (média de contribuições, São Paulo)"
+cesta-br-sp-186-9,BR-SP,instituição: Zoo São Paulo
+cesta-br-sp-186-10,BR-SP,"instituição: Numbeo, São Paulo"
+cesta-br-sp-187-11,outro:Praia Grande,"título: Vila Tupi, Praia Grande-SP"
+cesta-br-sp-188-12,outro:Santos,"instituição: Numbeo, Santos-SP"
+cesta-br-sp-199-15,nacional,"Decathlon, site"
+cesta-br-nacional-1-22,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-2-23,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-3-24,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-4-25,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-5-26,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-6-27,nacional,dado do país inteiro: Lojas Pompéia (on-line) — Preço de Meia-calça Selene fio 80 (grossa) (Meia-calça gross
+cesta-br-nacional-7-28,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-8-29,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra e C&A
+cesta-br-nacional-9-30,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-10-31,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-11-32,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-12-33,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-13-34,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-14-35,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-15-36,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-16-37,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-17-38,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra e C&A
+cesta-br-nacional-18-39,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-19-40,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-20-41,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra e C&A
+cesta-br-nacional-21-42,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-22-43,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-24-44,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-25-45,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-27-46,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-28-47,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-29-48,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-30-49,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-31-50,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A e Lojas Torra
+cesta-br-nacional-32-51,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-33-52,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-34-53,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-35-54,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-36-55,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-37-56,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-38-57,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-39-58,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-40-59,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-41-60,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-42-61,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-43-62,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-44-63,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-45-64,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-46-65,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-47-66,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-48-67,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-49-68,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-50-69,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A e Lojas Torra
+cesta-br-nacional-51-70,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-52-71,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-53-72,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-54-73,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-57-74,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-58-75,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-59-76,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-60-77,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-61-78,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-62-79,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-63-80,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-64-81,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-65-82,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-66-83,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Umbro (loja oficial)
+cesta-br-nacional-67-84,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-68-85,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-69-86,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-70-87,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-71-88,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-72-89,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-73-90,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-74-91,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-75-92,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-76-93,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-77-94,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-78-95,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-79-96,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-80-97,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-81-98,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-82-99,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-83-100,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-84-101,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-86-102,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-89-104,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-90-105,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-91-106,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-92-107,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-93-108,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-94-109,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-95-110,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-96-111,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-97-112,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-98-113,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-99-114,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-100-115,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-101-116,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-102-117,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-103-118,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-104-119,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra e C&A
+cesta-br-nacional-105-120,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-106-121,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-107-122,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-108-123,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-109-124,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-110-125,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-111-126,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-113-127,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-114-128,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-116-129,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-117-130,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-118-131,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-119-132,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-120-133,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-121-207,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-122-208,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-123-209,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-124-210,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-125-211,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): C&A
+cesta-br-nacional-126-212,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-127-213,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-128-214,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-129-134,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-130-135,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-131-136,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-132-137,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-133-138,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-134-139,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-135-140,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo (vendedor Hillo)
+cesta-br-nacional-136-141,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-137-142,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-138-143,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-139-144,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-140-145,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-141-146,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-142-147,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-143-148,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-144-149,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-145-150,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos (vendedor FarmaViver)
+cesta-br-nacional-146-151,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-149-152,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-150-153,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-151-154,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-152-155,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-153-156,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-154-157,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-155-158,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Drogaria São Paulo
+cesta-br-nacional-156-159,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-157-160,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-158-161,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-159-162,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-160-163,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-161-164,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos
+cesta-br-nacional-162-165,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Pague Menos (repelente: vendedor FarmaViver)
+cesta-br-nacional-163-166,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-164-167,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-165-168,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-166-169,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-167-170,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-168-171,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-169-172,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-170-173,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-171-174,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (loja oficial Electrolux)
+cesta-br-nacional-172-175,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-173-176,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-174-177,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-175-178,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-176-179,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-177-180,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Atacadão
+cesta-br-nacional-178-181,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-179-182,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-180-215,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-185-216,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Netflix
+cesta-br-nacional-189-217,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-190-218,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-191-219,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Avon, loja oficial on-line"
+cesta-br-nacional-192-220,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-194-221,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Ri Happy (vendedor Noy Brinquedos)
+cesta-br-nacional-195-222,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Ri Happy, Atacadão e Americanas"
+cesta-br-nacional-196-223,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Ri Happy
+cesta-br-nacional-197-224,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Ri Happy (vendedor Noy Brinquedos)
+cesta-br-nacional-198-225,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Ri Happy (vendedor Noy Brinquedos)
+cesta-br-nacional-200-226,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-201-227,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (tablet: Americanas; capa: vendedor Magazine Luiza)
+cesta-br-nacional-202-228,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Google Play
+cesta-br-nacional-203-229,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-204-230,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-205-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor parceiro Belmicro)
+cesta-br-nacional-206-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor parceiro Belmicro)
+cesta-br-nacional-207-3,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (loja oficial Consul)
+cesta-br-nacional-208-4,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-215-5,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (ferro: vendedor Magazine Luiza; tábua: Americanas)
+cesta-br-nacional-216-6,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-217-7,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Mobly)
+cesta-br-nacional-218-8,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Pega Pega Móveis)
+cesta-br-nacional-219-9,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-220-10,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Madeira Madeira)
+cesta-br-nacional-221-11,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-222-12,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Pega Pega Móveis)
+cesta-br-nacional-223-13,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Shop Tend Tudo Móveis)
+cesta-br-nacional-224-14,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor A Costa Rica Colchões)
+cesta-br-nacional-225-15,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Shop Tend Tudo Móveis)
+cesta-br-nacional-226-16,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Multiloja)
+cesta-br-nacional-227-17,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-228-18,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Madeira Madeira)
+cesta-br-nacional-229-19,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Madeira Madeira)
+cesta-br-nacional-230-20,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-231-21,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-232-183,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-233-184,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Lojas Colombo)
+cesta-br-nacional-234-185,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-235-186,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-236-187,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (panelas: vendedor Magazine Luiza; frigideiras: Americanas)
+cesta-br-nacional-237-188,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (facas: Americanas; afiador: vendedor Magazine Luiza)
+cesta-br-nacional-238-189,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-239-190,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-240-191,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-241-192,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-242-193,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-243-194,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-244-195,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-245-196,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-246-197,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-247-198,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-248-199,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-249-200,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendedor Magazine Luiza)
+cesta-br-nacional-250-201,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-251-202,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-252-203,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-253-204,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lojas Torra
+cesta-br-nacional-254-205,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Americanas (vendida pela Americanas)
+cesta-br-nacional-r3-255-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Telhanorte
+cesta-cn-med-147-1,CN-MED,loja ou local de Zhengzhou
+cesta-cn-med-147-2,CN-MED,loja ou local de Zhengzhou
+cesta-cn-med-147-3,CN-MED,loja ou local de Zhengzhou
+cesta-cn-med-148-4,CN-MED,loja ou local de Zhengzhou
+cesta-cn-med-181-5,CN-MED,loja ou local de Zhengzhou
+cesta-cn-med-182-6,nacional,instituição: média nacional dos cinemas (猫眼专业版)
+cesta-cn-med-183-7,CN-MED,loja ou local de Zhengzhou
+cesta-cn-med-184-8,CN-MED,loja ou local de Zhengzhou
+cesta-cn-med-186-9,CN-MED,loja ou local de Zhengzhou
+cesta-cn-med-r3-188-1,outro:Rizhao 日照,"link: Numbeo, 日照 (cidade de Shandong)"
+cesta-cn-pobre-r3-147-1,CN-MED,loja ou local de Zhengzhou
+cesta-cn-pobre-r3-147-2,CN-MED,loja ou local de Zhengzhou
+cesta-cn-pobre-r3-147-3,CN-MED,loja ou local de Zhengzhou
+cesta-cn-pobre-r3-148-1,CN-MED,loja ou local de Zhengzhou
+cesta-cn-pobre-r3-181-1,CN-MED,loja ou local de Zhengzhou
+cesta-cn-pobre-r3-182-1,CN-POBRE,loja ou local em 衡水 (桃城区 ou 武邑县)
+cesta-cn-pobre-183-7,CN-POBRE,loja ou local em 衡水 (桃城区 ou 武邑县)
+cesta-cn-pobre-184-8,CN-POBRE,loja ou local em 衡水 (桃城区 ou 武邑县)
+cesta-cn-pobre-186-9,CN-POBRE,loja ou local em 衡水 (桃城区 ou 武邑县)
+cesta-cn-pobre-r3-188-1,outro:Rizhao 日照,"link: Numbeo, 日照 (cidade de Shandong)"
+cesta-cn-rico-147-1,CN-RICO,loja ou local em Hangzhou
+cesta-cn-rico-147-2,CN-RICO,loja ou local em Hangzhou
+cesta-cn-rico-147-3,CN-RICO,loja ou local em Hangzhou
+cesta-cn-rico-148-4,CN-RICO,loja ou local em Hangzhou
+cesta-cn-rico-181-5,CN-RICO,"título: faixa de preço de Hangzhou (citiesinsider, Hangzhou)"
+cesta-cn-rico-182-6,CN-RICO,loja ou local em Hangzhou
+cesta-cn-rico-183-7,CN-RICO,"link: Numbeo, Hangzhou"
+cesta-cn-rico-184-8,CN-RICO,"link: Numbeo, Hangzhou"
+cesta-cn-rico-186-9,CN-RICO,loja ou local em Hangzhou
+cesta-cn-rico-188-10,outro:Zhoushan 舟山,"link: Numbeo, 舟山"
+cesta-cn-rural-r3-147-1,CN-MED,loja ou local de Zhengzhou
+cesta-cn-rural-r3-147-2,CN-MED,loja ou local de Zhengzhou
+cesta-cn-rural-r3-147-3,CN-MED,loja ou local de Zhengzhou
+cesta-cn-rural-r3-148-1,CN-MED,loja ou local de Zhengzhou
+cesta-cn-rural-r3-181-1,CN-MED,loja ou local de Zhengzhou
+cesta-cn-rural-182-6,CN-RURAL,"link: Numbeo, 临沂 (cidade que contém Tancheng)"
+cesta-cn-rural-183-7,CN-RURAL,loja em 郯城
+cesta-cn-rural-184-8,CN-RURAL,loja em 郯城
+cesta-cn-rural-186-9,CN-RURAL,local em 临沂
+cesta-cn-rural-188-10,outro:Rizhao 日照,"link: Numbeo, 日照 (cidade de Shandong)"
+cesta-cn-rural-r3-193-1,CN-RURAL,local em 临沂
+cesta-cn-sh-147-1,CN-SH,loja ou local em Xangai
+cesta-cn-sh-147-2,CN-SH,loja ou local em Xangai
+cesta-cn-sh-147-3,CN-SH,loja ou local em Xangai
+cesta-cn-sh-148-4,CN-SH,loja ou local em Xangai
+cesta-cn-sh-181-5,CN-SH,loja ou local em Xangai
+cesta-cn-sh-182-6,CN-SH,"título: 大光明七七影城, cinema de Xangai"
+cesta-cn-sh-183-7,CN-SH,"link: Numbeo, Shanghai"
+cesta-cn-sh-184-8,CN-SH,"link: Numbeo, Shanghai"
+cesta-cn-sh-186-9,CN-SH,loja ou local em Xangai
+cesta-cn-sh-188-10,outro:Zhoushan 舟山,"link: Numbeo, 舟山"
+cesta-cn-nacional-1-166,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-2-167,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-3-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 欧迪芬 (preço de referência no 买购网)
+cesta-cn-nacional-4-168,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-5-193,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 浪莎运动旗舰店 (loja da marca), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-6-169,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-7-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 迪卡侬 (preço de referência no 买购网)
+cesta-cn-nacional-r3-8-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 迪卡侬
+cesta-cn-nacional-r3-8-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 迪卡侬
+cesta-cn-nacional-9-68,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-10-170,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-11-175,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-12-176,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-13-171,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-14-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 黛姿茹 (preço de referência no 买购网)
+cesta-cn-nacional-15-172,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-16-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 森马 (preço de referência no 买购网)
+cesta-cn-nacional-17-204,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 三彩自营旗舰店 (京东 自营), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-18-205,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 三彩自营旗舰店 (京东 自营), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-19-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 森马旗舰店 (preço de referência no 买购网)
+cesta-cn-nacional-r3-20-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 森马
+cesta-cn-nacional-r3-20-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 森马
+cesta-cn-nacional-21-69,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-22-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 百图 (preço de referência no 买购网)
+cesta-cn-nacional-23-177,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-24-70,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-r3-25-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 唐狮 (preço de referência no 买购网)
+cesta-cn-nacional-r3-26-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 袋鼠 (preço de referência no 买购网)
+cesta-cn-nacional-r3-26-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-26-3,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-27-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 极为 (preço de referência no 买购网)
+cesta-cn-nacional-28-71,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-29-72,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-30-73,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-31-189,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 卓诗尼 Josiny (京东 自营), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-32-190,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 卓诗尼 Josiny (京东 自营), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-33-188,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 热风 Hotwind (loja da marca no 天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-34-74,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-35-75,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-36-173,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-37-174,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-38-194,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Bananain蕉内自营旗舰店 (京东 自营), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-39-76,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-40-77,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-41-78,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-42-79,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-43-80,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-44-81,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-45-82,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-46-83,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-47-84,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-48-85,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-49-86,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-50-87,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-51-88,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-52-89,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-53-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): GLO-STORY (preço de referência no 买购网)
+cesta-cn-nacional-r3-54-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 稻草人 (preço de referência no 买购网)
+cesta-cn-nacional-r3-55-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 袋鼠 (preço de referência no 买购网)
+cesta-cn-nacional-r3-55-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-55-3,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-56-90,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-57-91,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-58-92,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-59-93,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-60-94,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-61-95,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-62-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Jeep (preço de referência no 买购网)
+cesta-cn-nacional-63-96,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-64-97,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-65-98,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-66-197,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 卡尔美（KELME）官方旗舰店 (loja da marca), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-67-99,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-68-100,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-69-101,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-70-102,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-71-103,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-72-104,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-73-178,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-74-105,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-75-106,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-76-107,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-77-108,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-78-182,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-79-183,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 戴维贝拉 dave&bella (loja da marca no 天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-80-184,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 戴维贝拉 dave&bella (loja da marca no 天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-81-206,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-82-180,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-83-185,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 戴维贝拉 dave&bella (loja da marca no 天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-84-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Wingbose (preço de referência no 买购网)
+cesta-cn-nacional-85-186,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 戴维贝拉 dave&bella (loja da marca no 天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-86-109,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-87-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 户外游 (preço de referência no 买购网)
+cesta-cn-nacional-88-110,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-89-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 伊米伦 (preço de referência no 买购网)
+cesta-cn-nacional-90-111,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-91-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 迪卡侬 (preço de referência no 买购网)
+cesta-cn-nacional-92-192,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-93-112,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-94-113,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-95-114,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-96-115,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-97-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-98-116,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-99-117,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-100-179,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-101-118,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-102-119,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-103-120,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-104-181,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 优衣库UNIQLO旗舰店 (天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-105-121,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-106-122,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-107-123,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r4-108-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 巴拉巴拉旗舰店 (preço de referência no 买购网)
+cesta-cn-nacional-r3-109-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 巴拉巴拉 (preço de referência no 买购网)
+cesta-cn-nacional-110-124,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-111-125,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-112-187,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 戴维贝拉 dave&bella (loja da marca no 天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-113-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Wingbose (preço de referência no 买购网)
+cesta-cn-nacional-r3-114-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 伊米伦
+cesta-cn-nacional-r3-114-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Lemonkid 柠檬宝宝 (preço de referência no 买购网)
+cesta-cn-nacional-115-126,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-116-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 迪卡侬 (preço de referência no 买购网)
+cesta-cn-nacional-117-127,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-118-128,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-119-129,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-120-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-121-191,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 热风 Hotwind (loja da marca no 天猫), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-122-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 七匹狼 (preço de referência no 买购网)
+cesta-cn-nacional-123-164,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 小米箱包旗舰店 (loja da marca), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-124-165,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (90分自营旗舰店), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-125-162,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r3-126-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 阿吉豆 (preço de referência no 买购网)
+cesta-cn-nacional-r3-126-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 卡西欧 (preço de referência no 买购网)
+cesta-cn-nacional-127-207,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 小米箱包旗舰店 (loja da marca), preço de referência lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-128-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 小龙哈彼自营旗舰店 (preço de referência no 买购网)
+cesta-cn-nacional-129-140,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-130-141,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-131-142,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-132-143,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-133-144,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-134-145,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-135-146,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-136-147,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-137-148,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-138-149,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista do 什么值得买)
+cesta-cn-nacional-139-150,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-140-151,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 值得买排行 do 什么值得买)
+cesta-cn-nacional-141-61,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-142-152,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-143-153,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-144-154,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço da lista 全网排行 do 什么值得买)
+cesta-cn-nacional-r3-145-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 冰希黎 (preço de referência no 买购网)
+cesta-cn-nacional-r3-146-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 章华 (preço de referência no 买购网)
+cesta-cn-nacional-149-62,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-r4-150-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 麦天家居旗舰店 (preço de referência no 买购网)
+cesta-cn-nacional-r4-151-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京喜自营官方店 (preço de referência no 买购网)
+cesta-cn-nacional-152-63,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-153-155,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (宝洁自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-154-159,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (可孚自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-r4-155-1,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (MR.GREEN自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-r4-155-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 悠珂思自营旗舰店 (preço de referência no 买购网)
+cesta-cn-nacional-156-64,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-157-201,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (冷酸灵自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-158-65,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-159-66,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-160-67,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-161-160,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (碧芭宝贝自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-r3-162-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 礼姿 (preço de referência no 买购网)
+cesta-cn-nacional-r4-162-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 1药网 (111.com.cn)
+cesta-cn-nacional-163-48,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-164-156,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (超能自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-165-49,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-166-50,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-167-157,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (白猫自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-168-51,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-169-158,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (老管家自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-170-202,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 自营 (威猛先生家庭清洁自营旗舰店), preço lido no 买购网 (maigoo)"
+cesta-cn-nacional-171-52,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-172-53,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-173-54,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-174-55,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-175-56,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-176-57,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-177-58,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-178-59,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-179-60,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-180-130,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 小米商城 (loja oficial)
+cesta-cn-nacional-185-198,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 爱奇艺 (preço publicado na imprensa: 界面新闻)
+cesta-cn-nacional-189-131,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): JD 京东 (loja de terceiro)
+cesta-cn-nacional-190-132,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): JD 京东 (loja de terceiro)
+cesta-cn-nacional-191-133,nacional,"preço de alcance nacional (lugar nacional em data/precos_cesta.csv): JD 京东, pelo comparador 全网比价 do 什么值得买"
+cesta-cn-nacional-192-199,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): JD 京东 (loja de terceiro)
+cesta-cn-nacional-194-134,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-r3-195-1,nacional,dado do país inteiro: 曼恒 (preço de referência no 买购网) — Preço de Bolo: 曼恒 6寸 儿童翻糖蛋糕 兔子 (Aniversário da própria crian
+cesta-cn-nacional-r4-195-2,nacional,dado do país inteiro: IKEA 中国 — Preço de Presente: IKEA LILLABO 利乐宝 玩具火车3件套 (Aniversário da
+cesta-cn-nacional-196-135,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-197-136,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-198-137,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-200-138,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-201-139,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 小米商城 (loja oficial)
+cesta-cn-nacional-r4-202-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): App Store China (Apple)
+cesta-cn-nacional-203-161,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选
+cesta-cn-nacional-204-163,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 博库网 (loja on-line do 新华书店 de Zhejiang)
+cesta-cn-nacional-205-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (preço lido no comparador 全网比价 do 什么值得买)
+cesta-cn-nacional-206-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (via 什么值得买) + 网易严选
+cesta-cn-nacional-207-3,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (via 什么值得买)
+cesta-cn-nacional-208-4,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (via 什么值得买)
+cesta-cn-nacional-213-5,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 小米商城 (loja oficial)
+cesta-cn-nacional-214-6,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 京东 (via 什么值得买)
+cesta-cn-nacional-215-7,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 网易严选 + 宜家
+cesta-cn-nacional-216-8,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-217-9,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-218-10,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-219-11,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-220-12,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-221-13,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-222-14,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-223-15,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-224-16,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-225-17,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-226-18,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-227-19,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-228-20,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-229-21,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-230-22,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-231-23,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-232-24,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-233-25,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-234-26,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-235-27,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-236-28,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-237-29,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-238-30,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-239-31,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-240-32,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-241-33,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-242-34,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-243-35,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-244-36,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-245-37,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-246-38,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-247-39,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-248-40,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-249-41,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-250-42,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-251-43,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-252-44,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-253-45,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-254-46,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-cn-nacional-255-47,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): 宜家 IKEA
+cesta-us-med-147-1,US-MED,"instituição: Great Clips Chisholm Trail Ranch (9609 Red Dirt Rd, Fort Wor"
+cesta-us-med-147-2,US-MED,"instituição: Great Clips Chisholm Trail Ranch (9609 Red Dirt Rd, Fort Wor"
+cesta-us-med-147-3,US-MED,"instituição: Great Clips Chisholm Trail Ranch (9609 Red Dirt Rd, Fort Wor"
+cesta-us-med-148-4,US-MED,"instituição: Great Clips Chisholm Trail Ranch (9609 Red Dirt Rd, Fort Wor"
+cesta-us-med-181-5,US-MED,instituição: Planet Fitness Fort Worth (Wedgewood)
+cesta-us-med-182-6,US-MED,"instituição: Cinemark Rave Ridgmar 13 and XD (2300 Green Oaks Rd, Fort Wo"
+cesta-us-med-183-7,US-MED,instituição: Babe's Chicken Dinner House North Richland Hills (6700 NE Lo
+cesta-us-med-184-8,US-MED,instituição: Babe's Chicken Dinner House North Richland Hills (6700 NE Lo
+cesta-us-med-186-9,US-MED,instituição: Fort Worth Zoo
+cesta-us-med-186-10,US-MED;US-POBRE,"Whataburger, rede texana; preço de cardápio de site de terceiros, sem loja (vale para o Texas)"
+cesta-us-med-187-11,outro:Galveston,"título: Airbnb, condomínios de Galveston, TX"
+cesta-us-med-188-12,outro:Galveston,"instituição: Shrimp N Stuff, Galveston"
+cesta-us-med-188-13,outro:Galveston,"instituição: Shrimp N Stuff, Galveston"
+cesta-us-med-193-14,US-MED,instituição: Emler Swim School Fort Worth
+cesta-us-med-r3-199-1,US-MED,instituição: Emler Swim School Fort Worth
+cesta-us-med-r3-199-2,US-MED,instituição: Arlington Soccer Association (Tarrant County)
+cesta-us-med-r3-199-3,nacional,"instituição: Target, busca em target.com sem loja indicada"
+cesta-us-med-r3-199-4,nacional,"instituição: Target, busca em target.com sem loja indicada"
+cesta-us-ny-147-1,US-NY,"instituição: Sky's Extensions, 1115 Flatbush Ave, Brooklyn (via Booksy)"
+cesta-us-ny-147-2,US-NY,"instituição: Arthur cutz, 156-20 45th Ave, Flushing, Queens (via Booksy)"
+cesta-us-ny-147-3,US-NY,"instituição: Arthur cutz, 156-20 45th Ave, Flushing, Queens (via Booksy)"
+cesta-us-ny-148-4,US-NY,"instituição: Arthur cutz, 156-20 45th Ave, Flushing, Queens (via Booksy)"
+cesta-us-ny-181-5,US-NY,"instituição: Planet Fitness, clubes de Queens (Glen Oaks, Wyckoff, Fresh"
+cesta-us-ny-182-6,US-NY,"instituição: Cinemart Cinemas, 106-03 Metropolitan Ave, Forest Hills, Que"
+cesta-us-ny-183-7,US-NY,"instituição: Numbeo, New York (cidade)"
+cesta-us-ny-184-8,US-NY,"instituição: Numbeo, New York (cidade)"
+cesta-us-ny-186-9,US-NY,"instituição: Bronx Zoo (Wildlife Conservation Society), Bronx"
+cesta-us-ny-r3-187-1,"outro:Wildwood Crest, Nova Jersey","instituição: Compass Motel, Wildwood Crest, NJ (litoral do sul de NJ)"
+cesta-us-ny-188-11,outro:Atlantic City,"título: Numbeo, Atlantic City"
+cesta-us-ny-193-12,US-NY,"instituição: Rockaway YMCA, Queens"
+cesta-us-ny-199-13,US-NY,"instituição: Coney Island YMCA, Brooklyn"
+cesta-us-ny-199-14,US-NY,"instituição: Ridgewood YMCA, Queens"
+cesta-us-ny-199-15,nacional,instituição: Target on-line (vende no país); título cita imposto de NYC
+cesta-us-ny-199-16,nacional,instituição: Target on-line (vende no país); título cita imposto de NYC
+cesta-us-pobre-147-1,US-POBRE,"instituição: On Stage Hair Design, 178 S Dowlen Rd, Beaumont TX"
+cesta-us-pobre-147-2,US-POBRE,"instituição: Best Little Hair House In Texas, 8085 Eastex Fwy, Beaumont T"
+cesta-us-pobre-147-3,US-POBRE,"instituição: Best Little Hair House In Texas, 8085 Eastex Fwy, Beaumont T"
+cesta-us-pobre-148-4,US-POBRE,"instituição: On Stage Hair Design, 178 S Dowlen Rd, Beaumont TX"
+cesta-us-pobre-181-5,US-POBRE,"instituição: Crunch Fitness Beaumont, 4191 N Dowlen Rd, Beaumont TX"
+cesta-us-pobre-182-6,US-POBRE,"instituição: Regal Star, 4455 Dowlen Rd, Beaumont TX"
+cesta-us-pobre-183-7,US-POBRE,instituição: Média de Beaumont TX no Numbeo (11 colaboradores nos últimos
+cesta-us-pobre-184-8,US-POBRE,instituição: Média de Beaumont TX no Numbeo (11 colaboradores nos últimos
+cesta-us-pobre-186-9,US-POBRE,"instituição: Gator Country Adventure Park & Sanctuary, 21159 FM 365, Beau"
+cesta-us-pobre-187-10,outro:Galveston,"título: Airbnb, Galveston TX"
+cesta-us-pobre-188-11,outro:Galveston,"instituição: Numbeo, Galveston TX"
+cesta-us-pobre-r3-193-1,US-MED,instituição: Emler Swim School Fort Worth
+cesta-us-pobre-r3-199-1,US-MED,instituição: Emler Swim School Fort Worth
+cesta-us-pobre-r3-199-2,US-MED,instituição: Arlington Soccer Association (Tarrant County)
+cesta-us-pobre-r3-199-3,nacional,"instituição: Target, busca em target.com sem loja indicada"
+cesta-us-pobre-r3-199-4,nacional,"instituição: Target, busca em target.com sem loja indicada"
+cesta-us-rico-147-1,US-RICO,"instituição: Great Clips (4620 Nicollet Ave S, Minneapolis)"
+cesta-us-rico-147-2,US-RICO,"instituição: Great Clips (4620 Nicollet Ave S, Minneapolis)"
+cesta-us-rico-147-3,US-RICO,"instituição: Great Clips (4620 Nicollet Ave S, Minneapolis)"
+cesta-us-rico-148-4,US-RICO,"instituição: Great Clips (4620 Nicollet Ave S, Minneapolis)"
+cesta-us-rico-181-5,US-RICO,instituição: Planet Fitness Minneapolis (Northeast; Minnehaha)
+cesta-us-rico-182-6,US-RICO,instituição: Mann Theatres Edina (condado de Hennepin)
+cesta-us-rico-183-7,US-RICO,"instituição: Numbeo, Minneapolis (média de 78 colaboradores; atualizado e"
+cesta-us-rico-184-8,US-RICO,"instituição: Numbeo, Minneapolis (Meal at an Inexpensive Restaurant, $21,"
+cesta-us-rico-186-9,US-RICO,"instituição: SEA LIFE Minnesota (Mall of America, Bloomington, condado de Hennepin) e Numbeo Minneapolis"
+cesta-us-rico-187-10,"outro:Nisswa, Minnesota","instituição: Fritz's Resort, Nisswa, MN (região de Brainerd)"
+cesta-us-rico-188-11,"outro:Brainerd, Minnesota","instituição: Numbeo, Brainerd MN"
+cesta-us-rico-193-12,US-RICO,instituição: YMCA of the North (unidades de Minneapolis e Southdale/Edina
+cesta-us-rico-r3-199-1,US-RICO,instituição: YMCA of the North (unidades de Minneapolis e Southdale/Edina
+cesta-us-rico-r3-199-2,US-RICO,instituição: Minneapolis United
+cesta-us-rico-r3-199-3,nacional,"instituição: Target, busca em target.com sem loja indicada"
+cesta-us-rural-147-4,"outro:interior de Indiana (Lawrenceburg, Dale, Wanatah, Lizton)","instituição: salões do interior de Indiana na Fresha, cidades fora do Fountain County"
+cesta-us-rural-147-5,"outro:interior de Indiana (Lawrenceburg, Dale, Wanatah, Lizton)","instituição: salões do interior de Indiana na Fresha, cidades fora do Fountain County"
+cesta-us-rural-147-6,"outro:interior de Indiana (Lawrenceburg, Dale, Wanatah, Lizton)","instituição: salões do interior de Indiana na Fresha, cidades fora do Fountain County"
+cesta-us-rural-148-7,"outro:interior de Indiana (Lawrenceburg, Dale, Wanatah, Lizton)","instituição: salões do interior de Indiana na Fresha, cidades fora do Fountain County"
+cesta-us-rural-r3-181-1,US-RICO,instituição: Planet Fitness Minneapolis
+cesta-us-rural-182-1,US-RURAL,"instituição: Devon Theatre, 107 W Mill St, Attica (Fountain County), IN"
+cesta-us-rural-183-2,US-RURAL,"instituição: Beef House Restaurant, 16501 N State Road 63, Covington, IN"
+cesta-us-rural-184-3,US-RURAL,"instituição: Beef House Restaurant, 16501 N State Road 63, Covington, IN"
+cesta-us-rural-r3-186-1,US-RICO,"instituição: SEA LIFE Minnesota (Bloomington, Hennepin) e Numbeo Minneapolis"
+cesta-us-rural-187-10,"outro:Michigan City, Indiana","título: Airbnb em Michigan City, IN"
+cesta-us-rural-188-11,nacional,"instituição: GSA, diária padrão federal dos EUA (título cita Michigan City como destino)"
+cesta-us-rural-r3-199-1,US-RICO,instituição: YMCA of the North (unidades de Minneapolis e Southdale/Edina
+cesta-us-rural-r3-199-2,US-RICO,instituição: Minneapolis United
+cesta-us-rural-r3-199-3,nacional,"instituição: Target, busca em target.com sem loja indicada"
+cesta-us-nacional-1-26,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-2-27,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-3-28,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-4-29,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-5-30,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-6-31,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-7-32,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-8-33,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-9-34,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-10-35,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-11-36,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-12-37,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-13-38,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-14-39,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-15-40,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-16-41,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-17-42,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-18-43,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-19-44,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-20-45,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-21-46,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-22-47,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-23-48,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-24-49,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-25-50,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-26-51,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-27-52,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-28-53,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-29-54,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-30-55,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-31-56,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-32-57,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-33-58,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-34-59,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-35-60,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-36-61,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-37-62,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-38-63,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-39-64,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-40-65,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-41-66,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-42-67,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-43-68,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-44-69,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-45-70,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-46-71,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-47-72,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-48-73,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-49-74,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-50-75,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-51-76,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-52-77,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-53-78,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-54-79,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-55-94,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-56-80,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-57-81,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-58-82,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-59-83,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-60-84,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-61-85,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-62-86,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-63-87,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-64-88,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-65-89,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-66-90,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-67-91,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-68-92,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-69-93,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-70-95,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-71-96,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-72-97,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-73-98,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-74-99,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-75-100,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-76-101,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-77-102,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-78-103,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-79-104,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-80-105,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-81-106,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-82-107,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-83-108,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-84-109,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-85-110,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-86-111,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-87-112,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-88-113,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-89-114,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-90-115,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-91-116,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-92-117,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-93-118,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-94-119,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-95-120,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-96-121,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-97-122,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-98-123,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-99-124,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-100-125,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-101-126,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-102-127,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-103-128,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-104-129,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-105-130,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-106-131,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-107-132,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-108-133,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-109-134,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-110-135,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-111-136,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-112-137,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-113-138,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-114-139,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedores parceiros)
+cesta-us-nacional-115-140,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-116-141,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-117-142,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-118-143,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-119-144,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-120-145,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-121-219,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-122-220,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-123-221,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-124-222,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-125-223,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-126-224,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-127-225,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-128-226,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-129-146,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-130-147,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-131-148,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-132-149,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-133-150,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-134-151,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-135-152,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-136-153,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-137-154,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-138-155,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-139-156,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-140-157,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-141-158,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-142-159,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-143-160,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-144-161,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-145-162,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-146-163,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-149-164,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-150-165,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-151-166,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-152-167,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-153-168,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-154-169,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-155-170,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-156-171,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-157-172,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-158-173,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-159-174,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-160-175,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-161-176,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-162-177,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-163-178,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-164-179,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-165-180,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-166-181,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-167-182,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-168-183,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-169-184,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-170-185,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-171-186,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-172-187,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-173-188,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-174-189,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-175-190,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-176-191,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-177-192,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-178-193,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-179-194,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-180-227,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-r3-185-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Netflix
+cesta-us-nacional-189-228,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Walmart.com (vendido pelo Walmart)
+cesta-us-nacional-190-229,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Walmart.com (vendido pelo Walmart)
+cesta-us-nacional-191-230,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-192-231,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-194-232,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-195-233,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-196-234,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-197-235,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-198-236,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-200-237,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-201-238,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target (vendedor parceiro)
+cesta-us-nacional-202-239,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Nintendo (nintendo.com)
+cesta-us-nacional-203-240,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-204-241,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-205-1,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Abt (abt.com)
+cesta-us-nacional-206-2,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Abt (abt.com)
+cesta-us-nacional-207-3,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Abt (abt.com)
+cesta-us-nacional-208-7,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-209-8,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Staples
+cesta-us-nacional-210-6,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-211-5,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Abt (abt.com)
+cesta-us-nacional-212-4,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Abt (abt.com)
+cesta-us-nacional-213-242,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): HVACDirect (hvacdirect.com)
+cesta-us-nacional-215-9,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-216-10,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-217-11,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-218-12,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-219-13,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-220-14,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-221-15,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-222-16,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-223-17,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-224-18,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-225-19,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-226-20,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-227-21,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-228-22,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-229-23,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-230-24,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-231-25,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA e Target
+cesta-us-nacional-232-195,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-233-196,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-234-197,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-235-198,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-236-199,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA e Target
+cesta-us-nacional-237-200,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-238-201,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-239-202,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-240-203,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-241-204,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-242-205,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): IKEA
+cesta-us-nacional-243-206,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-244-207,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-245-208,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-246-209,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-247-210,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-248-211,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-249-212,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-250-213,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-251-214,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-252-215,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-253-216,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-254-217,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+cesta-us-nacional-255-218,nacional,preço de alcance nacional (lugar nacional em data/precos_cesta.csv): Target
+dwi-wwf-dlh,internacional,país da fonte: INT; WWF (conta do próprio projeto)
+dwi-owid-pobreza-3usd,internacional,país da fonte: INT; Our World in Data (World Bank Poverty and Inequality Platfor
+dwi-owid-dieta-saudavel,internacional,país da fonte: INT; Our World in Data (FAO e Banco Mundial)
+dwi-owid-horas-pwt,internacional,país da fonte: INT; Our World in Data (Penn World Table)
+dwi-un-sdg-541,internacional,"país da fonte: INT; Nações Unidas, base de dados dos ODS"
+dwi-owid-gini-pip,internacional,país da fonte: INT; Our World in Data (World Bank Poverty and Inequality Platfor
+dwi-ilo-sdg-1041,internacional,país da fonte: INT; Organização Internacional do Trabalho (ILOSTAT)
+dwi-ilo-sdg-131,internacional,país da fonte: INT; Organização Internacional do Trabalho (ILOSTAT)
+dwi-owid-gasto-bolso-saude,internacional,"país da fonte: INT; Our World in Data (OMS, Global Health Expenditure Database)"
+dwi-owid-uhc,internacional,"país da fonte: INT; Our World in Data (OMS, Global Health Observatory)"
+dwi-owid-gasto-educacao,internacional,país da fonte: INT; Our World in Data (UNESCO Institute for Statistics)
+dwi-owid-expectativa-vida,internacional,"país da fonte: INT; Our World in Data (ONU, World Population Prospects)"
+dwi-owid-homicidios,internacional,país da fonte: INT; Our World in Data (UNODC)
+dwi-owid-idh,internacional,"país da fonte: INT; Our World in Data (PNUD, Human Development Report 2025)"
+dwi-owid-inseguranca-alimentar,internacional,país da fonte: INT; Our World in Data (FAO)
+ppp-imf-weo-2026-10,internacional,país da fonte: INT; Fundo Monetário Internacional (FMI)
+ppp-fred-dexbzus,internacional,"país da fonte: INT; Federal Reserve Bank of St. Louis (FRED), dados do Federal R"
+ppp-fred-dexchus,internacional,"país da fonte: INT; Federal Reserve Bank of St. Louis (FRED), dados do Federal R"
+us-census-api-rotulos,nacional,"link: API da ACS 2025, variáveis do país"
+us-irs-ir2024-273,nacional,"instituição: IRS, regra federal"
+us-irs-deducoes-2025,nacional,"instituição: IRS, regra federal"
+us-irs-ctc,nacional,"instituição: IRS, regra federal"
+us-irs-i1040s8-2025,nacional,"instituição: IRS, regra federal"
+us-irs-p15-2025,nacional,"instituição: IRS, regra federal"
+us-nydtf-it201i-2025,US-NY,"instituição: NY State Department of Taxation and Finance, estado de NY"
+us-nydtf-it213i-2025,US-NY,"instituição: NY State Department of Taxation and Finance, estado de NY"
+us-nypfl-2025,US-NY,"instituição: NY State Paid Family Leave, estado de NY"
+us-nywcb-dbl,US-NY,"instituição: NY State Workers' Compensation Board, estado de NY"
+us-mndor-faixas,US-RICO,"instituição: Minnesota Department of Revenue, estado de MN"
+us-mndor-2025-deducoes,US-RICO,"instituição: Minnesota Department of Revenue, estado de MN"
+us-mndor-ctc,US-RICO,"instituição: Minnesota Department of Revenue, estado de MN"
+br-ibge-sidra-9455,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-sis2025-t15,nacional,"título: Grandes Regiões, UFs e capitais (inclui SP e BH, AM, PE, MG, SP)"
+br-ibge-pnadc-4660-novos,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-pnadc-10369-novos,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-censo2010-3557,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+br-ibge-censo2022-10289-novos,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+cn-chinatax-iit-law,nacional,"instituição: 国家税务总局, norma central"
+cn-gov-gongbao-2018-61,nacional,"instituição: 国务院, norma central"
+cn-chinatax-guofa-2023-13,nacional,"instituição: 国务院, norma central"
+cn-chinatax-guofa-2018-41,nacional,"instituição: 国务院, norma central"
+cn-jstax-guofa-2022-8,nacional,"instituição: 国务院, norma central"
+cn-gov-guofa-2005-38,nacional,"instituição: 国务院, norma central"
+cn-chinatax-guofa-1998-44,nacional,"instituição: 国务院, norma central"
+cn-zz-gjj-2025,CN-MED,instituição: 郑州
+cn-hz-gjj-2025-hznews,CN-RICO,instituição: 杭州
+cn-sh-gjj-2026qa-thepaper,CN-SH,instituição: 上海
+cn-sh-shebao-2025-thepaper,CN-SH,"instituição: conteúdo do 随申办 (Xangai), via 青浦税务"
+br-mte-rais-2025-vinculos,nacional,"RAIS, arquivos de SP, MG/ES/RJ, Nordeste e Norte"
+br-lei-9250-art10,nacional,norma federal (Planalto)
+br-lei-8134-art16,nacional,norma federal (Planalto)
+us-in-dor-ct40-2025,US-RURAL,"instituição: Indiana Department of Revenue, tabela dos condados de Indiana"
+us-tx-const-art8-24a,US-MED;US-POBRE,"título: Constituição do Texas, estado do Texas"
+us-in-dor-it40-2025,US-RURAL,"instituição: Indiana Department of Revenue, estado de Indiana"
+us-irs-i1040sca-2025,nacional,"instituição: IRS, regra federal"
+us-nydtf-it196i-2025,US-NY,"instituição: NY State Department of Taxation and Finance, estado de NY"
+cn-sh-rsj-base2025,CN-SH,instituição: 上海
+cn-sh-rsj-faq-bili,CN-SH,instituição: 上海
+cn-sh-gjj-2025,CN-SH,instituição: 上海
+cn-ha-base2025,CN-MED,instituição: 河南 (província de Zhengzhou)
+cn-zz-renshe-bili,CN-MED,instituição: 郑州
+cn-ha-shiye-2024,CN-MED,instituição: 河南 (província de Zhengzhou)
+cn-zj-base2025,CN-RICO,instituição: 浙江 (província de Hangzhou)
+cn-zj-base2025-jiedu,CN-RICO,instituição: 浙江 (província de Hangzhou)
+cn-hz-yibao-2020,CN-RICO,instituição: 杭州
+cn-zj-shiye-2024,CN-RICO,instituição: 浙江 (província de Hangzhou)
+cn-hz-gjj-nianbao2025,CN-RICO,instituição: 杭州
+cn-he-shiye-2025,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-hs-gjj-2025-sina,CN-POBRE,título: 住房公积金 de Hengshui
+cn-sd-base2025,CN-RURAL,instituição: 山东 (província de Linyi)
+cn-ly-yibao,CN-RURAL,instituição: 临沂
+cn-sd-shiye-2024,CN-RURAL,instituição: 山东 (província de Linyi)
+cn-ly-gjj-2025,CN-RURAL,instituição: 临沂
+cn-gov-gjj-tiaoli,nacional,"instituição: 国务院; regulamento nacional do fundo de habitação (国务院令 第350号), só publicado no site do governo de Xangai"
+cn-stats-gongzi-zonge,nacional,"instituição: 国家统计局, norma do país"
+cn-ha-tjnj-2024-0416,CN-MED,instituição: 河南 (província de Zhengzhou)
+cn-hz-tjj-pjgz-2025-siying,CN-RICO,instituição: 杭州
+cn-hb-tjj-gongzi-2024,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-sd-tjnj-2025-0409,CN-RURAL,instituição: 山东 (província de Linyi)
+cn-peso-privadas-sd-2024,CN-RURAL,instituição: conta do projeto com dados oficiais de Shandong
+us-irs-eitc-2025,nacional,"instituição: IRS, regra federal"
+us-usc-26-32,nacional,"título: U.S. Code, lei federal"
+cn-zz-tjj-pjgz-2025,CN-MED,instituição: 郑州
+cn-hb-tjj-gongzi-2025,CN-POBRE,instituição: 河北 (província de Hengshui)
+cn-sd-tjj-gongzi-2025,CN-RURAL,instituição: 山东 (província de Linyi)

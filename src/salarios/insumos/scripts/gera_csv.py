@@ -1,0 +1,391 @@
+# Gera fontes.csv, buscas.csv, trabalhadores.csv e salario_br.csv da tarefa 1.1.3.
+# Os números vêm das saídas de acs_trabalhadores.py, acs_b23008.py, censo2010_tempo_integral.py
+# e das tabelas em brutos/ (lidas nesta sessão). Uso: python -I gera_csv.py <pasta_1.1.3>
+import csv, os, sys, json
+
+base = sys.argv[1]
+D = '2026-11-12'
+PD = 'domínio público (governo federal dos EUA)'
+ACS1 = 'https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/'
+ACS5 = 'https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/'
+
+fontes = [
+ # ---------- EUA: trabalhadores ----------
+ ['us-census-acs2025-b23007', 'U.S. Census Bureau, American Community Survey',
+  'ACS 2025, estimativas de 1 ano, tabela B23007: famílias por presença de filhos próprios menores de 18 anos, tipo de família e situação de emprego de cada cônjuge (arquivo-resumo por tabela)',
+  ACS1 + 'acsdt1y2025-b23007.dat', 'US', 'en', 'oficial',
+  'Pesquisa domiciliar oficial, a mesma da B20018 já usada no salário; dá quantos dos dois cônjuges estão ocupados nos casais com filhos menores de 18 anos, com recorte da região metropolitana e dos condados com mais de 65 mil habitantes',
+  'us-census-acs2025-b23009; us-census-acs2025-b23008',
+  'A B23009 conta quem trabalhou nos últimos 12 meses em toda a família (entra filho mais velho e outro parente); a B23008 conta pais na força de trabalho (entra desempregado), por criança e não por família',
+  'terminal', D, 'brutos/acsdt1y2025-b23007_lugares.csv', PD],
+ ['us-census-acs2025-b23009', 'U.S. Census Bureau, American Community Survey',
+  'ACS 2025, estimativas de 1 ano, tabela B23009: famílias por presença de filhos próprios menores de 18 anos, tipo de família e número de trabalhadores na família nos últimos 12 meses',
+  ACS1 + 'acsdt1y2025-b23009.dat', 'US', 'en', 'oficial',
+  'Única tabela da ACS com o número de trabalhadores por família de casal com filhos; variante da B23007 que conta o ano inteiro',
+  'us-census-acs2025-b23007', 'A B23007 olha só a semana da pesquisa e só os dois cônjuges', 'terminal', D,
+  'brutos/acsdt1y2025-b23009_lugares.csv', PD],
+ ['us-census-acs2025-b23008', 'U.S. Census Bureau, American Community Survey',
+  'ACS 2025, estimativas de 1 ano, tabela B23008: filhos próprios menores de 18 anos por idade (menores de 6 e de 6 a 17), arranjo de moradia e condição dos pais na força de trabalho',
+  ACS1 + 'acsdt1y2025-b23008.dat', 'US', 'en', 'oficial',
+  'Única tabela da ACS com o corte de crianças menores de 6 anos, mais perto da criança de 2 anos da família de referência',
+  'us-census-acs2025-b23007', 'A B23007 não separa a idade dos filhos', 'terminal', D,
+  'brutos/acsdt1y2025-b23008_lugares.csv', PD],
+ ['us-census-acs2024-5y-b23007', 'U.S. Census Bureau, American Community Survey',
+  'ACS 2020-2024, estimativas de 5 anos, tabela B23007 (mesmo conteúdo da versão de 1 ano)',
+  ACS5 + 'acsdt5y2024-b23007.dat', 'US', 'en', 'oficial',
+  'Fountain County, Indiana (16,6 mil habitantes) não sai nas estimativas de 1 ano; a de 5 anos é a única com o condado',
+  'us-census-acs2025-b23007', 'A de 1 ano só cobre áreas com 65 mil habitantes ou mais', 'terminal', D,
+  'brutos/acsdt5y2024-b23007_lugares.csv', PD],
+ ['us-census-acs2024-5y-b23009', 'U.S. Census Bureau, American Community Survey',
+  'ACS 2020-2024, estimativas de 5 anos, tabela B23009', ACS5 + 'acsdt5y2024-b23009.dat', 'US', 'en', 'oficial',
+  'Mesmo motivo da us-census-acs2024-5y-b23007', 'us-census-acs2025-b23009', 'Sem Fountain County', 'terminal', D,
+  'brutos/acsdt5y2024-b23009_lugares.csv', PD],
+ ['us-census-acs2024-5y-b23008', 'U.S. Census Bureau, American Community Survey',
+  'ACS 2020-2024, estimativas de 5 anos, tabela B23008', ACS5 + 'acsdt5y2024-b23008.dat', 'US', 'en', 'oficial',
+  'Mesmo motivo da us-census-acs2024-5y-b23007', 'us-census-acs2025-b23008', 'Sem Fountain County', 'terminal', D,
+  'brutos/acsdt5y2024-b23008_lugares.csv', PD],
+ ['us-census-api-rotulos', 'U.S. Census Bureau',
+  'API da ACS 2025 (1 ano): rótulos das variáveis dos grupos B23007, B23008 e B23009',
+  'https://api.census.gov/data/2025/acs/acs1/groups/B23007.json', 'US', 'en', 'oficial',
+  'Os arquivos-resumo só trazem códigos (B23007_E005 etc.); os rótulos saem da API (mesmo endereço com B23008 e B23009)',
+  '', '', 'terminal', D, '', PD],
+ # ---------- EUA: impostos ----------
+ ['us-irs-ir2024-273', 'Internal Revenue Service (IRS)',
+  'IR-2024-273, IRS releases tax inflation adjustments for tax year 2025 (faixas do imposto de renda federal de 2025)',
+  'https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025', 'US', 'en', 'oficial',
+  'Faixas oficiais de 2025 (Revenue Procedure 2024-40); a lei de julho de 2025 mudou a dedução padrão, mas não as faixas',
+  'us-irs-deducoes-2025', 'A dedução padrão deste comunicado (US$ 30.000 para casal) foi substituída pela da lei de 4/7/2025 (Public Law 119-21)',
+  'terminal', D, 'brutos/irs_ir2024273_2025_brackets.html', PD],
+ ['us-irs-deducoes-2025', 'Internal Revenue Service (IRS)',
+  'New and enhanced deductions for individuals (dedução padrão de 2025 depois da Public Law 119-21)',
+  'https://www.irs.gov/newsroom/new-and-enhanced-deductions-for-individuals', 'US', 'en', 'oficial',
+  'Dedução padrão de 2025 já com a lei de julho de 2025, e as novas deduções de hora extra e gorjeta', 'us-irs-ir2024-273',
+  'Valor anterior à lei', 'terminal', D, 'brutos/irs_2025_standard_deduction.html', PD],
+ ['us-irs-ctc', 'Internal Revenue Service (IRS)', 'Child Tax Credit (página do crédito por filho, ano de 2025)',
+  'https://www.irs.gov/credits-deductions/individuals/child-tax-credit', 'US', 'en', 'oficial',
+  'Valor de 2025 do crédito por filho, da parte reembolsável e dos limites de renda', 'us-irs-i1040s8-2025',
+  'As instruções trazem a conta da parte reembolsável; a página traz os valores', 'terminal', D,
+  'brutos/irs_child_tax_credit.html', PD],
+ ['us-irs-i1040s8-2025', 'Internal Revenue Service (IRS)',
+  '2025 Instructions for Schedule 8812 (Form 1040), Credits for Qualifying Children and Other Dependents',
+  'https://www.irs.gov/pub/irs-pdf/i1040s8.pdf', 'US', 'en', 'oficial',
+  'Regra da parte reembolsável do crédito por filho: 15% da renda do trabalho acima de US$ 2.500', '', '',
+  'terminal', D, '', PD + '; PDF lido e não guardado (232.376 bytes)'],
+ ['us-irs-p15-2025', 'Internal Revenue Service (IRS)', "Publication 15 (2025), (Circular E), Employer's Tax Guide",
+  'https://www.irs.gov/pub/irs-prior/p15--2025.pdf', 'US', 'en', 'oficial',
+  'Teto da Previdência (Social Security) de 2025, que faltava no inventário (fonte us-irs-fica traz só o de 2026)',
+  'https://www.ssa.gov/oact/cola/cbb.html', 'A página da Previdência (SSA) recusou o terminal na rodada anterior',
+  'terminal', D, '', PD + '; PDF lido e não guardado (1.638.723 bytes)'],
+ ['us-nydtf-it201i-2025', 'New York State Department of Taxation and Finance',
+  'Instructions for Form IT-201 (2025), versão HTML: dedução padrão, isenção por dependente, tabelas do imposto do estado e da cidade de Nova York, créditos de moradia (household) e crédito escolar da cidade',
+  'https://www.tax.ny.gov/forms/html-instructions/2025/it/it201i-2025.htm', 'US', 'en', 'oficial',
+  'Texto oficial das regras de 2025 do imposto de renda do estado e da cidade de Nova York', '', '', 'terminal', D,
+  'brutos/ny_it201i_2025.htm', ''],
+ ['us-nydtf-it213i-2025', 'New York State Department of Taxation and Finance',
+  'Instructions for Form IT-213 (2025), Claim for Empire State Child Credit',
+  'https://www.tax.ny.gov/forms/html-instructions/2025/it/it213i-2025.htm', 'US', 'en', 'oficial',
+  'Crédito estadual por filho de 2025 (mudou em 2025 e se separou do federal)', '', '', 'terminal', D,
+  'brutos/ny_it213i_2025.htm', ''],
+ ['us-nypfl-2025', 'New York State Paid Family Leave', '2025 Paid Family Leave Updates (contribuição do empregado em 2025)',
+  'https://paidfamilyleave.ny.gov/2025', 'US', 'en', 'oficial',
+  'Contribuição obrigatória descontada do salário em Nova York para a licença familiar paga', '', '', 'terminal', D,
+  'brutos/ny_pfl_2025.html', ''],
+ ['us-nywcb-dbl', 'New York State Workers\' Compensation Board', 'Employer disability benefits (contribuição do empregado para o seguro de incapacidade)',
+  'https://www.wcb.ny.gov/content/main/DisabilityBenefits/employer-disability-benefits.jsp', 'US', 'en', 'oficial',
+  'Contribuição do empregado para o seguro de incapacidade temporária de Nova York (Disability Benefits Law)',
+  'https://www.wcb.ny.gov/content/main/DisabilityBenefits/Employer/premiums.jsp', 'O endereço antigo deu 404', 'terminal', D,
+  'brutos/ny_wcb_dbl_contribution.html', ''],
+ ['us-mndor-faixas', 'Minnesota Department of Revenue', 'Minnesota Income Tax Rates and Brackets (faixas de 2025)',
+  'https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets', 'US', 'en', 'oficial',
+  'Faixas oficiais de 2025 do imposto de renda de Minnesota', 'us-mndor-2025-deducoes', 'Repete as faixas', 'terminal', D,
+  'brutos/mn_dor_rates_brackets.html', ''],
+ ['us-mndor-2025-deducoes', 'Minnesota Department of Revenue',
+  'Minnesota income tax brackets, standard deduction and dependent exemption amounts for 2025 (comunicado de 16/12/2024)',
+  'https://www.revenue.state.mn.us/mndor-pp/20636?type=html', 'US', 'en', 'oficial',
+  'Dedução padrão e isenção por dependente de Minnesota em 2025',
+  'https://revenue.state.mn.us/press-release/2024-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption',
+  'O comunicado e esta página deram CAPTCHA no terminal; a página foi lida no Chrome do André', 'navegador', D, '', ''],
+ ['us-mndor-ctc', 'Minnesota Department of Revenue', 'Child Tax Credit (crédito estadual por filho; página atualizada em 12/12/2025)',
+  'https://www.revenue.state.mn.us/child-tax-credit', 'US', 'en', 'oficial',
+  'Valor do crédito por filho de Minnesota e início da redução por renda', '', 'O terminal recebeu CAPTCHA no site', 'navegador', D, '', ''],
+ # ---------- Brasil ----------
+ ['br-ibge-sidra-9455', 'IBGE',
+  'Objetivos de Desenvolvimento Sustentável, indicador 8.5.1, tabela 9455: rendimento médio por hora real das pessoas de 15 anos ou mais ocupadas com rendimento, habitualmente recebido em todos os trabalhos, por sexo (PNAD Contínua)',
+  'https://apisidra.ibge.gov.br/values/t/9455/n1/all/n3/13,26,31,35/v/8828,8829/p/2024,2025/c2/6794', 'BR', 'pt', 'oficial',
+  'Único rendimento por hora oficial de 2025 no SIDRA; vai até a UF', 'br-ibge-sis2025-t15',
+  'A tabela da Síntese tem capitais, mas é de 2024', 'terminal', D, 'brutos/sidra_9455_rendimento_hora_uf.json', ''],
+ ['br-ibge-sis2025-t15', 'IBGE',
+  'Síntese de Indicadores Sociais 2025, Tabela 1.5: indicadores de rendimento do trabalho segundo Grandes Regiões, UFs e municípios das capitais (2024, inclui rendimento-hora médio real habitual de todos os trabalhos; reais médios de 2024)',
+  'https://ftp.ibge.gov.br/Indicadores_Sociais/Sintese_de_Indicadores_Sociais/Sintese_de_Indicadores_Sociais_2025/Tabelas/xls/1_Trabalho_xls.zip',
+  'BR', 'pt', 'oficial', 'Única tabela oficial com o rendimento por hora no recorte do município de São Paulo e de Belo Horizonte',
+  'br-ibge-sidra-9455', 'Vai só até a UF', 'terminal', D, 'brutos/ibge_sis2025_tabela_1.5_rendimento_hora_capitais.xls', ''],
+ ['br-ibge-pnadc-4660-novos', 'IBGE',
+  'PNAD Contínua anual, tabela 4660: rendimento médio mensal nominal habitual de todos os trabalhos, recorte de Belo Horizonte, São Paulo (capital) e das UFs AM, PE, MG e SP (2025)',
+  'https://apisidra.ibge.gov.br/values/t/4660/n1/all/n3/13,26,31,35/n6/3550308,3106200/v/5929,5937/p/2025', 'BR', 'pt', 'oficial',
+  'Mesma tabela já usada para São Paulo (br-ibge-pnadc-4660), agora com o lugar rico e as UFs dos lugares novos', '', '',
+  'terminal', D, 'brutos/sidra_4660_rendimento_capitais_uf_2025.json', ''],
+ ['br-ibge-pnadc-10369-novos', 'IBGE',
+  'PNAD Contínua anual, tabela 10369: horas habituais e efetivas, no trabalho principal e em todos os trabalhos, recorte de São Paulo (capital), Belo Horizonte e das UFs AM, PE, MG e SP (2025)',
+  'https://apisidra.ibge.gov.br/values/t/10369/n1/all/n3/13,26,31,35/n6/3550308,3106200/v/8186,8188,8190,8192/p/2025/c2/6794',
+  'BR', 'pt', 'oficial', 'Mesma tabela das horas nacionais do inventário (br-ibge-pnadc-10369), com recortes locais', '', '',
+  'terminal', D, 'brutos/sidra_10369_horas_capitais_uf_2025.json', ''],
+ ['br-ibge-censo2010-3557', 'IBGE',
+  'Censo Demográfico 2010, tabela 3557: pessoas de 10 anos ou mais ocupadas com rendimento do trabalho principal e rendimento médio e mediano, por grupos de horas habitualmente trabalhadas por semana no trabalho principal',
+  'https://apisidra.ibge.gov.br/values/t/3557/n6/3550308,3510401,3106200,1301902,2602209/n3/13,26,31,35/v/784,1621,1622/p/2010/c2/6794/c1568/120704/c12045/14864,99401,99958,99959,99403,99404,99405/c12064/100971',
+  'BR', 'pt', 'oficial',
+  'Única tabela oficial achada com o rendimento de quem trabalha 40 horas ou mais, no recorte dos cinco municípios',
+  'br-ibge-censo-10289; br-ibge-sidra-9455',
+  'O Censo 2022 não publicou rendimento por horas trabalhadas; a PNAD Contínua não publica rendimento por grupo de horas no SIDRA',
+  'terminal', D, 'brutos/sidra_3557_rendimento_horas_censo2010.json', ''],
+ ['br-ibge-censo2022-10289-novos', 'IBGE',
+  'Censo Demográfico 2022, tabela 10289: rendimento nominal mensal médio e mediano de todos os trabalhos, recorte de São Paulo, Capivari, Belo Horizonte, Itacoatiara e Bom Jardim (PE)',
+  'https://apisidra.ibge.gov.br/values/t/10289/n6/3550308,3510401,3106200,1301902,2602209/v/13536,13537/p/2022/c2/6794/c86/95251',
+  'BR', 'pt', 'oficial', 'Mesma tabela do inventário (br-ibge-censo-10289), com os três municípios novos', '', '', 'terminal', D,
+  'brutos/sidra_10289_rendimento_trabalho_5municipios.json', ''],
+ ['br-ibge-genero3-t1151', 'IBGE',
+  'Estatísticas de Gênero, 3ª edição (2024), Tabela 1.15.1: nível de ocupação de pessoas de 25 a 54 anos, por sexo e presença de criança de até 6 anos no domicílio, segundo Grandes Regiões e UFs (PNAD Contínua 2022, quintas visitas)',
+  'https://ftp.ibge.gov.br/Estatisticas_de_Genero/Indicadores_sociais_das_mulheres_no_Brasil_3a_edicao/xls/1_Empoderamento_Economico_xls.zip',
+  'BR', 'pt', 'oficial',
+  'Única tabela oficial achada que cruza ocupação com presença de criança pequena, por UF; não há no SIDRA tabela de ocupados por família',
+  'https://www.ibge.gov.br/estatisticas/multidominio/genero/20163-estatisticas-de-genero-indicadores-sociais-das-mulheres-no-brasil.html',
+  'A página do IBGE recusou o terminal (403); a mesma planilha está no FTP oficial', 'terminal', D,
+  'brutos/ibge_genero3_tabela_1.15.1_ocupacao_crianca6.xls', ''],
+ # ---------- China ----------
+ ['cn-chinatax-iit-law', '国家税务总局（政策法规库）',
+  '中华人民共和国个人所得税法（2018年第七次修正），com o 个人所得税税率表一（综合所得适用） em imagem',
+  'https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html', 'CN', 'zh', 'oficial',
+  'Texto da lei: dedução anual de 60.000 元 e tabela anual de alíquotas', '', '', 'terminal', D, 'brutos/chinatax_iit_law.html', ''],
+ ['cn-gov-gongbao-2018-61', '国家税务总局（publicado no 国务院公报 2019年第12号）',
+  '国家税务总局公告2018年第61号：个人所得税扣缴申报管理办法（试行），com 预扣率表一 e 税率表三',
+  'https://www.gov.cn/gongbao/content/2019/content_5386991.htm', 'CN', 'zh', 'oficial',
+  'Regra do desconto mensal na fonte (累计预扣法, 5.000 元 por mês) e as parcelas a deduzir (速算扣除数) das tabelas anual e mensal',
+  '', '', 'terminal', D, 'brutos/gov_gongbao_2019_12_iit_kouxiao.html', ''],
+ ['cn-chinatax-guofa-2023-13', '国务院（no 政策法规库 do 国家税务总局）',
+  '国务院关于提高个人所得税有关专项附加扣除标准的通知（国发〔2023〕13号）',
+  'https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html', 'CN', 'zh', 'oficial',
+  'Valores atuais (desde 2023) das deduções por filho: 婴幼儿照护 e 子女教育, 2.000 元 por mês cada',
+  'https://www.gov.cn/zhengce/content/202308/content_6900595.htm', 'O endereço do gov.cn deu 404', 'terminal', D,
+  'brutos/chinatax_guofa_2023_13.html', ''],
+ ['cn-chinatax-guofa-2018-41', '国务院（no 政策法规库 do 国家税务总局）', '个人所得税专项附加扣除暂行办法（国发〔2018〕41号）',
+  'https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html', 'CN', 'zh', 'oficial',
+  'Regras de quem deduz (pais 100% ou 50% cada), quais filhos contam e a dedução de aluguel', '', '', 'terminal', D,
+  'brutos/chinatax_guofa_2018_41.html', ''],
+ ['cn-jstax-guofa-2022-8', '国家税务总局江苏省税务局（texto do 国务院）',
+  '国务院关于设立3岁以下婴幼儿照护个人所得税专项附加扣除的通知（国发〔2022〕8号）',
+  'https://jiangsu.chinatax.gov.cn/art/2022/3/29/art_8349_379529.html', 'CN', 'zh', 'oficial',
+  'Regra da dedução por criança de até 3 anos (divisão entre os pais e período)', '', '', 'terminal', D,
+  'brutos/jiangsu_chinatax_guofa_2022_8.html', ''],
+ ['cn-gov-guofa-2005-38', '国务院（国务院公报 2006）', '国务院关于完善企业职工基本养老保险制度的决定（国发〔2005〕38号）',
+  'https://www.gov.cn/gongbao/content/2006/content_169950.htm', 'CN', 'zh', 'oficial',
+  'Regra nacional da contribuição do trabalhador à previdência: 8% do salário de contribuição', '', '', 'terminal', D,
+  'brutos/gov_gongbao_guofa_2005_38.html', ''],
+ ['cn-chinatax-guofa-1998-44', '国务院（no 政策法规库 do 国家税务总局）', '国务院关于建立城镇职工基本医疗保险制度的决定（国发〔1998〕44号）',
+  'https://fgk.chinatax.gov.cn/zcfgk/c102440/c5193273/content.html', 'CN', 'zh', 'oficial',
+  'Regra nacional da contribuição do trabalhador ao seguro-saúde: em geral 2% do salário', '', '', 'terminal', D,
+  'brutos/chinatax_guofa_1998_44.html', ''],
+ ['cn-zz-gjj-2025', '郑州住房公积金管理中心',
+  '关于调整2025年度住房公积金缴存基数和缴存比例的通知（郑公积金〔2025〕11号）',
+  'https://zzgjj.zhengzhou.gov.cn/gjjg/9448014.jhtml', 'CN', 'zh', 'oficial',
+  'Taxa e base do 住房公积金 em Zhengzhou de 07/2025 a 06/2026', '', '', 'terminal', D, 'brutos/zzgjj_2025_jishu.html', ''],
+ ['cn-hz-gjj-2025-hznews', '杭州网（杭州日报报业集团），reproduzindo as perguntas e respostas do 杭州住房公积金管理中心',
+  '2025年度住房公积金年度调整问答（17/07/2025）',
+  'https://hznews.hangzhou.com.cn/chengshi/content/2025-07/17/content_9040801_0.htm', 'CN', 'zh', 'imprensa',
+  'Caminho até o texto do 杭州住房公积金管理中心: taxa e base de 07/2025 a 06/2026',
+  'https://gjj.hangzhou.gov.cn/col/col1229287753/index.html',
+  'A lista de documentos do site do 公积金中心 é montada por JavaScript e não abriu no terminal', 'terminal', D,
+  'brutos/hznews_2025_gjj_jishu.html', ''],
+ ['cn-sh-gjj-2026qa-thepaper', '澎湃新闻·澎湃号·政务, reproduzindo 上海公积金',
+  '2026年度上海公积金缴存基数如何确定？上下限分别是多少？',
+  'https://www.thepaper.cn/newsDetail_forward_33567909', 'CN', 'zh', 'imprensa',
+  'Caminho até o texto do 上海公积金: traz o teto da base do 2025年度 (37.302 元)',
+  'https://www.shgjj.com/', 'O site do 上海公积金 não abriu no terminal nem no Chrome (sem conexão)', 'terminal', D,
+  'brutos/thepaper_sh_gjj_2026_qa.html', ''],
+ ['cn-sh-shebao-2025-thepaper', '澎湃新闻·澎湃号·政务 (conteúdo do 随申办, a partir do 青浦税务)',
+  '灵活就业人员基数补差如何申报缴费？操作指南看这里！',
+  'https://www.thepaper.cn/newsDetail_forward_31770292', 'CN', 'zh', 'imprensa',
+  'Caminho até o dado oficial: piso e teto da base da seguridade em Xangai desde 01/07/2025',
+  'https://rsj.sh.gov.cn/tgsgg_17341/index.html', 'A lista de avisos do 人社局 só tem o comunicado de 2026', 'terminal', D,
+  'brutos/thepaper_sh_shebao_2025_base.html', ''],
+ ['cn-sh-tjnj-2025-c0902', '上海市统计局', '上海统计年鉴2025, 表9.2 主要年份城镇常住居民家庭生活基本情况',
+  'https://tjj.sh.gov.cn/tjnj/2025tjnj/C0902.htm', 'CN', 'zh', 'oficial',
+  'Única tabela oficial com o número médio de pessoas ocupadas (户均从业人口) por domicílio urbano de Xangai', '', '',
+  'terminal', D, 'brutos/sh_tjnj2025_C0902.htm', ''],
+ ['cn-zz-tjnj-2024-0501', '郑州市统计局', '2024年郑州统计年鉴, 表5-1 城镇居民家庭基本情况（2023年）',
+  'https://tjj.zhengzhou.gov.cn/u/cms/tjj/statistical_2024/html/05-01.jpg', 'CN', 'zh', 'oficial',
+  'Única tabela oficial com domicílios pesquisados, moradores e ocupados por setor nas famílias urbanas de Zhengzhou (anuário mais recente no site)',
+  '', '', 'terminal', D, '', 'imagem (228.109 bytes) lida e não guardada: a pasta brutos só aceita CSV, planilha, HTML e API'],
+]
+
+S = 'sem_o_dado'; A = 'achou'; R = 'recusou_acesso'; N = 'nao_resolve'
+buscas = [
+ # trabalhadores
+ ['trabalhadores', 'US', 'US-NY', ACS1 + 'acsdt1y2025-b23007.dat', 'en', 'Fonte primária: pesquisa domiciliar oficial (ACS), casais com filhos por emprego de cada cônjuge', A, 'tabela', 'us-census-acs2025-b23007', D],
+ ['trabalhadores', 'US', 'US-NY', ACS1 + 'acsdt1y2025-b23009.dat', 'en', 'Fonte primária: número de trabalhadores na família nos últimos 12 meses', A, 'tabela', 'us-census-acs2025-b23009', D],
+ ['trabalhadores', 'US', 'US-NY', ACS1 + 'acsdt1y2025-b23008.dat', 'en', 'Alternativa compatível: corte das crianças menores de 6 anos', A, 'tabela', 'us-census-acs2025-b23008', D],
+ ['trabalhadores', 'US', 'US-RURAL', ACS5 + 'acsdt5y2024-b23007.dat', 'en', 'Fountain County só sai na ACS de 5 anos', A, 'tabela', 'us-census-acs2024-5y-b23007', D],
+ ['trabalhadores', 'US', 'US-RURAL', ACS5 + 'acsdt5y2024-b23009.dat', 'en', 'Fountain County só sai na ACS de 5 anos', A, 'tabela', 'us-census-acs2024-5y-b23009', D],
+ ['trabalhadores', 'US', 'US-RURAL', ACS5 + 'acsdt5y2024-b23008.dat', 'en', 'Fountain County só sai na ACS de 5 anos', A, 'tabela', 'us-census-acs2024-5y-b23008', D],
+ ['trabalhadores', 'US', 'US-NY', 'https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/5YRData/', 'en', 'Procura da ACS 2021-2025 de 5 anos', S, '', '', D],
+ ['trabalhadores', 'BR', 'nacional', 'https://servicodados.ibge.gov.br/api/v3/agregados', 'pt', 'Fonte primária: lista de todas as tabelas do SIDRA (Censo 2022, PNAD Contínua), procurando ocupados por família ou por domicílio', S, '', '', D],
+ ['trabalhadores', 'BR', 'nacional', 'https://www.ibge.gov.br/estatisticas/multidominio/genero/20163-estatisticas-de-genero-indicadores-sociais-das-mulheres-no-brasil.html', 'pt', 'Fonte primária: Estatísticas de Gênero do IBGE (ocupação por presença de criança pequena)', R, '', '', D],
+ ['trabalhadores', 'BR', 'BR-SP', 'https://ftp.ibge.gov.br/Estatisticas_de_Genero/Indicadores_sociais_das_mulheres_no_Brasil_3a_edicao/xls/1_Empoderamento_Economico_xls.zip', 'pt', 'Alternativa compatível: a mesma planilha no FTP oficial', A, 'tabela', 'br-ibge-genero3-t1151', D],
+ ['trabalhadores', 'BR', 'nacional', 'https://ftp.ibge.gov.br/Indicadores_Sociais/Sintese_de_Indicadores_Sociais/Sintese_de_Indicadores_Sociais_2025/Tabelas/xls/1_Trabalho_xls.zip', 'pt', 'Fonte primária: Síntese de Indicadores Sociais 2025, tabelas de trabalho', N, 'tabela', '', D],
+ ['trabalhadores', 'CN', 'CN-SH', 'https://tjj.sh.gov.cn/tjnj/2025tjnj/C0902.htm', 'zh', 'Fonte primária no idioma local: anuário de Xangai, 城镇常住居民家庭基本情况', A, 'tabela', 'cn-sh-tjnj-2025-c0902', D],
+ ['trabalhadores', 'CN', 'CN-MED', 'https://tjj.zhengzhou.gov.cn/u/cms/tjj/statistical_2024/html/05-01.jpg', 'zh', 'Fonte primária no idioma local: anuário de Zhengzhou, 城镇居民家庭基本情况', A, 'tabela', 'cn-zz-tjnj-2024-0501', D],
+ ['trabalhadores', 'CN', 'CN-RICO', 'https://tjj.hangzhou.gov.cn/col/col1229453592/index.html', 'zh', 'Fonte primária no idioma local: página do anuário de Hangzhou', N, '', '', D],
+ ['trabalhadores', 'CN', 'CN-RICO', 'busca na web: 浙江统计年鉴2025 各市 城镇常住居民家庭 平均每户就业人口 杭州', 'zh', 'Busca no idioma local: anuário de Zhejiang por cidade', S, '', '', D],
+ ['trabalhadores', 'CN', 'CN-POBRE', 'http://tjj.hengshui.gov.cn/', 'zh', 'Fonte primária no idioma local: estatística de Hengshui', R, '', '', D],
+ # salario_hora (Brasil, tempo integral)
+ ['salario_hora', 'BR', 'nacional', 'https://servicodados.ibge.gov.br/api/v3/agregados', 'pt', 'Fonte primária: lista das tabelas do SIDRA com rendimento por horas ou por hora', A, 'api', 'br-ibge-sidra-9455', D],
+ ['salario_hora', 'BR', 'BR-SP', 'https://servicodados.ibge.gov.br/api/v3/agregados/9390/metadados', 'pt', 'Rendimento por hora da PNAD (tabelas 9388 a 9392): só 2022 e sem capital', N, 'api', '', D],
+ ['salario_hora', 'BR', 'BR-SP', 'https://servicodados.ibge.gov.br/api/v3/agregados/10252/metadados', 'pt', 'Rendimento por hora da PNAD, tabela 10252: só Brasil e Grandes Regiões, recorte de plataformas', N, 'api', '', D],
+ ['salario_hora', 'BR', 'BR-SP', 'https://apisidra.ibge.gov.br/values/t/9455/n1/all/n3/13,26,31,35/v/8828,8829/p/2024,2025/c2/6794', 'pt', 'Fonte primária: rendimento por hora de 2025 por UF (indicador 8.5.1)', A, 'api', 'br-ibge-sidra-9455', D],
+ ['salario_hora', 'BR', 'BR-SP', 'https://apisidra.ibge.gov.br/desctabapi.aspx?c=9455', 'pt', 'Notas da tabela 9455 (base do deflator)', R, '', '', D],
+ ['salario_hora', 'BR', 'BR-RICO', 'https://ftp.ibge.gov.br/Indicadores_Sociais/Sintese_de_Indicadores_Sociais/Sintese_de_Indicadores_Sociais_2025/Tabelas/xls/1_Trabalho_xls.zip', 'pt', 'Alternativa compatível: rendimento por hora por capital (Síntese 2025)', A, 'tabela', 'br-ibge-sis2025-t15', D],
+ ['salario_hora', 'BR', 'BR-RICO', 'https://apisidra.ibge.gov.br/values/t/4660/n1/all/n3/13,26,31,35/n6/3550308,3106200/v/5929,5937/p/2025', 'pt', 'Fonte primária: rendimento mensal de 2025 em Belo Horizonte e nas UFs', A, 'api', 'br-ibge-pnadc-4660-novos', D],
+ ['salario_hora', 'BR', 'BR-RICO', 'https://apisidra.ibge.gov.br/values/t/10369/n1/all/n3/13,26,31,35/n6/3550308,3106200/v/8186,8188,8190,8192/p/2025/c2/6794', 'pt', 'Fonte primária: horas de 2025 nas capitais e UFs', A, 'api', 'br-ibge-pnadc-10369-novos', D],
+ ['salario_hora', 'BR', 'BR-MED', 'https://apisidra.ibge.gov.br/values/t/3557/n6/3550308,3510401,3106200,1301902,2602209/n3/13,26,31,35/v/784,1621,1622/p/2010/c2/6794/c1568/120704/c12045/14864,99401,99958,99959,99403,99404,99405/c12064/100971', 'pt', 'Alternativa compatível: rendimento por grupo de horas no Censo 2010, único com recorte municipal', A, 'api', 'br-ibge-censo2010-3557', D],
+ ['salario_hora', 'BR', 'BR-POBRE', 'https://apisidra.ibge.gov.br/values/t/10289/n6/3550308,3510401,3106200,1301902,2602209/v/13536,13537/p/2022/c2/6794/c86/95251', 'pt', 'Fonte primária: rendimento de todos os ocupados no Censo 2022 dos municípios novos', A, 'api', 'br-ibge-censo2022-10289-novos', D],
+ # descontos_trabalhador: EUA
+ ['descontos_trabalhador', 'US', 'nacional', 'https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025', 'en', 'Fonte primária: faixas federais de 2025', A, 'pagina', 'us-irs-ir2024-273', D],
+ ['descontos_trabalhador', 'US', 'nacional', 'https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions', 'en', 'Fonte primária: mudanças da lei de julho de 2025', N, 'pagina', '', D],
+ ['descontos_trabalhador', 'US', 'nacional', 'https://www.irs.gov/newsroom/new-and-enhanced-deductions-for-individuals', 'en', 'Fonte primária: dedução padrão de 2025 depois da lei', A, 'pagina', 'us-irs-deducoes-2025', D],
+ ['descontos_trabalhador', 'US', 'nacional', 'https://www.irs.gov/newsroom/tax-benefits-for-parents-and-families', 'en', 'Alternativa compatível: crédito por filho de 2025', A, 'pagina', 'us-irs-ctc', D],
+ ['descontos_trabalhador', 'US', 'nacional', 'https://www.irs.gov/credits-deductions/individuals/child-tax-credit', 'en', 'Fonte primária: crédito por filho', A, 'pagina', 'us-irs-ctc', D],
+ ['descontos_trabalhador', 'US', 'nacional', 'https://www.irs.gov/pub/irs-pdf/i1040s8.pdf', 'en', 'Fonte primária: conta da parte reembolsável do crédito por filho', A, 'pdf', 'us-irs-i1040s8-2025', D],
+ ['descontos_trabalhador', 'US', 'nacional', 'https://www.irs.gov/pub/irs-prior/p15--2025.pdf', 'en', 'Fonte primária: teto da Previdência em 2025', A, 'pdf', 'us-irs-p15-2025', D],
+ ['descontos_trabalhador', 'US', 'US-NY', 'https://www.tax.ny.gov/forms/html-instructions/2025/it/it201i-2025.htm', 'en', 'Fonte primária: imposto do estado e da cidade de Nova York em 2025', A, 'pagina', 'us-nydtf-it201i-2025', D],
+ ['descontos_trabalhador', 'US', 'US-NY', 'https://www.tax.ny.gov/forms/html-instructions/2025/it/it213i-2025.htm', 'en', 'Fonte primária: crédito estadual por filho em 2025', A, 'pagina', 'us-nydtf-it213i-2025', D],
+ ['descontos_trabalhador', 'US', 'US-NY', 'https://paidfamilyleave.ny.gov/2025', 'en', 'Fonte primária: contribuição do empregado à licença familiar paga', A, 'pagina', 'us-nypfl-2025', D],
+ ['descontos_trabalhador', 'US', 'US-NY', 'https://www.wcb.ny.gov/content/main/DisabilityBenefits/Employer/premiums.jsp', 'en', 'Fonte primária: contribuição do empregado ao seguro de incapacidade', S, '', '', D],
+ ['descontos_trabalhador', 'US', 'US-NY', 'https://www.wcb.ny.gov/content/main/DisabilityBenefits/employer-disability-benefits.jsp', 'en', 'Fonte primária: contribuição do empregado ao seguro de incapacidade', A, 'pagina', 'us-nywcb-dbl', D],
+ ['descontos_trabalhador', 'US', 'US-RICO', 'https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets', 'en', 'Fonte primária: faixas de Minnesota', A, 'pagina', 'us-mndor-faixas', D],
+ ['descontos_trabalhador', 'US', 'US-RICO', 'https://revenue.state.mn.us/press-release/2024-12-16/minnesota-income-tax-brackets-standard-deduction-and-dependent-exemption', 'en', 'Fonte primária: dedução padrão de Minnesota (terminal)', R, '', '', D],
+ ['descontos_trabalhador', 'US', 'US-RICO', 'https://www.revenue.state.mn.us/mndor-pp/20636?type=html', 'en', 'Fonte primária: dedução padrão de Minnesota (Chrome do André)', A, 'pagina', 'us-mndor-2025-deducoes', D],
+ ['descontos_trabalhador', 'US', 'US-RICO', 'https://www.revenue.state.mn.us/child-tax-credit', 'en', 'Fonte primária: crédito por filho de Minnesota (Chrome do André)', A, 'pagina', 'us-mndor-ctc', D],
+ ['descontos_trabalhador', 'US', 'US-RURAL', 'https://www.in.gov/dor/individual-income-taxes/filing-my-taxes/county-tax-rates/', 'en', 'Fonte primária: alíquota do condado de Fountain (terminal: sem conexão; Chrome: página de erro)', R, '', '', D],
+ ['descontos_trabalhador', 'US', 'US-RURAL', 'https://secure.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/', 'en', 'Fonte primária: alíquota estadual de Indiana (terminal: sem conexão; Chrome: redirecionamento sem fim)', R, '', '', D],
+ ['descontos_trabalhador', 'US', 'US-RURAL', 'https://forms.in.gov/Download.aspx?id=16902', 'en', 'Alternativa compatível: tabela de alíquotas dos condados de 2025 do DOR (PDF)', R, '', '', D],
+ ['descontos_trabalhador', 'US', 'US-RURAL', 'https://law.justia.com/codes/indiana/title-6/article-3/chapter-2/section-6-3-2-1/', 'en', 'Alternativa: texto do Indiana Code 6-3-2-1 (alíquota estadual)', R, '', '', D],
+ ['descontos_trabalhador', 'US', 'US-POBRE', 'https://comptroller.texas.gov/taxes/', 'en', 'Fonte primária: impostos do Texas', N, 'pagina', '', D],
+ ['descontos_trabalhador', 'US', 'US-POBRE', 'https://statutes.capitol.texas.gov/Docs/CN/htm/CN.8.htm', 'en', 'Alternativa: Constituição do Texas, art. 8 (proibição do imposto de renda de pessoa física); a página só abre com JavaScript', N, '', '', D],
+ # descontos_trabalhador: Brasil
+ ['descontos_trabalhador', 'BR', 'nacional', 'https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2025', 'pt', 'Fonte primária: conferir tabelas de 2025 e a dedução por dependente', A, 'pagina', 'br-rfb-irpf-2025', D],
+ ['descontos_trabalhador', 'BR', 'nacional', 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15191.htm', 'pt', 'Fonte primária: texto da Lei 15.191/2025 (regra do desconto simplificado)', R, '', '', D],
+ # descontos_trabalhador: China
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://fgk.chinatax.gov.cn/zcfgk/c100009/c5193028/content.html', 'zh', 'Fonte primária no idioma local: lei do imposto de renda', A, 'pagina', 'cn-chinatax-iit-law', D],
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://www.gov.cn/gongbao/content/2019/content_5386991.htm', 'zh', 'Fonte primária: tabelas de desconto na fonte', A, 'pagina', 'cn-gov-gongbao-2018-61', D],
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://www.gov.cn/zhengce/content/202308/content_6900595.htm', 'zh', 'Fonte primária: 国发〔2023〕13号 no gov.cn', S, '', '', D],
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html', 'zh', 'Alternativa compatível: o mesmo texto no 政策法规库', A, 'pagina', 'cn-chinatax-guofa-2023-13', D],
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://fgk.chinatax.gov.cn/zcfgk/c102440/c5209858/content.html', 'zh', 'Fonte primária: 专项附加扣除暂行办法', A, 'pagina', 'cn-chinatax-guofa-2018-41', D],
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://jiangsu.chinatax.gov.cn/art/2022/3/29/art_8349_379529.html', 'zh', 'Fonte primária: dedução por criança de até 3 anos', A, 'pagina', 'cn-jstax-guofa-2022-8', D],
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://www.gov.cn/gongbao/content/2006/content_169950.htm', 'zh', 'Fonte primária: regra nacional da previdência (8%)', A, 'pagina', 'cn-gov-guofa-2005-38', D],
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://www.gov.cn/banshi/2005-08/04/content_20256.htm', 'zh', 'Fonte primária: regra nacional do seguro-saúde no gov.cn', S, '', '', D],
+ ['descontos_trabalhador', 'CN', 'nacional', 'https://fgk.chinatax.gov.cn/zcfgk/c102440/c5193273/content.html', 'zh', 'Alternativa compatível: o mesmo texto no 政策法规库', A, 'pagina', 'cn-chinatax-guofa-1998-44', D],
+ ['descontos_trabalhador', 'CN', 'CN-MED', 'https://zzgjj.zhengzhou.gov.cn/gjjg/9448014.jhtml', 'zh', 'Fonte primária: 住房公积金 de Zhengzhou, 2025年度', A, 'pagina', 'cn-zz-gjj-2025', D],
+ ['descontos_trabalhador', 'CN', 'CN-MED', 'https://hrss.henan.gov.cn/', 'zh', 'Fonte primária: base e taxas da seguridade em Henan', R, '', '', D],
+ ['descontos_trabalhador', 'CN', 'CN-MED', 'busca na web: 郑州 职工 社会保险 个人缴费比例 2025 缴费基数 上限 下限', 'zh', 'Busca no idioma local: taxas e base da seguridade em Zhengzhou', S, '', '', D],
+ ['descontos_trabalhador', 'CN', 'CN-RICO', 'https://gjj.hangzhou.gov.cn/', 'zh', 'Fonte primária: site do 杭州住房公积金管理中心 (lista montada por JavaScript)', N, 'pagina', '', D],
+ ['descontos_trabalhador', 'CN', 'CN-RICO', 'https://hznews.hangzhou.com.cn/chengshi/content/2025-07/17/content_9040801_0.htm', 'zh', 'Busca no idioma local: perguntas e respostas do 公积金中心 de 2025', A, 'pagina', 'cn-hz-gjj-2025-hznews', D],
+ ['descontos_trabalhador', 'CN', 'CN-RICO', 'https://rlsbt.zj.gov.cn/', 'zh', 'Fonte primária: base e taxas da seguridade em Zhejiang', S, '', '', D],
+ ['descontos_trabalhador', 'CN', 'CN-POBRE', 'http://www.hszfgjj.org.cn/', 'zh', 'Fonte primária: site do 衡水市住房公积金中心 (terminal: página montada por JavaScript; Chrome: não carregou)', R, '', '', D],
+ ['descontos_trabalhador', 'CN', 'CN-POBRE', 'https://rst.hebei.gov.cn/', 'zh', 'Fonte primária: base e taxas da seguridade em Hebei', R, '', '', D],
+ ['descontos_trabalhador', 'CN', 'CN-SH', 'https://www.shgjj.com/', 'zh', 'Fonte primária: 上海公积金 (terminal e Chrome sem conexão)', R, '', '', D],
+ ['descontos_trabalhador', 'CN', 'CN-SH', 'https://www.thepaper.cn/newsDetail_forward_33567909', 'zh', 'Busca no idioma local: perguntas e respostas do 上海公积金 reproduzidas', A, 'pagina', 'cn-sh-gjj-2026qa-thepaper', D],
+ ['descontos_trabalhador', 'CN', 'CN-SH', 'https://rsj.sh.gov.cn/tgsgg_17341/index.html', 'zh', 'Fonte primária: avisos do 人社局 de Xangai (base de 2025)', S, '', '', D],
+ ['descontos_trabalhador', 'CN', 'CN-SH', 'https://www.thepaper.cn/newsDetail_forward_31770292', 'zh', 'Alternativa: base da seguridade de 2025 reproduzida de órgão do governo', A, 'pagina', 'cn-sh-shebao-2025-thepaper', D],
+]
+
+def w(nome, cab, linhas):
+    with open(os.path.join(base, nome), 'w', newline='', encoding='utf-8') as f:
+        c = csv.writer(f); c.writerow(cab); c.writerows(linhas)
+
+w('fontes.csv', ['fonte_id', 'instituicao', 'titulo', 'link', 'pais', 'idioma', 'tipo_fonte', 'por_que', 'alternativas',
+                 'por_que_nao_alternativas', 'acesso', 'consultado_em', 'arquivo_local', 'licenca'], fontes)
+w('buscas.csv', ['indicador', 'pais', 'lugar', 'link', 'idioma', 'por_que', 'resultado', 'formato', 'fonte_id', 'data'], buscas)
+
+# ---------- trabalhadores ----------
+def ler(p):
+    with open(p, encoding='utf-8') as f:
+        return list(csv.DictReader(f))
+acs = ler(os.path.join(base, 'tmp', 'acs_trabalhadores_saida.csv'))
+b8 = ler(os.path.join(base, 'tmp', 'acs_b23008_saida.csv'))
+ACSLUG = [('US-NY', '310M700US35620', '1y2025', 'região metropolitana (CBSA 35620, 22 condados em NY, NJ e PA)'),
+          ('US-MED', '0500000US48439', '1y2025', 'condado'),
+          ('US-RICO', '0500000US27053', '1y2025', 'condado'),
+          ('US-POBRE', '0500000US48245', '1y2025', 'condado'),
+          ('US-RURAL', '0500000US18045', '5y2024', 'condado')]
+trab = []
+for lug, geo, prod, niv in ACSLUG:
+    r = next(x for x in acs if x['geo_id'] == geo and x['produto'] == prod)
+    r8 = next(x for x in b8 if x['geo_id'] == geo and x['produto'] == ('acsdt1y2025' if prod == '1y2025' else 'acsdt5y2024'))
+    ano = '2025' if prod == '1y2025' else '2020-2024'
+    s7 = 'us-census-acs2025-b23007' if prod == '1y2025' else 'us-census-acs2024-5y-b23007'
+    s9 = 'us-census-acs2025-b23009' if prod == '1y2025' else 'us-census-acs2024-5y-b23009'
+    s8 = 'us-census-acs2025-b23008' if prod == '1y2025' else 'us-census-acs2024-5y-b23008'
+    moe = 'margem de erro não calculada; ' + ('estimativa de 5 anos (2020-2024) com amostra pequena: ' + r['casais_b23007'] + ' casais' if prod != '1y2025' else r['casais_b23007'] + ' casais na estimativa')
+    trab.append([lug, r['media_ocupados_casal_b23007'], niv, ano, s7,
+                 'Cônjuges ocupados (ou nas Forças Armadas) na semana da pesquisa, nos casais de marido e mulher com filhos próprios menores de 18 anos: (B23007_005 + 007 + 012 + 017) / B23007_003; parte com os dois ocupados: ' + r['parte_ambos_ocupados_b23007'],
+                 'Só casais de sexo oposto (a tabela não traz os de mesmo sexo); filhos menores de 18, não só pequenos; ocupado não quer dizer tempo integral; ' + moe])
+    trab.append([lug, r['media_trabalhadores_familia_b23009_3mais_como_3'], niv, ano, s9,
+                 'Pessoas da família que trabalharam nos últimos 12 meses, nas famílias de casal com filhos próprios menores de 18 anos, contando "3 ou mais" como 3: (B23009_005 + 2×006 + 3×009) / B23009_003; parte em que os dois cônjuges trabalharam: ' + r['parte_ambos_trabalharam_b23009'],
+                 'Conta também filhos mais velhos e outros parentes que trabalharam; qualquer trabalho no ano, mesmo curto; "3 ou mais" como 3 subestima; ' + moe])
+    trab.append([lug, r8['media_pais_na_forca_trabalho'], niv, ano, s8,
+                 'Pais na força de trabalho por criança menor de 6 anos que mora com os dois pais: (2×B23008_004 + 005 + 006) / B23008_003; parte com os dois pais na força de trabalho: ' + r8['parte_ambos'],
+                 'Média por criança, não por família (famílias com mais filhos pequenos pesam mais); força de trabalho inclui desempregados; inclui pais não casados que moram juntos'])
+# Brasil: Estatísticas de Gênero, tabela 1.15.1 (2022)
+gen = {'São Paulo': (93.3100025220299, 64.57322876762088), 'Minas Gerais': (89.81342681323383, 55.884400826574954),
+       'Amazonas': (85.50609761618301, 51.56987433635181), 'Pernambuco': (79.9137951326577, 44.40181588922275),
+       'Brasil': (88.98515453930499, 56.62889884557931)}
+for lug, uf in (('BR-SP', 'São Paulo'), ('BR-MED', 'São Paulo'), ('BR-RICO', 'Minas Gerais'), ('BR-POBRE', 'Amazonas'), ('BR-RURAL', 'Pernambuco')):
+    h, m = gen[uf]
+    trab.append([lug, f'{(h + m) / 100:.3f}', f'UF ({uf})', '2022', 'br-ibge-genero3-t1151',
+                 f'Conta própria: nível de ocupação dos homens de 25 a 54 anos que moram com criança de até 6 anos ({h:.1f}%) mais o das mulheres ({m:.1f}%), dividido por 100, como se a família tivesse um homem e uma mulher dessa idade',
+                 'Aproximação: são pessoas, não casais (entra quem mora sem cônjuge); a criança pode não ser filho; só a semana da pesquisa; nível da UF, não do município; PNAD 2022, quintas visitas'])
+h, m = gen['Brasil']
+trab.append(['nacional', f'{(h + m) / 100:.3f}', 'país (Brasil)', '2022', 'br-ibge-genero3-t1151',
+             f'Mesma conta, Brasil: {h:.1f}% + {m:.1f}%', 'Mesmos limites da linha das UFs'])
+# China
+trab.append(['CN-SH', '1.05', 'cidade (área urbana de Xangai)', '2024', 'cn-sh-tjnj-2025-c0902',
+             'Lido na tabela: 户均从业人口 (pessoas ocupadas por domicílio urbano); 户均人口 2,45',
+             'Média de todos os domicílios urbanos (inclui aposentados e quem mora sozinho), não de casais com filhos pequenos; a pesquisa de domicílios não é a mesma dos EUA e do Brasil'])
+trab.append(['CN-MED', f'{1790 / 1190:.3f}', 'cidade (área urbana de Zhengzhou)', '2023', 'cn-zz-tjnj-2024-0501',
+             'Conta própria: 从事主要行业 (pessoas ocupadas por setor: 1.790) / 调查户数 (1.190 domicílios pesquisados); moradores por domicílio: 3.571 / 1.190 = 3,00',
+             'Amostra de 1.190 domicílios; média de todos os domicílios urbanos, não de casais com filhos pequenos; o título da linha não diz "就业人口", por isso a leitura de ocupado é minha; dado de 2023'])
+for lug in ('CN-RICO', 'CN-POBRE', 'CN-RURAL'):
+    trab.append([lug, '', '', '', '', 'não localizado nesta rodada (ver buscas.csv e notas.md)', ''])
+w('trabalhadores.csv', ['lugar', 'valor', 'nivel_geografico', 'ano', 'fonte_id', 'como_calculado', 'limites'], trab)
+
+# ---------- salario_br ----------
+c10 = {r['lugar']: r for r in ler(os.path.join(base, 'tmp', 'censo2010_tempo_integral.csv'))}
+sal = []
+sal += [
+ ['BR-SP', '29.76', 'R$ por hora (reais médios de 2024)', 'rendimento-hora médio real habitual de todos os trabalhos, todos os ocupados de 14 anos ou mais, município de São Paulo', '2024', 'br-ibge-sis2025-t15', 'Todos os ocupados, não só tempo integral; média; bruto; horas habituais, não efetivas; coeficiente de variação de 5,4%'],
+ ['BR-RICO', '25.35', 'R$ por hora (reais médios de 2024)', 'mesmo conceito, município de Belo Horizonte', '2024', 'br-ibge-sis2025-t15', 'Idem; coeficiente de variação de 7,1%'],
+ ['BR-SP', '22.96', 'R$ por hora (reais médios de 2024)', 'mesmo conceito, estado de São Paulo', '2024', 'br-ibge-sis2025-t15', 'Nível do estado'],
+ ['BR-RICO', '17.06', 'R$ por hora (reais médios de 2024)', 'mesmo conceito, estado de Minas Gerais', '2024', 'br-ibge-sis2025-t15', 'Nível do estado'],
+ ['BR-POBRE', '14.37', 'R$ por hora (reais médios de 2024)', 'mesmo conceito, estado do Amazonas', '2024', 'br-ibge-sis2025-t15', 'Nível do estado; Itacoatiara não tem recorte; Manaus: 16,33'],
+ ['BR-RURAL', '14.92', 'R$ por hora (reais médios de 2024)', 'mesmo conceito, estado de Pernambuco', '2024', 'br-ibge-sis2025-t15', 'Nível do estado; Bom Jardim não tem recorte'],
+ ['nacional', '19.27', 'R$ por hora (reais médios de 2024)', 'mesmo conceito, Brasil', '2024', 'br-ibge-sis2025-t15', 'Nível do país'],
+ ['BR-SP', '23.2', 'R$ por hora (real; base do deflator não informada na API)', 'rendimento médio por hora real habitual de todos os trabalhos, ocupados de 15 anos ou mais (indicador 8.5.1), estado de São Paulo', '2025', 'br-ibge-sidra-9455', 'Nível do estado; 15 anos ou mais; os valores de 2024 desta tabela ficam 3% a 6% abaixo dos da Síntese para o mesmo ano (ver notas.md)'],
+ ['BR-RICO', '19.0', 'R$ por hora (real)', 'mesmo conceito, Minas Gerais', '2025', 'br-ibge-sidra-9455', 'Nível do estado'],
+ ['BR-POBRE', '16.8', 'R$ por hora (real)', 'mesmo conceito, Amazonas', '2025', 'br-ibge-sidra-9455', 'Nível do estado; coeficiente de variação de 4,9%; subiu 20% sobre 2024 (14,0), salto a conferir'],
+ ['BR-RURAL', '15.7', 'R$ por hora (real)', 'mesmo conceito, Pernambuco', '2025', 'br-ibge-sidra-9455', 'Nível do estado; coeficiente de variação de 4,1%'],
+ ['nacional', '20.4', 'R$ por hora (real)', 'mesmo conceito, Brasil', '2025', 'br-ibge-sidra-9455', 'Nível do país'],
+ ['BR-RICO', '5072', 'R$ por mês (nominal)', 'rendimento médio mensal nominal habitual de todos os trabalhos, ocupados de 14 anos ou mais com rendimento, município de Belo Horizonte', '2025', 'br-ibge-pnadc-4660-novos', 'Todos os ocupados; média; bruto; coeficiente de variação de 6,5%. Horas em BH em 2025 (br-ibge-pnadc-10369-novos), todos os trabalhos: 40,3 habituais e 37,7 efetivas'],
+ ['BR-SP', '4183', 'R$ por mês (nominal)', 'mesmo conceito, estado de São Paulo', '2025', 'br-ibge-pnadc-4660-novos', 'Nível do estado; horas em todos os trabalhos: 41,5 habituais e 40,2 efetivas'],
+ ['BR-RICO', '3345', 'R$ por mês (nominal)', 'mesmo conceito, Minas Gerais', '2025', 'br-ibge-pnadc-4660-novos', 'Nível do estado; horas: 40,5 habituais e 38,4 efetivas'],
+ ['BR-POBRE', '2730', 'R$ por mês (nominal)', 'mesmo conceito, Amazonas', '2025', 'br-ibge-pnadc-4660-novos', 'Nível do estado; coeficiente de variação de 4,8%; horas: 37,1 habituais e 36,5 efetivas'],
+ ['BR-RURAL', '2660', 'R$ por mês (nominal)', 'mesmo conceito, Pernambuco', '2025', 'br-ibge-pnadc-4660-novos', 'Nível do estado; coeficiente de variação de 4,1%; horas: 39,0 habituais e 37,7 efetivas'],
+ ['BR-RICO', '4153.27', 'R$ por mês (nominal)', 'rendimento médio de todos os trabalhos, ocupados de 14 anos ou mais com rendimento (Censo 2022); mediana: 2.000,00', '2022', 'br-ibge-censo2022-10289-novos', 'Julho de 2022; todos os ocupados; resultados da amostra'],
+ ['BR-POBRE', '1650.38', 'R$ por mês (nominal)', 'mesmo conceito, Itacoatiara; mediana: 1.212,00 (o salário mínimo de 2022)', '2022', 'br-ibge-censo2022-10289-novos', 'Idem'],
+ ['BR-RURAL', '1332.46', 'R$ por mês (nominal)', 'mesmo conceito, Bom Jardim (PE); mediana: 1.200,00', '2022', 'br-ibge-censo2022-10289-novos', 'Idem'],
+]
+for lug, nome in (('BR-SP', 'São Paulo (SP)'), ('BR-MED', 'Capivari (SP)'), ('BR-RICO', 'Belo Horizonte (MG)'), ('BR-POBRE', 'Itacoatiara (AM)'), ('BR-RURAL', 'Bom Jardim (PE)')):
+    r = c10[nome]
+    sal.append([lug, r['media_40mais'], 'R$ por mês (nominal de 2010)',
+                f'rendimento médio do trabalho principal de quem trabalha habitualmente 40 horas ou mais por semana no trabalho principal (média dos grupos 40-44, 45-48 e 49 ou mais, pesada pelas pessoas), {nome}; razão sobre a média de todos os ocupados ({r["media_total"]}): {float(r["razao_40mais_sobre_total"]):.3f}; parte dos ocupados com 40 horas ou mais: {float(r["parte_40mais"]):.3f}',
+                '2010', 'br-ibge-censo2010-3557',
+                'Dado de 2010 (16 anos antes); trabalho principal, não todos os trabalhos; o grupo 49 horas ou mais puxa a média; a mediana não se combina entre grupos; conta própria da média pesada'])
+w('salario_br.csv', ['lugar', 'valor', 'unidade', 'conceito', 'ano', 'fonte_id', 'limites'], sal)
+print('ok', len(fontes), 'fontes;', len(buscas), 'buscas;', len(trab), 'trabalhadores;', len(sal), 'salario_br')

@@ -1,0 +1,12 @@
+pais,alimento,unidade,gramas_por_unidade,nota
+BR,banana,unidade,125,"Média das dúzias do DIEESE: 1,2 kg na prata e 1,8 kg na nanica (metodologia de 2016), anotada pelo agente; a variedade de cada capital não foi conferida, então a banana pode ter erro de até 20% para mais ou para menos"
+BR,leite,ml,1.031,"1 litro de leite integral = 1.031 g (USDA SR28, NDB 01077: 1 quart de 946 ml = 976 g)"
+BR,oleo_soja,ml,0.9211,"900 ml de óleo de soja = 829 g (USDA SR28, NDB 04044: 1 xícara de 236,6 ml = 218 g)"
+BR,ovo,unidade,57,"1 ovo grande com casca, cerca de 57 g (USDA SR28: 50 g sem casca e 12% de casca)"
+BR,azeite,ml,0.912,"500 ml de azeite = 456 g (USDA SR28, NDB 04053: 1 xícara de 236,6 ml = 216 g)"
+CN,oleo_soja,ml,0.921,"1 litro de óleo de soja = 921 g (USDA FDC 171411: 1 xícara = 218 g), anotado pelo agente"
+CN,oleo_colza,ml,0.921,"1 litro de óleo de colza = 921 g (USDA FDC, anotado pelo agente)"
+CN,oleo_amendoim,ml,0.913,"1 litro de óleo de amendoim = 913 g (USDA FDC 171410, anotado pelo agente)"
+US,ovo,unidade,56.7,"1 ovo grande com casca: padrão do USDA de 24 onças por dúzia; 50 g comestíveis e 12% de casca (FDC 171287 e SR28), anotado pelo agente"
+US,leite_integral,ml,1.031,"1 litro de leite integral = 1.031 g (FDC 171265: 1 quart = 976 g)"
+US,oleo_vegetal,ml,0.921,"1 litro de óleo de soja = 921 g (FDC 171411: 1 xícara = 218 g)"

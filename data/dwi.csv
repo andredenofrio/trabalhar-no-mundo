@@ -1,0 +1,58 @@
+dimensao,indicador,pais,valor,unidade,ano,fonte_id,comparabilidade,situacao,nota
+acesso_material,horas_vida_digna_lugar_mediano,BR,384,"horas por mês, somadas pelos 2 trabalhadores da família (sem creche)",2025,dwi-wwf-dlh,p,encontrado,"Resultado do WWF no lugar mediano de cada país (Capivari, Fort Worth, Zhengzhou); medida parecida: a China usa o salário médio, o Brasil e os EUA, o mediano"
+acesso_material,horas_vida_digna_lugar_mediano,CN,286.6,"horas por mês, somadas pelos 2 trabalhadores da família (sem creche)",2025,dwi-wwf-dlh,p,encontrado,"Resultado do WWF no lugar mediano de cada país (Capivari, Fort Worth, Zhengzhou); medida parecida: a China usa o salário médio, o Brasil e os EUA, o mediano"
+acesso_material,horas_vida_digna_lugar_mediano,US,183.2,"horas por mês, somadas pelos 2 trabalhadores da família (sem creche)",2025,dwi-wwf-dlh,p,encontrado,"Resultado do WWF no lugar mediano de cada país (Capivari, Fort Worth, Zhengzhou); medida parecida: a China usa o salário médio, o Brasil e os EUA, o mediano"
+acesso_material,pobreza_3_dolares_dia,BR,3.008,% da população,2024,dwi-owid-pobreza-3usd,p,encontrado,"Ano da pesquisa de cada país; renda no Brasil e nos EUA, consumo ou renda na China conforme o PIP"
+acesso_material,pobreza_3_dolares_dia,CN,0,% da população,2022,dwi-owid-pobreza-3usd,p,encontrado,"Ano da pesquisa de cada país; renda no Brasil e nos EUA, consumo ou renda na China conforme o PIP"
+acesso_material,pobreza_3_dolares_dia,US,1.1,% da população,2024,dwi-owid-pobreza-3usd,p,encontrado,"Ano da pesquisa de cada país; renda no Brasil e nos EUA, consumo ou renda na China conforme o PIP"
+acesso_material,dieta_saudavel_inacessivel,BR,23.7,% da população,2024,dwi-owid-dieta-saudavel,m,encontrado,
+acesso_material,dieta_saudavel_inacessivel,CN,12.2,% da população,2024,dwi-owid-dieta-saudavel,m,encontrado,
+acesso_material,dieta_saudavel_inacessivel,US,4.5,% da população,2024,dwi-owid-dieta-saudavel,m,encontrado,
+tempo,jornada_efetiva_semanal,BR,42.75,horas por semana,2025,br-ibge-pnadc-microdados-2025,p,encontrado,Brasil e EUA: quem trabalha em tempo integral (35 horas ou mais); China: empregados das empresas urbanas
+tempo,jornada_efetiva_semanal,CN,48.6,horas por semana,2025,cn-nbs-2025,p,encontrado,Brasil e EUA: quem trabalha em tempo integral (35 horas ou mais); China: empregados das empresas urbanas
+tempo,jornada_efetiva_semanal,US,41.9,horas por semana,2025,us-bls-cps-horas,p,encontrado,Brasil e EUA: quem trabalha em tempo integral (35 horas ou mais); China: empregados das empresas urbanas
+tempo,horas_anuais_por_trabalhador,BR,1994,horas por ano,2023,dwi-owid-horas-pwt,m,encontrado,
+tempo,horas_anuais_por_trabalhador,CN,2328,horas por ano,2023,dwi-owid-horas-pwt,m,encontrado,
+tempo,horas_anuais_por_trabalhador,US,1789,horas por ano,2023,dwi-owid-horas-pwt,m,encontrado,
+tempo,trabalho_domestico_nao_pago_mulheres,BR,11.78,% do dia (mulheres de 15 anos ou mais),2022,dwi-un-sdg-541,p,encontrado,"Pesquisas de uso do tempo da China (2018) e dos EUA (2023); no Brasil, as perguntas da PNAD Contínua (2022), que tendem a dar menos horas"
+tempo,trabalho_domestico_nao_pago_mulheres,CN,15.35,% do dia (mulheres de 15 anos ou mais),2018,dwi-un-sdg-541,p,encontrado,"Pesquisas de uso do tempo da China (2018) e dos EUA (2023); no Brasil, as perguntas da PNAD Contínua (2022), que tendem a dar menos horas"
+tempo,trabalho_domestico_nao_pago_mulheres,US,15.42,% do dia (mulheres de 15 anos ou mais),2023,dwi-un-sdg-541,p,encontrado,"Pesquisas de uso do tempo da China (2018) e dos EUA (2023); no Brasil, as perguntas da PNAD Contínua (2022), que tendem a dar menos horas"
+tempo,deslocamento_casa_trabalho,BR,,minutos por dia,,,d,lacuna,"Lacuna: não há medida comparável aberta nos três países; o tempo de deslocamento fica para a fase 2 (PRD, backlog 4)"
+tempo,deslocamento_casa_trabalho,CN,,minutos por dia,,,d,lacuna,"Lacuna: não há medida comparável aberta nos três países; o tempo de deslocamento fica para a fase 2 (PRD, backlog 4)"
+tempo,deslocamento_casa_trabalho,US,,minutos por dia,,,d,lacuna,"Lacuna: não há medida comparável aberta nos três países; o tempo de deslocamento fica para a fase 2 (PRD, backlog 4)"
+distribuicao,gini,BR,0.5026,coeficiente de 0 a 1,2024,dwi-owid-gini-pip,p,encontrado,"Ano da pesquisa de cada país; o Brasil e os EUA medem renda, a China, renda ou consumo conforme o PIP"
+distribuicao,gini,CN,0.3605,coeficiente de 0 a 1,2022,dwi-owid-gini-pip,p,encontrado,"Ano da pesquisa de cada país; o Brasil e os EUA medem renda, a China, renda ou consumo conforme o PIP"
+distribuicao,gini,US,0.4176,coeficiente de 0 a 1,2024,dwi-owid-gini-pip,p,encontrado,"Ano da pesquisa de cada país; o Brasil e os EUA medem renda, a China, renda ou consumo conforme o PIP"
+distribuicao,parte_do_trabalho_no_pib,BR,59.5,% do PIB,2025,dwi-ilo-sdg-1041,m,encontrado,Estimativa modelada da OIT
+distribuicao,parte_do_trabalho_no_pib,CN,51.23,% do PIB,2025,dwi-ilo-sdg-1041,m,encontrado,Estimativa modelada da OIT
+distribuicao,parte_do_trabalho_no_pib,US,55.81,% do PIB,2025,dwi-ilo-sdg-1041,m,encontrado,Estimativa modelada da OIT
+protecao_social,cobertura_protecao_social,BR,71.2,% da população com pelo menos um benefício,2022,dwi-ilo-sdg-131,m,encontrado,
+protecao_social,cobertura_protecao_social,CN,75.6,% da população com pelo menos um benefício,2021,dwi-ilo-sdg-131,m,encontrado,
+protecao_social,cobertura_protecao_social,US,78.8,% da população com pelo menos um benefício,2023,dwi-ilo-sdg-131,m,encontrado,
+protecao_social,cobertura_aposentadoria,BR,88.6,% das pessoas acima da idade de aposentadoria que recebem aposentadoria,2022,dwi-ilo-sdg-131,m,encontrado,
+protecao_social,cobertura_aposentadoria,CN,100,% das pessoas acima da idade de aposentadoria que recebem aposentadoria,2022,dwi-ilo-sdg-131,m,encontrado,
+protecao_social,cobertura_aposentadoria,US,100,% das pessoas acima da idade de aposentadoria que recebem aposentadoria,2023,dwi-ilo-sdg-131,m,encontrado,
+protecao_social,cobertura_seguro_desemprego,BR,13.9,% dos desempregados que recebem benefício,2021,dwi-ilo-sdg-131,m,encontrado,
+protecao_social,cobertura_seguro_desemprego,CN,21.9,% dos desempregados que recebem benefício,2021,dwi-ilo-sdg-131,m,encontrado,
+protecao_social,cobertura_seguro_desemprego,US,50.5,% dos desempregados que recebem benefício,2021,dwi-ilo-sdg-131,m,encontrado,
+servicos_publicos,gasto_do_bolso_saude,BR,26.23,% do gasto corrente em saúde,2023,dwi-owid-gasto-bolso-saude,m,encontrado,
+servicos_publicos,gasto_do_bolso_saude,CN,32.17,% do gasto corrente em saúde,2023,dwi-owid-gasto-bolso-saude,m,encontrado,
+servicos_publicos,gasto_do_bolso_saude,US,10.93,% do gasto corrente em saúde,2023,dwi-owid-gasto-bolso-saude,m,encontrado,
+servicos_publicos,cobertura_servicos_saude,BR,84,índice de 0 a 100 (ODS 3.8.1),2023,dwi-owid-uhc,m,encontrado,
+servicos_publicos,cobertura_servicos_saude,CN,85,índice de 0 a 100 (ODS 3.8.1),2023,dwi-owid-uhc,m,encontrado,
+servicos_publicos,cobertura_servicos_saude,US,88,índice de 0 a 100 (ODS 3.8.1),2023,dwi-owid-uhc,m,encontrado,
+servicos_publicos,gasto_publico_educacao,BR,5.619,% do PIB,2022,dwi-owid-gasto-educacao,m,encontrado,
+servicos_publicos,gasto_publico_educacao,CN,3.897,% do PIB,2023,dwi-owid-gasto-educacao,m,encontrado,
+servicos_publicos,gasto_publico_educacao,US,5.42,% do PIB,2021,dwi-owid-gasto-educacao,m,encontrado,
+resultados,expectativa_de_vida,BR,75.85,"anos, ao nascer",2023,dwi-owid-expectativa-vida,m,encontrado,
+resultados,expectativa_de_vida,CN,77.95,"anos, ao nascer",2023,dwi-owid-expectativa-vida,m,encontrado,
+resultados,expectativa_de_vida,US,79.3,"anos, ao nascer",2023,dwi-owid-expectativa-vida,m,encontrado,
+resultados,homicidios,BR,19.28,por 100 mil habitantes,2023,dwi-owid-homicidios,m,encontrado,
+resultados,homicidios,CN,0.5019,por 100 mil habitantes,2020,dwi-owid-homicidios,m,encontrado,
+resultados,homicidios,US,5.763,por 100 mil habitantes,2023,dwi-owid-homicidios,m,encontrado,
+resultados,idh,BR,0.786,índice de 0 a 1,2023,dwi-owid-idh,m,encontrado,
+resultados,idh,CN,0.797,índice de 0 a 1,2023,dwi-owid-idh,m,encontrado,
+resultados,idh,US,0.938,índice de 0 a 1,2023,dwi-owid-idh,m,encontrado,
+resultados,inseguranca_alimentar_moderada_ou_grave,BR,13.5,% da população,2023,dwi-owid-inseguranca-alimentar,m,encontrado,A FAO não publica a escala FIES da China
+resultados,inseguranca_alimentar_moderada_ou_grave,CN,,% da população,,,m,lacuna,A FAO não publica a escala FIES da China
+resultados,inseguranca_alimentar_moderada_ou_grave,US,10.3,% da população,2023,dwi-owid-inseguranca-alimentar,m,encontrado,A FAO não publica a escala FIES da China

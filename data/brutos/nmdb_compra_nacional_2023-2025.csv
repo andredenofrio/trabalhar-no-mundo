@@ -1,0 +1,1621 @@
+SOURCE,FREQUENCY,GEOLEVEL,GEOID,GEONAME,MARKET,PERIOD,YEAR,QUARTER,MONTH,SUPPRESSED,SERIESID,VALUE1,VALUE2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,TOT_ORIG,3100,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,TOT_ORIG,3076,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,TOT_ORIG,3105,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,TOT_ORIG,3002,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,TOT_ORIG,2983,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,TOT_ORIG,3009,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,TOT_ORIG,2142,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,TOT_ORIG,2109,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,TOT_ORIG,2088,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,TOT_ORIG,2240,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,TOT_ORIG,2202,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,TOT_ORIG,2184,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,TOT_ORIG,1479,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,TOT_ORIG,1488,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,TOT_ORIG,1408,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,TOT_ORIG,860,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,TOT_ORIG,874,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,TOT_ORIG,921,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,TOT_ORIG,99,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,TOT_ORIG,93,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,TOT_ORIG,97,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,TOT_ORIG,662,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,TOT_ORIG,621,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,TOT_ORIG,680,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,TOT_ORIG,761,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,TOT_ORIG,714,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,TOT_ORIG,776,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,1073436,1073436
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,1124005,1124005
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,1173596,1173596
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,939887,939887
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,988071,988071
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,1024798,1024798
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,660785,660785
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,690703,690703
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,707490,707490
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,794333,794333
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,826637,826637
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,856289,856289
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,493466,493466
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,522232,522232
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,503339,503339
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,279102,279102
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,297368,297368
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,317308,317308
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,133548,133548
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,135934,135934
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,148799,148799
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,167319,167319
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,168471,168471
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,204151,204151
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,TOT_LOANAMT,300868,300868
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,TOT_LOANAMT,304406,304406
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,TOT_LOANAMT,352950,352950
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,346,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,365,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,378,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,313,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,331,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,341,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,309,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,328,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,339,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,355,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,375,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,392,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,334,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,351,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,357,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,325,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,340,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,344,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,1351,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,1457,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,1539,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,253,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,271,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,300,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_LOANAMT,395,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_LOANAMT,426,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_LOANAMT,455,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,2673,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,2830,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,2874,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,2458,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,2598,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,2637,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,2444,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,2607,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,2662,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,2741,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,2931,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,2998,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,2638,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,2776,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,2809,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,2493,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,2578,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,2580,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,9192,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,10243,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,10255,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,2008,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,2200,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,2357,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_PAYMENT,2943,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_PAYMENT,3255,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_PAYMENT,3343,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,443,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,468,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,483,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,396,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,421,
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,431,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,417,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,445,
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,460,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,480,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,510,
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,532,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,442,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,469,
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,476,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,344,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,362,
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,366,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,1849,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,1985,
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,2081,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,361,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,387,
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,426,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_PROPVAL,554,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_PROPVAL,596,
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_PROPVAL,632,
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6.5,6.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.5,6.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.3,6.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6.5,6.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.5,6.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.3,6.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6.6,6.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.6,6.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.4,6.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6.5,6.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.6,6.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.4,6.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6.7,6.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.7,6.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.5,6.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6.4,6.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.2,6.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.1,6.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6,6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.2,6.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.1,6.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6.3,6.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.4,6.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.3,6.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_INTRATE,6.3,6.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_INTRATE,6.4,6.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_INTRATE,6.2,6.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,94.4,95.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,94.5,95.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,95.7,96.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,94.3,95.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,94.5,95.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,95.7,96.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,92.1,93.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,92.2,93.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,93.7,94.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,92.3,94
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,92.4,94.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,93.9,95.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,90.9,93.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,91.7,93.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,92.9,94.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,100,100
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,99.9,100
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,100,100
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,96.9,96.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,96.8,96.9
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,96.5,96.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,94.6,94.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,93.3,93.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,95.4,94.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_OWNOCC,94.9,95.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_OWNOCC,93.7,94.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_OWNOCC,95.6,95.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_HP,100,100
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_REFI,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_FTHB,53.4,49.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_FTHB,54.2,50.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_FTHB,54.5,49.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_FTHB,54.1,52.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_FTHB,54.9,53.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_FTHB,55.4,53.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_FTHB,47.9,47.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_FTHB,48.7,47.8
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_FTHB,48.7,47.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_FTHB,47.2,44.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_FTHB,47.9,44.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_FTHB,47.8,43.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_FTHB,49.3,48.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_FTHB,50.5,49.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_FTHB,50.9,49.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_FTHB,69.6,65.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_FTHB,69.8,65.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_FTHB,70.4,66.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_FTHB,31.3,29.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_FTHB,29.7,28.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_FTHB,27.1,25.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_FTHB,44.8,44.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_FTHB,44.4,43.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_FTHB,44.2,43.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_FTHB,43.1,37.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_FTHB,42.5,36.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_FTHB,42.1,35.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,46.6,50.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,45.8,49.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,45.5,50.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,45.9,47.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,45.1,46.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,44.6,46.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,52.1,52.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,51.3,52.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,51.3,52.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,52.8,55.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,52.1,55.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,52.2,56.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,50.7,51.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,49.5,50.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,49.1,50.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,30.4,34.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,30.2,34.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,29.6,33.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,68.7,70.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,70.3,71.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,72.9,74.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,55.2,55.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,55.6,56.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,55.8,56.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_REPEATHB,56.9,62.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_REPEATHB,57.5,63.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_REPEATHB,57.9,64.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CASHOUT,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_OTH_REFI,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_TERM,28.4,29.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_TERM,28.6,29.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_TERM,28.5,29.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_TERM,28.4,29.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_TERM,28.5,29.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_TERM,28.5,29.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_TERM,27.7,29.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_TERM,28,29.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_TERM,27.9,29
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_TERM,27.8,29.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_TERM,28,29.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_TERM,27.9,29.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_TERM,29.5,29.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_TERM,29.4,29.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_TERM,29.2,29.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_TERM,29.9,30
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_TERM,29.9,29.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_TERM,29.9,29.9
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_TERM,29.5,29.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_TERM,29.6,29.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_TERM,29.5,29.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_TERM,23.9,27.7
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_TERM,24.5,27.9
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_TERM,25,28.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_TERM,24.6,28.5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_TERM,25.2,28.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_TERM,25.6,28.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_ARM,6.8,11.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_ARM,6.5,11.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_ARM,6.9,11.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ARM,5.6,6.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ARM,5.2,6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ARM,5.9,7.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ARM,7.5,9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ARM,6.9,8.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ARM,7.9,9.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_ARM,9.2,15.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_ARM,8.6,15
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_ARM,9.2,15.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_ARM,1.5,1.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_ARM,1.4,1.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_ARM,4.4,5.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_ARM,0.8,0.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_ARM,1.1,1.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_ARM,1.3,1.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_ARM,45.8,48.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_ARM,47.1,50.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_ARM,38.9,42.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ARM,20.9,30.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ARM,19.9,27.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ARM,15,21
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_ARM,24.1,38.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_ARM,23.5,37.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_ARM,18,29.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,7,2.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,5.8,2.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,6.3,2.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,7.1,3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,5.9,2.6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,6.5,3.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,9.9,4.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,8.3,3.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,9.2,4.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,9.6,3.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,8,3.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,8.8,3.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,3.1,2.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,3.1,2.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,4.2,3.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,0.2,0.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,0.2,0.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,0.3,0.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,1.8,1.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,1.4,1.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,1.5,1.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,25.2,8.9
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,20.7,6.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,19.4,6.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_15,22.2,5.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_15,18.2,4.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_15,17.2,4.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,86.2,85.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,87.7,86.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,86.8,85.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,87.3,90.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,88.9,91.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,87.7,89.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,82.6,86.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,84.8,88.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,83,85.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,81.2,80.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,83.4,81.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,81.9,80.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,95.4,95.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,95.4,95.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,91.4,91
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,99.1,99.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,98.7,98.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,98.3,98
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,52.4,50.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,51.5,48.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,59.6,56
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,53.9,61.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,59.3,65.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,65.5,72.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_TERM_FRM_30,53.7,56.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_TERM_FRM_30,58.3,57.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_TERM_FRM_30,64.8,65.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_DTI,39.1,40.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_DTI,39.2,40.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_DTI,39.2,40.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_DTI,39.1,40.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_DTI,39.2,40.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_DTI,39.1,40.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_DTI,37,38.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_DTI,37.2,38.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_DTI,36.9,38.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_DTI,37.1,38.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_DTI,37.2,38.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_DTI,37.1,39
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_DTI,37.8,38.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_DTI,37.8,38.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_DTI,37.7,38.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_DTI,44.3,45.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_DTI,44.2,45.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_DTI,44.3,45.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_DTI,38.2,39.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_DTI,38.9,40
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_DTI,41.4,42.7
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_DTI,35.4,37.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_DTI,35.7,37.7
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_DTI,35,37.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_DTI,35.8,38.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_DTI,36.1,38.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_DTI,35.8,39.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,36.4,32.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,36,32
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,36.1,31.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,36.3,32.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,36,31.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,36.3,31.8
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,42.8,38.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,42.3,37.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,43.4,38
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,42.7,38
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,42.1,37
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,42.8,36.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,39.5,36.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,39.7,36.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,39.8,36.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,20.1,17.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,20.6,18
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,20.4,18.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,39.7,35.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,35.9,32.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,29.8,27.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,50.3,44
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,48.7,41.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,50.7,40.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_LE36,48.9,40.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_LE36,47,37.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_LE36,48.1,35.1
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,25.7,26.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,25.3,26.1
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,25,25.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,25.5,25.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,25.1,25.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,24.9,25.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,26.7,27.8
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,26.1,27.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,25.7,27.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,27,28.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,26.3,27.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,25.8,26.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,27.2,27.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,26.5,26.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,26.7,27.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,22.5,21.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,22.7,21.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,23.1,21.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,32.9,31.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,32.1,31
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,27.3,25.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,25.4,28.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,25,28.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,23.7,27.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_3743,26.4,29.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_3743,25.9,29.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_3743,24.2,26.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,37.8,40.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,38.7,41.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,38.9,43.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,38.2,41.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,39,42.6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,38.8,42.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,30.5,33.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,31.6,34.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,30.9,34.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,30.3,33.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,31.6,35.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,31.4,37
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,33.3,35.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,33.8,36.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,33.5,36.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,57.4,61.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,56.7,60.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,56.6,60.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,27.4,33.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,32,36.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,42.9,47.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,24.3,27.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,26.3,30.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,25.6,31.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_DTI_GE44,24.7,30.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_DTI_GE44,27.1,33.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_DTI_GE44,27.7,38.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,739.2,749
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,742,751.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,742.4,752.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,738.1,745.6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,740.9,748.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,741.2,748.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,753,761.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,755.8,764.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,757.5,765.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,754,763.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,756.7,766.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,758.4,767.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,760.8,763.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,763.2,767.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,764.3,767.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,700.8,707.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,705,711.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,704.3,710.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,773.8,772.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,776.4,775.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,777.8,775.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,735.7,754.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,738,757.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,743.5,761.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_VANTAGESCR,740.7,762.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_VANTAGESCR,743,765.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_VANTAGESCR,747.7,767.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0.1,0.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0.2,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0.2,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0.1,0.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0.1,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0.1,0.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0.5,0.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0.5,0.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0.4,0.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_VERYPOOR,0.4,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_VERYPOOR,0.4,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_VERYPOOR,0.3,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,2.4,1.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,2.4,1.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,2.7,1.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,2.4,1.6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,2.5,1.6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,2.8,2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,1.5,0.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,1.5,0.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,1.5,0.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,1.4,0.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,1.5,0.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,1.4,0.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,0.3,0.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,0.4,0.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,0.5,0.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,4.9,4.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,4.7,3.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,5.6,4.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,0.2,0.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,0.4,0.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,0.2,0.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,3.9,1.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,4.3,1.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,3.6,1.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_POOR,3.4,0.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_POOR,3.7,1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_POOR,3.2,0.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,9.9,7.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,9.5,7.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,9.9,7.6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,10.2,8.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,9.8,7.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,10.2,8.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,5.4,3.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,5.2,3.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,5.3,3.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,5.3,3.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,5.1,3.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,5.1,3.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,3.3,2.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,3.3,2.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,3.5,2.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,22,19.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,20.7,18.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,21.2,19.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,1.8,1.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,1.8,1.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,1.9,2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,10.3,5.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,9.7,5.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,9,5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_FAIR,9.2,3.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_FAIR,8.7,3.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_FAIR,8.1,3.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,58,56.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,55.9,53.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,53.8,51.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,58.4,57.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,56.3,54.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,54.2,52.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,56.8,55.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,54,51.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,51.9,49.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,56.3,54.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,53.5,50.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,51.4,48.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,57.6,56
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,54.4,52
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,52.5,50
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,62.3,62.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,62,62
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,59.4,59.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,45.4,46.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,41.9,43.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,39.6,41.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,55.2,54.7
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,53.1,51.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,50.8,48.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_GOOD,53.9,51.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_GOOD,51.6,47.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_GOOD,49.4,45.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,29.6,34.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,32.1,37.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,33.5,39.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,28.8,32.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,31.3,35.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,32.7,37
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,36.1,40.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,39.1,44.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,41.1,46.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,36.8,42.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,39.8,45.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,41.9,48
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,38.8,41.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,41.9,45
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,43.5,46.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,10.8,13.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,12.5,15.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,13.6,16.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,52.7,51.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,55.9,54.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,58.4,56.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,30.1,38.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,32.5,41.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,36.2,45.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_VS_EXCELLENT,33,44
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_VS_EXCELLENT,35.5,47.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_VS_EXCELLENT,39,49.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_LTV,80.5,83
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_LTV,80.6,82.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_LTV,81,83.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_LTV,80.6,83.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_LTV,80.7,83.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_LTV,81.1,83.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_LTV,74.8,79
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_LTV,74.9,78.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_LTV,75,78.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_LTV,74.9,78.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_LTV,75,78.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_LTV,75.1,78.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_LTV,78.3,80
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_LTV,78,79.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_LTV,78,79.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_LTV,95,95.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_LTV,94.8,95.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_LTV,94.9,95.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_LTV,77.1,76.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_LTV,76.7,76.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_LTV,78.1,77.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_LTV,67,76.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_LTV,67.6,76.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_LTV,68.6,76.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_LTV,68.3,76.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_LTV,68.8,76.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_LTV,69.8,76.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_CLTV,80.7,83.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_CLTV,80.8,83
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_CLTV,81.2,83.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_CLTV,80.8,84.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_CLTV,80.9,83.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_CLTV,81.3,84.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_CLTV,75,79.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_CLTV,75.1,78.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_CLTV,75.2,79
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_CLTV,75.1,78.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_CLTV,75.2,78.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_CLTV,75.3,78.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_CLTV,78.5,80.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_CLTV,78.1,79.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_CLTV,78.2,79.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_CLTV,95.1,95.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_CLTV,94.9,95.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_CLTV,95,95.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_CLTV,77.3,76.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_CLTV,76.9,76.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_CLTV,78.4,77.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_CLTV,67.3,76.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_CLTV,67.8,76.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_CLTV,68.9,76.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_CLTV,68.6,76.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_CLTV,69,76.5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_CLTV,70.1,77.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,22.4,17.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,22.4,18
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,21.8,18
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,22.3,16.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,22.3,16.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,21.7,16.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,30.1,22
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,30.1,22.8
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,29.8,22.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,29.9,23
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,29.9,23.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,29.6,23.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,22.7,19.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,23.7,20.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,23.6,20
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,3.1,2.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,3.4,2.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,3.2,2.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,25.6,27.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,26.6,27.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,25.5,28.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,46.6,30.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,45.3,30.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,42.7,29.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_LE70,43.9,29
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_LE70,42.9,29.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_LE70,40.6,29
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,22.3,26.1
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,22.5,26.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,21.5,25
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,21.6,23.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,21.8,24.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,21,23.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,29,32.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,29.5,33.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,28.9,32.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,29.6,34.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,30.2,35
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,29.3,33.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,32.1,33.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,32.2,33.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,31.8,33.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,3.1,3.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,3.2,3.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,2.9,3.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,42.9,41.9
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,43.9,43.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,37.9,36.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,22.2,30.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,23.1,31.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,23.1,30.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_7080,24.9,35.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_7080,25.9,37
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_7080,24.9,32.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,13,15.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,12.7,14.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,13.1,14.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,12.9,15.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,12.6,14.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,12.9,14.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,15.2,18.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,14.9,17.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,15.6,18.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,15.2,17.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,15,17.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,15.7,17.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,16.5,18.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,15.9,18
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,16.2,18.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,7.1,7.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,7,7.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,6.8,7.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,16.5,15.9
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,16,15.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,17.1,15.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,12.3,16.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,12.5,16.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,14.4,18.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_8090,12.8,16.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_8090,13,15.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_8090,14.7,17
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,17,17.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,16.7,16.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,17.1,17.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,17.2,18.6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,16.9,18.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,17.4,18.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,18.3,20.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,17.9,19.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,18,19.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,17.9,18.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,17.5,17.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,17.5,17.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,22,23
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,21,22.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,21.2,22.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,14.5,14.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,14.6,14.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,16,15.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,8.8,8.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,7.9,8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,8.7,8.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,10,12.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,10.3,12.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,11.2,12.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9095,9.9,10.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9095,10,10.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9095,10.9,10.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,9.4,8.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,9.6,8.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,9.9,8.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,9.7,9.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,9.9,9.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,10.2,9.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,5.3,4.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,5.7,4.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,5.5,4.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,5.2,4.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,5.6,4.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,5.4,4.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,6.2,5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,6.5,5.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,6.6,5.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,20.4,19.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,19.9,19
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,20.7,19.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,1.9,2.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,1.8,1.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,2.5,2.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,3.6,3.9
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,3.8,4.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,3.3,3.5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_9597,3.3,3.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_9597,3.5,3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_9597,3.2,3.1
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,15.9,15.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,16.2,15.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,16.6,16.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,16.3,17.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,16.5,17.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,16.9,17.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,2.1,1.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,1.9,1.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,2.1,2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,2.2,2.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,1.9,2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,2.4,3.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,0.6,0.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,0.6,0.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,0.6,0.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,51.7,53.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,51.9,53.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,50.4,51.9
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,4.4,4.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,3.8,3.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,8.3,9.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,5.3,6.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,4.9,5.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,5.3,5.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_CLTV_GT97,5.2,5.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_CLTV_GT97,4.8,4.5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_CLTV_GT97,5.6,7.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,47.7,46
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,48.4,46.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,45.3,42.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,49.3,52.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,49.9,52.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,46.8,49.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,69.1,74.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,70.6,75.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,67.4,71.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,66,62.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,67.6,63.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,64.5,58.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,100,100
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,100,100
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,100,100
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_ENTERPRISE,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,27.7,26
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,28.4,26.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,29.7,27
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,28.7,29.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,29.3,30.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,30.6,31
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,100,100
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,100,100
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,100,100
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_GOVERNMENT,0,0
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,21.4,15.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,20.2,15
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,21.9,17.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,22.1,17.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,20.8,17.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,22.6,19.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,30.9,25.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,29.4,24.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,32.6,28.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,29.6,21.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,28.2,20.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,31.1,23.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,100,100
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,100,100
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,100,100
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_OTHERCONFORMING,87,55.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_OTHERCONFORMING,86.9,55.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_OTHERCONFORMING,87.5,57.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,3.2,12.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,3,12.1
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,3.1,12.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,4.4,16.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,4.2,16.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,4.4,17.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,100,100
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,100,100
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,100,100
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,0,0
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_NONCONFORMING,13,44.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_NONCONFORMING,13.1,44.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_NONCONFORMING,12.5,42.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_WHT,77.1,73.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_WHT,76.5,73
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_WHT,77.8,74.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_WHT,77.3,74.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_WHT,76.8,73.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_WHT,78.1,75.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_WHT,78.4,75.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_WHT,77.6,74.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_WHT,79,75.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_WHT,78,74.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_WHT,77.2,72.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_WHT,78.6,74.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_WHT,78.7,75.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_WHT,78,74.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_WHT,80,77.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_WHT,74.8,72.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_WHT,74.9,73.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_WHT,76,74.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_WHT,68.9,69.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_WHT,67.4,67
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_WHT,70.6,70.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_WHT,77.7,73.7
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_WHT,76.6,72.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_WHT,77,72.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_WHT,76.6,71.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_WHT,75.4,69.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_WHT,76.2,71.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_BLK,8.3,7.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_BLK,7.7,6.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_BLK,7.3,6.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_BLK,8.5,8.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_BLK,7.9,7.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_BLK,7.5,6.8
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_BLK,5.8,5.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_BLK,5.4,4.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_BLK,4.9,4.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_BLK,5.7,4.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_BLK,5.2,4.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_BLK,4.8,3.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_BLK,5.3,5.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_BLK,4.8,4.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_BLK,4.3,4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_BLK,15,15.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_BLK,14.1,13.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_BLK,13.2,12.9
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_BLK,2.2,2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_BLK,1.8,2.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_BLK,2,1.9
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_BLK,7.1,5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_BLK,6.6,4.7
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_BLK,6.3,4.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_BLK,6.5,3.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_BLK,6,3.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_BLK,5.8,3.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_ASN,8.5,11.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_ASN,9.4,13.1
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_ASN,7.8,11
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ASN,8.2,10.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ASN,9,11.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ASN,7.5,9.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ASN,10.3,13.8
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ASN,11.4,15.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ASN,9.5,12.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_ASN,10.7,14.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_ASN,11.8,16.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_ASN,9.9,13.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_ASN,11.3,13.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_ASN,12.1,15
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_ASN,9.5,11.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_ASN,3,3.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_ASN,3.4,4.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_ASN,3,3.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_ASN,19.5,19.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_ASN,21.9,22.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_ASN,17.7,18.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_ASN,8,13.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_ASN,9.6,15.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_ASN,9.4,15
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_ASN,9.5,16.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_ASN,11.2,18.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_ASN,10.5,16.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.3,0.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.3,0.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.3,0.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.3,0.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.2,0.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.1,0.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.4,0.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.4,0.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.4,0.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_HPI,0.2,0.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.5,0.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.5,0.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.5,0.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.5,0.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.5,0.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.5,0.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.4,0.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.3,0.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.7,0.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.7,0.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.8,0.8
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.2,0.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.2,0.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.1,0.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.5,0.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.4,0.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AMI,0.4,0.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AMI,0.4,0.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AMI,0.4,0.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_MIX,5.4,6.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_MIX,5.6,6.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_MIX,6.3,7.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MIX,5.3,5.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MIX,5.5,6.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MIX,6.2,7.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MIX,4.9,5.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MIX,5.1,5.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MIX,6.1,7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_MIX,5.1,6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_MIX,5.2,6.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_MIX,6.2,7.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_MIX,4.2,4.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_MIX,4.4,5.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_MIX,5.8,6.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_MIX,6.1,7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_MIX,6.5,7.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_MIX,6.5,7.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_MIX,8.9,8.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_MIX,8.5,8.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_MIX,9.4,9.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MIX,6.5,7.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MIX,6.6,7.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MIX,6.7,7.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_MIX,6.8,7.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_MIX,6.9,7.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_MIX,7,8.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_HIS,14.7,14
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_HIS,15.6,14.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_HIS,15.1,14.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HIS,15,15.3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HIS,15.9,16
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HIS,15.4,15.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HIS,12.4,12.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HIS,13,12.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HIS,12,11.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_HIS,12.1,10.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_HIS,12.6,11.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_HIS,11.7,10.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_HIS,13.1,12.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_HIS,13.2,13
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_HIS,12,11.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_HIS,21.6,22.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_HIS,23,24
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_HIS,23.1,24.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_HIS,5.4,4.9
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_HIS,5.6,5.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_HIS,5.3,4.9
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HIS,11,9.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HIS,12.3,11
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HIS,11.9,10.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_HIS,10.3,7.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_HIS,11.4,8.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_HIS,11.1,8.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_HSP,2,2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_HSP,2,2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_HSP,2.8,3
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HSP,2,2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HSP,2,2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HSP,2.8,3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HSP,2.1,2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HSP,2,2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HSP,3.2,3.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_HSP,2.1,2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_HSP,2,2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_HSP,3.2,3.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_HSP,1.3,1.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_HSP,1.3,1.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_HSP,2.9,3.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_HSP,1.9,2.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_HSP,1.8,2.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_HSP,2.1,2.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_HSP,2.4,2.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_HSP,2.3,2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_HSP,3,2.7
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_HSP,3.9,3.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_HSP,3.8,3.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_HSP,3.8,3.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_HSP,3.7,2.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_HSP,3.6,2.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_HSP,3.7,3.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_WNH,62.5,60.1
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_WNH,61.3,58.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_WNH,62.5,60.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_WNH,62.5,59.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_WNH,61.3,58.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_WNH,62.5,59.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_WNH,65.8,62.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_WNH,64.6,61.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_WNH,66,63.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_WNH,65.7,63.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_WNH,64.4,61.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_WNH,65.9,63.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_WNH,66.1,63.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_WNH,65.3,62.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_WNH,67.1,64.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_WNH,54.4,51.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_WNH,53.5,50.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_WNH,54.5,52.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_WNH,62.6,64
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_WNH,61.2,61.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_WNH,63.8,64.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_WNH,65.1,62.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_WNH,62.8,59.9
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_WNH,63.7,60.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_WNH,64.8,63.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_WNH,62.6,60.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_WNH,63.7,62.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_MNH,20.7,23.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_MNH,21.1,24.5
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_MNH,19.5,22.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MNH,20.4,23.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MNH,20.8,23.6
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MNH,19.3,21.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MNH,19.7,23
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MNH,20.4,23.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MNH,18.8,21.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_MNH,20.1,24
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_MNH,20.9,25.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_MNH,19.2,23
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_MNH,19.6,22.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_MNH,20.2,23.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_MNH,18,20.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_MNH,22.1,23.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_MNH,21.6,23
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_MNH,20.3,21.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_MNH,29.6,29
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_MNH,31,31.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_MNH,27.8,28.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MNH,20,24.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MNH,21.1,25.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MNH,20.6,24.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_MNH,21.2,26.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_MNH,22.4,28.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_MNH,21.5,26.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,41,41
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,41,41
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,41,42
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,41,41
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,41,41
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,41,41
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,42,42
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,42,42
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,43,42
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,42,42
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,42,42
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,43,43
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,42,41
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,42,41
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,42,42
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,38,39
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,38,39
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,38,39
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,44,45
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,44,45
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,45,46
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,44,43
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,44,43
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,44,44
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,AVE_AGE_BORROWER,44,44
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,AVE_AGE_BORROWER,44,44
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,AVE_AGE_BORROWER,44,45
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,5.8,3.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,5.8,3.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,6.1,3.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,6,4.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,6,4.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,6.3,4.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,5,3.3
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,4.9,3.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,5,3.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,4.7,2.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,4.7,2.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,4.8,2.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,4.9,3.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,5,3.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,5.2,3.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,8.6,6.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,8.6,6.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,9.3,7.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,0.2,0.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,0.2,0.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,0.2,0.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,5,3.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,4.6,2.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,4.6,2.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_LT25,4.3,1.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_LT25,4,1.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_LT25,4.1,1.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,31.8,30.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,32.1,30.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,31.4,29.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,32.2,32.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,32.5,32.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,32,32.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,30.1,31.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,30.4,31.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,29.6,30.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,29.6,29
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,29.9,28.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,28.9,27.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,32.2,32.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,32.4,32.5
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,31.9,32.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,37.3,36.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,37.6,36.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,37.4,36.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,19.3,17
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,18.7,17
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,15.6,13.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,25.6,27.7
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,25.6,26.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,24.6,25.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_2534,24.7,22.9
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_2534,24.7,22.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_2534,23.5,20.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,28.3,31.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,28.6,32.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,28.1,31.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,27.9,30.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,28.3,31.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,27.7,30.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,27.5,30.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,28.1,31.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,27.3,30.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,28.1,32.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,28.6,32.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,27.9,31.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,27.7,30.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,28.2,31.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,27.4,30.4
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,28.7,30.9
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,28.7,30.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,28.6,30.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,40.1,39.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,40.9,41.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,39.6,38.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,27.2,30.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,27.6,30.9
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,27.3,30.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_3544,28.9,34.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_3544,29.4,35.5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_3544,28.8,33.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,16.6,17.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,16.3,17.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,16.3,17.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,16.4,16.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,16.1,16.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,16,16.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,17.2,17.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,17,17.4
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,17.2,17.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,17.4,18.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,17.2,18.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,17.5,19.2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,16.5,17
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,16.1,16.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,16.1,16.8
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,14.3,15.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,14,15.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,13.3,14.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,22.9,24.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,23.5,24
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,24.1,26.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,18.8,18.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,19.1,19.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,19.4,20.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_4554,19.3,21.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_4554,19.6,21.4
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_4554,20,22.6
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,11,10.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,10.6,10.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,10.9,10.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,11,10.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,10.6,9.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,10.8,10.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,12.5,11.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,12,11
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,12.4,11.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,12.5,11.4
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,12,11.3
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,12.5,12
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,11.6,10.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,11.1,10.3
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,11.4,10.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,7.3,7.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,7.1,7.3
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,7.1,7.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,11.8,12.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,11.9,12.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,14.5,14.6
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,14.5,13.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,14.2,13.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,14.3,13.5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_5564,14.2,12.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_5564,13.9,13
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_5564,14.3,13.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,6.5,5.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,6.5,5.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,7.2,6.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,6.6,5.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,6.6,5.4
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,7.2,6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,7.7,6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,7.7,6.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,8.5,6.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,7.6,6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,7.6,5.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,8.4,6.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,7.1,5.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,7.2,5.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,7.9,6.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,3.8,3.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,3.9,3.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,4.3,4.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,5.7,6.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,4.8,5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,6,6.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,8.9,6.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,8.9,7.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,9.7,7.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_AGE_GE65,8.5,6.5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_AGE_GE65,8.4,6.1
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_AGE_GE65,9.3,7.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,33.5,31.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,33.8,31.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,34.2,32.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,33.6,31.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,33.9,31.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,34.3,32.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,32.9,31.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,33.4,31.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,33.3,31.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,32.8,31.2
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,33.2,31.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,33.1,31.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,32.6,30.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,33,30.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,32.4,30.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,35.4,33
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,35.1,32.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,36.7,34.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,30.2,31.3
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,29.5,31.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,29.8,32.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,33.4,32.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,34.4,33.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,35,33.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_MALEBOR,33,31.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_MALEBOR,33.7,32.6
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_MALEBOR,34.4,33.2
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,20.3,16.4
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,19.6,15.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,19.3,15.7
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,20.7,17.5
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,20,17
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,19.6,16.6
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,21.4,18.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,20.6,17.5
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,20.2,17.1
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,20.8,16.5
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,20.1,16
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,19.7,15.7
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,21.6,18.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,20.5,17.4
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,20.1,17.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,19,16.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,18.4,15.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,18.2,15.6
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,8.8,8.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,9.2,8.5
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,9.4,9.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,20.9,17.4
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,21,17.8
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,20.4,17.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_FEMALEBOR,19.3,13.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_FEMALEBOR,19.5,13.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_FEMALEBOR,19,13.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,44.7,50.1
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,44.9,50.3
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,44.9,50.2
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,44.3,48.8
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,44.5,49.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,44.4,49.2
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,44.4,48.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,44.5,49.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,45,49.8
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,45.1,50.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,45.1,50.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,45.6,51.1
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,44.2,48.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,44.8,49.6
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,45.7,50.6
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,43.9,48.7
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,44.5,49.1
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,43.1,47.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,59.7,59.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,60.2,58.7
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,59.7,57.1
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,44.8,49.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,43.5,47.5
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,43.5,47.8
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_TWOBOR,46.8,53.7
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_TWOBOR,45.7,52.5
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_TWOBOR,45.5,51.7
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,1.5,1.8
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,1.6,1.9
+NMDB,Annual,National,USA,United States,All Mortgages (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.7,1.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,1.5,1.9
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,1.7,2.1
+NMDB,Annual,National,USA,United States,Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.7,2.1
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,1.4,1.7
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,1.5,1.9
+NMDB,Annual,National,USA,United States,Conventional Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.6,1.9
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,1.4,1.6
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,1.5,1.7
+NMDB,Annual,National,USA,United States,Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.6,1.8
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,1.6,1.9
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,1.7,2
+NMDB,Annual,National,USA,United States,Enterprise Acquisitions (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.8,2.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,1.8,2.2
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,2,2.5
+NMDB,Annual,National,USA,United States,Government / Non-Conventional (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.9,2.4
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,1.3,1.2
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,1.1,1.1
+NMDB,Annual,National,USA,United States,Jumbo Market (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.1,1.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,0.9,1.2
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,1.1,1.3
+NMDB,Annual,National,USA,United States,Other Conforming Market (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.1,1.3
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2023,2023,4,12,0,PCT_MULTIBOR,0.9,1.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2024,2024,4,12,0,PCT_MULTIBOR,1.1,1.2
+NMDB,Annual,National,USA,United States,Other Conventional Market (Home Purchase),2025,2025,4,12,0,PCT_MULTIBOR,1.1,1.2

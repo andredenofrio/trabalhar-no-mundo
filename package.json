@@ -1,0 +1,13 @@
+{
+  "name": "dwwf",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Horas de trabalho para uma vida digna no Brasil, na China e nos EUA.",
+  "type": "module",
+  "scripts": {
+    "status": "node tools/unlazy/scripts/gate-check.mjs --root . --status .unlazy/dwwf-f1/GATES.md .unlazy/dwwf-f1/gates/*.md"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

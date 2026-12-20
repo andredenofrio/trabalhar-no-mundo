@@ -1,0 +1,51 @@
+outros|eletrodomesticos|Geladeira|casa|1|8 anos|20|posse|BR;CN;US|Posse: 98,4% dos domicílios no Brasil (PNAD Contínua 2025), 102,9 por 100 domicílios urbanos na China (anuário 2025, tabela 6-10, dado de 2024) e 99,7% nos EUA (RECS 2024, HC3.1); troca do MIS 2024 (E14)
+outros|eletrodomesticos|Fogão com forno|casa|1|10 anos|20|posse|BR;CN;US|A comida da cesta é cozida em casa (E1); nos EUA 87,5% têm fogão com forno e outros 14% cooktop separado (RECS 2024, HC3.1); a PNAD e o anuário chinês não perguntam, e o item entra nos três como proposta adotada na E30; troca do MIS 2024
+outros|eletrodomesticos|Máquina de lavar roupa|casa|1|5 anos|20|posse|BR;CN;US|Posse: 72,1% no Brasil (PNAD Contínua 2025), 99,4 por 100 domicílios urbanos na China (2024) e 85,2% nos EUA (RECS 2024, HC3.1); troca do MIS 2024 (E14)
+outros|eletrodomesticos|Televisão|casa|1|5 anos|43|posse|BR;CN;US|Posse: 93,9% no Brasil (PNAD Contínua 2025, acesso à televisão), 108,0 por 100 domicílios urbanos na China (2024) e 95,9% nos EUA (RECS 2024, HC4.1); troca do MIS 2024 (E14)
+outros|eletrodomesticos|Notebook|casa|1|5 anos|43|posse|US|Posse: 74,1% dos domicílios nos EUA usam notebook (RECS 2024, HC4.1); no Brasil, 38,7% têm microcomputador (PNAD Contínua 2025) e não entra; na China, 58,7 computadores por 100 domicílios urbanos (2024) não mostram se a maioria tem, e fica fora até a revisão do André (E14)
+outros|eletrodomesticos|Micro-ondas|casa|1|5 anos|20|posse|US|Posse: 95,3% nos EUA (RECS 2024, HC3.1); a PNAD não pergunta e a tabela chinesa de 2024 não traz o item, então fica fora no Brasil e na China (E14); troca do MIS 2024
+outros|eletrodomesticos|Lava-louças|casa|1|10 anos||posse_sem_mis|US|Posse: 75,0% nos EUA (RECS 2024, HC3.1); a PNAD e a tabela chinesa não perguntam (E14); o MIS não tem o item, e a troca de 10 anos é proposta
+outros|eletrodomesticos|Secadora de roupa|casa|1|10 anos||posse_sem_mis|US|Posse: 84,0% nos EUA (RECS 2024, HC3.1); a PNAD e a tabela chinesa não perguntam (E14); o MIS usa varal no lugar, e a troca de 10 anos é proposta
+outros|eletrodomesticos|Ar-condicionado|casa|2 aparelhos na China, 1 sistema nos EUA|10 anos||posse_sem_mis|CN;US|Posse: 175,7 aparelhos por 100 domicílios urbanos na China (2024) e 88,6% dos domicílios nos EUA usam ar-condicionado (RECS 2020, HC7.1; o de 2024 sai em 2027); a PNAD não pergunta, e no Brasil fica fora (E14); a troca de 10 anos é proposta
+outros|eletrodomesticos|Exaustor de cozinha|casa|1|10 anos||posse_sem_mis|CN|Posse: 85,5 por 100 domicílios urbanos na China (2024); a PNAD e a RECS não perguntam (E14); a troca de 10 anos é proposta
+outros|eletrodomesticos|Ferro de passar e tábua|casa|1 de cada|7 a 10 anos|22|movel
+outros|moveis|Cama de casal|casal|1|10 anos|25|movel
+outros|moveis|Colchão de casal|casal|1|8 anos|25|movel
+outros|moveis|Cama infantil|criança de 2 anos|1|20 anos|28|movel
+outros|moveis|Colchão de solteiro|criança de 2 anos|1|10 anos|28|movel
+outros|moveis|Cama de solteiro|criança de 8 anos|1|10 anos|30|movel
+outros|moveis|Colchão de solteiro|criança de 8 anos|1|10 anos|30|movel
+outros|moveis|Guarda-roupa|cada quarto|1|10 anos|25, 29, 30|movel
+outros|moveis|Cômoda|casal e criança de 8 anos|1|10 anos|25, 30|movel
+outros|moveis|Criado-mudo|casal|2|10 anos|25|movel
+outros|moveis|Estante para livros e brinquedos|cada criança|1|10 anos|29, 30|movel
+outros|moveis|Sofá (1 de 3 lugares, 1 de 2)|casa|2|10 anos|18|movel
+outros|moveis|Armário da sala|casa|1|15 anos|18|movel
+outros|moveis|Mesa de jantar|casa|1|10 anos|19|movel
+outros|moveis|Cadeira|casa|6|10 anos|19|movel
+outros|moveis|Cortina|cada quarto e a sala|2 por janela|10 anos|18-29|movel
+outros|moveis|Luminária com lâmpada|cada cômodo|1|10 anos|18-29|movel
+outros|utensilios|Pratos e tigelas|casa|28|3 anos|19-20|movel
+outros|utensilios|Talheres|casa|48 peças|20 anos|20|movel
+outros|utensilios|Copos|casa|12|3 anos|20|movel
+outros|utensilios|Canecas|casa|8|5 anos|20|movel
+outros|utensilios|Panelas e frigideiras|casa|6|10 anos|20|movel
+outros|utensilios|Facas e afiador|casa|1 conjunto|5 anos|21|movel
+outros|utensilios|Utensílios de cozinha (concha, espátula, abridor, ralador, peneira, escorredor de massa)|casa|1 conjunto|5 a 20 anos|21|movel
+outros|utensilios|Tábua de corte|casa|4|5 anos|21|movel
+outros|utensilios|Potes plásticos|casa|4|2 anos|22|movel
+outros|utensilios|Pano de prato|casa|5|1 ano|22|movel
+outros|utensilios|Escorredor de louça|casa|1|10 anos|23|movel
+outros|utensilios|Lixeira (cozinha e banheiro)|casa|2|5 anos|22, 24|movel
+outros|utensilios|Varal de chão|casa|2|3 anos|22|movel
+outros|utensilios|Prendedores de roupa|casa|48|3 anos|22|movel
+outros|utensilios|Edredom ou cobertor|cada cama|1 a 2|3 a 5 anos|25, 28, 30|movel
+outros|utensilios|Travesseiro|cada pessoa|2|2 a 6 anos|25, 28, 30|movel
+outros|utensilios|Lençol de elástico|cada cama|2 a 3|3 a 5 anos|25, 28, 30|movel
+outros|utensilios|Capa de edredom e fronhas|cada cama|2 a 3 jogos|2 a 5 anos|25, 28, 29, 30|movel
+outros|utensilios|Protetor de colchão|cada cama|1 a 2|3 a 10 anos|25, 28, 30|movel
+outros|utensilios|Toalha de banho|família|8|5 anos|23|movel
+outros|utensilios|Toalha de rosto|família|2|5 anos|23|movel
+outros|utensilios|Toalha de praia|família|2|5 anos|23|movel
+outros|utensilios|Tapete de banheiro|casa|1|2 anos|23|movel
+outros|utensilios|Cortina de box|casa|1|1 ano|24|movel

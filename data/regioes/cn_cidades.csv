@@ -1,0 +1,298 @@
+cidade,provincia,renda_urbana_pc,pop_urbana,ano,nome_do_indicador,fonte,acesso
+北京,北京,96292,1924.9,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.beijing.gov.cn/tjsj_31433/tjgb_31445/ndgb_31446/202603/t20260326_4566469.html,terminal
+天津,天津,60099,1175.0,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.tj.gov.cn/sq/tjgb/202603/t20260327_7271193.html,terminal
+上海,上海,96842,2228.0,2025 (peso 2024),"城镇常住居民人均可支配收入 | peso: 城镇人口, NBS 表2-7(年鉴), 万人 | peso 2024 do anuário nacional",https://tjj.sh.gov.cn/tjgb/20260330/e0772941e8e041eaaad2df850b44ef98.html ; https://www.stats.gov.cn/sj/ndsj/2025/html/C02-07.jpg,terminal
+重庆,重庆,51854,2327.34,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.cq.gov.cn/zwgk_233/fdzdgknr/tjxx/sjzl_55471/tjgb_55472/202603/t20260326_15568538.html,terminal
+石家庄,河北,52559,827.44,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人 | pop inclui 辛集",https://tjj.sjz.gov.cn/columns/940d701f-5e56-4f5d-9ece-7968f6354993/202605/26/f062dca8-ce95-46f8-b1c9-33f507db5a29.html,terminal
+唐山,河北,55121,518.2,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+秦皇岛,河北,48700,207.81,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+邯郸,河北,44465,570.21,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+邢台,河北,40007,392.17,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+保定,河北,43111,694.74,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人 | pop inclui 定州 e 雄安",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+张家口,河北,43435,277.68,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+承德,河北,44961,198.57,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.chengde.gov.cn/art/2026/6/22/art_1415_1119143.html,terminal
+沧州,河北,46447,397.16,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+廊坊,河北,55977,367.59,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+衡水,河北,41144,240.24,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0613.jpg ; https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0204.jpg,terminal
+太原,山西,,,,sem dado aberto localizado,,
+大同,山西,44454,230.4,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.dt.gov.cn/dtszf/tjgb/202604/400d1c17bc124ef4869c12052aa924c3.shtml,terminal
+阳泉,山西,,,,sem dado aberto localizado,,
+长治,山西,,,,sem dado aberto localizado,,
+晋城,山西,47721,146.79,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.jcgov.gov.cn/sjfx/tjgb/202605/t20260506_2347328.html,terminal
+朔州,山西,45702,,2025 (sem peso),城镇居民人均可支配收入,http://sztj.shuozhou.gov.cn/tjsj/tjgb/202606/t20260601_774486.html,terminal
+晋中,山西,,,,sem dado aberto localizado,,
+运城,山西,,,,sem dado aberto localizado,,
+忻州,山西,,,,sem dado aberto localizado,,
+临汾,山西,,,,sem dado aberto localizado,,
+吕梁,山西,,,,sem dado aberto localizado,,
+呼和浩特,内蒙古,61624,301.5,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.huhhot.gov.cn/tjyw/tjsj/tjgb/202604/t20260418_1991686.html,terminal
+包头,内蒙古,63083,246.4,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.baotou.gov.cn/tjyw/tjgb/202604/t20260424_896820.html,terminal
+乌海,内蒙古,,,,sem dado aberto localizado,,
+赤峰,内蒙古,45325,223.65,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.chifeng.gov.cn/tjyw/tjgb/202604/t20260422_2757945.html,terminal
+通辽,内蒙古,,,,sem dado aberto localizado,,
+鄂尔多斯,内蒙古,,,,sem dado aberto localizado,,
+呼伦贝尔,内蒙古,44453,164.44,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.hlbe.gov.cn/file_hlbe/27/202604//202604200941473182kj06p.pdf,terminal
+巴彦淖尔,内蒙古,44857,93.5,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.bynr.gov.cn/tjjztzl/tjgb/202604/t20260428_93320.html,terminal
+乌兰察布,内蒙古,44150,99.8,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.wulanchabu.gov.cn/tjgb/1955125.html,terminal
+沈阳,辽宁,58297,796.6,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.shenyang.gov.cn/sjfb/tjgb/202605/P020260519396879810015.pdf,terminal
+大连,辽宁,56212,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+鞍山,辽宁,45036,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+抚顺,辽宁,42248,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+本溪,辽宁,43017,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+丹东,辽宁,38851,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+锦州,辽宁,44147,,2025 (sem peso),城镇居民人均可支配收入,http://tjj.jz.gov.cn/info/1022/4988.htm,terminal
+营口,辽宁,46878,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+阜新,辽宁,36109,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+辽阳,辽宁,41150,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+盘锦,辽宁,50714,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+铁岭,辽宁,33316,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/10-05.jpg,terminal
+朝阳,辽宁,34530,,2025 (sem peso),城镇居民人均可支配收入,https://www.chaoyang.gov.cn/html/CYSZF/202607/0178487541498375.html,terminal
+葫芦岛,辽宁,40360,,2025 (sem peso),城镇居民人均可支配收入,http://tjj.hld.gov.cn/zwgk/zfxxgk/fdzdgknr/tjxx/tjgb/202605/t20260526_1237937.html,terminal
+长春,吉林,44250,629.65,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.changchun.gov.cn/tjgb/202605/t20260509_3486019.html,terminal
+吉林,吉林,39396,201.3,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.jl.gov.cn/tjsj/tjgb/ndgb/202608/t20260825_3665455.html,terminal
+四平,吉林,37047,90.94,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.jl.gov.cn/tjsj/tjgb/ndgb/202609/t20260908_3668990.html,terminal
+辽源,吉林,36386,55.55,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.jl.gov.cn/tjsj/tjgb/ndgb/202609/t20260907_3668517.html,terminal
+通化,吉林,38351,,2025 (sem peso),城镇居民人均可支配收入,http://www.tonghua.gov.cn/zwgk/tjgb/202610/t20261009_784664.html,terminal
+白山,吉林,33304,71.81,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.jl.gov.cn/tjsj/tjgb/ndgb/202609/t20260907_3668512.html,terminal
+松原,吉林,38763,106.97,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.jl.gov.cn/tjsj/tjgb/ndgb/202609/t20260907_3668534.html,terminal
+白城,吉林,33679,84.49,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.jlbc.gov.cn/sjfx_3333/tjgb_218/202608/t20260804_1040227.html,terminal
+哈尔滨,黑龙江,46915,713.3,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.harbin.gov.cn/haerbin/c104569/202606/1129059/files/2025%E5%B9%B4%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E5%92%8C%E7%A4%BE%E4%BC%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20260603093614665.pdf,terminal
+齐齐哈尔,黑龙江,,,,sem dado aberto localizado,,
+鸡西,黑龙江,,,,sem dado aberto localizado,,
+鹤岗,黑龙江,,,,sem dado aberto localizado,,
+双鸭山,黑龙江,,,,sem dado aberto localizado,,
+大庆,黑龙江,,,,sem dado aberto localizado,,
+伊春,黑龙江,,,,sem dado aberto localizado,,
+佳木斯,黑龙江,,,,sem dado aberto localizado,,
+七台河,黑龙江,,,,sem dado aberto localizado,,
+牡丹江,黑龙江,,,,sem dado aberto localizado,,
+黑河,黑龙江,,,,sem dado aberto localizado,,
+绥化,黑龙江,,,,sem dado aberto localizado,,
+南京,江苏,83084,836.07,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+无锡,江苏,80003,626.74,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+徐州,江苏,48978,619.45,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tj.xz.gov.cn/govxxgk/01405176-5/2026-06-17/f2a59a95-a040-450c-9115-2e2cdb43040e.html,terminal
+常州,江苏,77763,432.58,2025,"城镇常住居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.changzhou.gov.cn/html/tjj/2026/OEJQMFCO_0506/29035.html,terminal
+苏州,江苏,86640,1074.02,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+南通,江苏,65457,566.53,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+连云港,江苏,45944,295.52,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+淮安,江苏,50862,309.63,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+盐城,江苏,50833,446.96,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+扬州,江苏,59614,337.13,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+镇江,江苏,67727,261.79,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+泰州,江苏,62406,317.12,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+宿迁,江苏,40772,326.69,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tj.jiangsu.gov.cn/2025/nj05/nj0517.htm ; http://tj.jiangsu.gov.cn/2025/nj03/nj0306.htm,terminal
+杭州,浙江,86640,1083.9,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.hangzhou.gov.cn/col/col1229063404/art/2026/art_678cb9baf0c649dd8ac2c58f124c4df3.html,terminal
+宁波,浙江,86088,,2025 (sem peso),城镇居民人均可支配收入,http://tjj.ningbo.gov.cn/col/col1229042910/art/2026/art_f8238f3331bf4365a13a002404587619.html,terminal
+温州,浙江,,,,sem dado aberto localizado,,
+嘉兴,浙江,,,,sem dado aberto localizado,,
+湖州,浙江,,,,sem dado aberto localizado,,
+绍兴,浙江,,,,sem dado aberto localizado,,
+金华,浙江,,,,sem dado aberto localizado,,
+衢州,浙江,,,,sem dado aberto localizado,,
+舟山,浙江,,,,sem dado aberto localizado,,
+台州,浙江,,,,sem dado aberto localizado,,
+丽水,浙江,64895,170.11,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.lishui.gov.cn/col/col1229892127/art/2026/art_5e69a4a7abeb492e94ef56c7cc838050.html,terminal
+合肥,安徽,,,,sem dado aberto localizado,,
+芜湖,安徽,59743,,2025 (sem peso),城镇居民人均可支配收入,https://tjj.wuhu.gov.cn/tjxx/tjgb/8939438.html,terminal
+蚌埠,安徽,,,,sem dado aberto localizado,,
+淮南,安徽,49377,197.1,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",https://tjj.huainan.gov.cn/tjsj/tjgb/551865246.html,terminal
+马鞍山,安徽,,,,sem dado aberto localizado,,
+淮北,安徽,47586,122.2,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tj.huaibei.gov.cn/group3/M00/07/1C/CqETMmqovAWAL0KiAAnZ0G61zac858.pdf,terminal
+铜陵,安徽,,,,sem dado aberto localizado,,
+安庆,安徽,,,,sem dado aberto localizado,,
+黄山,安徽,,,,sem dado aberto localizado,,
+滁州,安徽,,,,sem dado aberto localizado,,
+阜阳,安徽,,,,sem dado aberto localizado,,
+宿州,安徽,44359,261.29,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",https://tjj.ahsz.gov.cn/sjsz/tjgb/196408981.html,terminal
+六安,安徽,,,,sem dado aberto localizado,,
+亳州,安徽,,,,sem dado aberto localizado,,
+池州,安徽,47482,82.9,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://cztjj.chizhou.gov.cn/Content/show/781353.html,terminal
+宣城,安徽,56362,160.8,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.xuancheng.gov.cn/Content/show/1706688.html,terminal
+福州,福建,63435,635.9,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.fuzhou.gov.cn/zwgk/tjzl/ndbg/202604/t20260414_5308173.htm,terminal
+厦门,福建,79719,489.88,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",https://tjj.xm.gov.cn/tjzl/ndgb/202603/t20260325_2991064.htm,terminal
+莆田,福建,50677,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/06-12.jpg,terminal
+三明,福建,50529,163.89,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.sm.gov.cn/xxgk/tjgb/ndgb/202606/t20260615_2215905.htm,terminal
+泉州,福建,66511,,2025 (sem peso),城镇居民人均可支配收入,http://tjj.quanzhou.gov.cn/tjzl/tjgb/202603/t20260331_3279584.htm,terminal
+漳州,福建,51366,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/06-12.jpg,terminal
+南平,福建,44815,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/06-12.jpg,terminal
+龙岩,福建,50106,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/06-12.jpg,terminal
+宁德,福建,46511,,2024 (sem peso),城镇居民人均可支配收入(年鉴),https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/06-12.jpg,terminal
+南昌,江西,57294,532.96,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+景德镇,江西,51340,109.89,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+萍乡,江西,48739,127.26,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+九江,江西,51298,291.74,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.jiujiang.gov.cn/zwgk/tjxx/tjgb/202605/P020260529360111000821.pdf,terminal
+新余,江西,51108,90.1,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+鹰潭,江西,48281,77.41,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+赣州,江西,46170,527.59,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+吉安,江西,48919,242.58,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+宜春,江西,45684,293.18,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+抚州,江西,45036,213.35,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+上饶,江西,49087,366.51,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0922.jpg ; http://tjj.jiangxi.gov.cn/resource/nj/2025CD/zk/html/0205.jpg,terminal
+济南,山东,68128,743.5,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://jntj.jinan.gov.cn/col/col18254/art/2026/art_7dc3135bb2209f961b3c65baa8ab3d2d.html,terminal
+青岛,山东,,,,sem dado aberto localizado,,
+淄博,山东,60143,354.01,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tj.zibo.gov.cn/gongkai/channel_c_5f9fa491ab327f36e4c13077_n_1605682680.3204/doc_69d4a9fb40b23975bdc7abd6_a638ca10b9c6a0ca4e54246140e73599.pdf,terminal
+枣庄,山东,46328,243.05,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://stjj.zaozhuang.gov.cn/xwzx/tjgb/202604/t20260414_2268853.html,terminal
+东营,山东,,,,sem dado aberto localizado,,
+烟台,山东,,,,sem dado aberto localizado,,
+潍坊,山东,,,,sem dado aberto localizado,,
+济宁,山东,49825,531.41,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.jining.gov.cn/module/download/downfile.jsp?classid=0&filename=ef37863a917c4a58b785993b69ec730c.pdf,terminal
+泰安,山东,50467,352.41,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.taian.gov.cn/art/2026/4/14/art_46885_10300829.html,terminal
+威海,山东,,,,sem dado aberto localizado,,
+日照,山东,46332,190.99,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.rizhao.gov.cn/module/download/downfile.jsp?classid=0&filename=bc0d8da55bae421e92c0360e17ce674a.pdf,terminal
+临沂,山东,51513,,2025 (sem peso),城镇居民人均可支配收入,http://tjj.linyi.gov.cn/info/1065/15038.htm,terminal
+德州,山东,,,,sem dado aberto localizado,,
+聊城,山东,38864,335.96,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.liaocheng.gov.cn/resources/public/20260327/69c636ca306812a92d8eb574.pdf,terminal
+滨州,山东,,,,sem dado aberto localizado,,
+菏泽,山东,,,,sem dado aberto localizado,,
+郑州,河南,52413,1071.04,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.zhengzhou.gov.cn/tjgb/10017864.jhtml,terminal
+开封,河南,,,,sem dado aberto localizado,,
+洛阳,河南,,,,sem dado aberto localizado,,
+平顶山,河南,,,,sem dado aberto localizado,,
+安阳,河南,,,,sem dado aberto localizado,,
+鹤壁,河南,,,,sem dado aberto localizado,,
+新乡,河南,,,,sem dado aberto localizado,,
+焦作,河南,,,,sem dado aberto localizado,,
+濮阳,河南,41549,199.3,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://pystj.puyang.gov.cn/content/2026/1276320.html,terminal
+许昌,河南,43880,252.2,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.xuchang.gov.cn/xcsrmzfsjfb/037003/20260512/7129ddbc-01f7-4f05-bd11-ebcae800f449.html,terminal
+漯河,河南,,,,sem dado aberto localizado,,
+三门峡,河南,,,,sem dado aberto localizado,,
+南阳,河南,,,,sem dado aberto localizado,,
+商丘,河南,40933,383.5,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.shangqiu.gov.cn/zwgk/fdzdgknr/zdlygk17sqstjj/tjgb17sqstjj/content_250301,terminal
+信阳,河南,,,,sem dado aberto localizado,,
+周口,河南,,,,sem dado aberto localizado,,
+驻马店,河南,39376,324.76,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.zhumadian.gov.cn/zwyw/tjsj1/tjgb/202606/t20260623_707029.html,terminal
+武汉,湖北,67248,1181.31,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",https://tjj.wuhan.gov.cn/tjfw/tjgb/202604/t20260408_2750693.shtml,terminal
+黄石,湖北,,,,sem dado aberto localizado,,
+十堰,湖北,43461,204.81,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.shiyan.gov.cn/tjjxxgk/sfgwgkml/tjxx_1423/tjgb_1425/202604/t20260429_4927855.shtml,terminal
+宜昌,湖北,,,,sem dado aberto localizado,,
+襄阳,湖北,50412,347.68,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.xiangyang.gov.cn/tjsj/sjcx/tjgb/202606/t20260622_4020370.shtml,terminal
+鄂州,湖北,46981,75.23,2025,"城镇常住居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.ezhou.gov.cn/zwgk/fdzdgknr/tjgb/202608/t20260813_778036.html,terminal
+荆门,湖北,,,,sem dado aberto localizado,,
+孝感,湖北,,,,sem dado aberto localizado,,
+荆州,湖北,,,,sem dado aberto localizado,,
+黄冈,湖北,,,,sem dado aberto localizado,,
+咸宁,湖北,,,,sem dado aberto localizado,,
+随州,湖北,,,,sem dado aberto localizado,,
+长沙,湖南,72117,906.07,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/zss_1/202605/t20260512_33975356.html,terminal
+株洲,湖南,61297,284.58,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/zzs_1/202605/t20260512_33975349.html,terminal
+湘潭,湖南,53297,181.26,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/xts_1/202605/33975345/files/f4a40747dddb439698b17b49eaecedba.pdf,terminal
+衡阳,湖南,49844,372.34,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/hys_1/202605/t20260512_33975342.html,terminal
+邵阳,湖南,40312,349.0,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/sys_1/202605/t20260518_33979386.html,terminal
+岳阳,湖南,47548,317.02,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/yys_1/202605/t20260528_33988285.html,terminal
+常德,湖南,45683,306.4,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/cds_1/202605/t20260518_33979393.html,terminal
+张家界,湖南,,,,sem dado aberto localizado,,
+益阳,湖南,43096,202.45,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/yiys_1/202605/t20260512_33975330.html,terminal
+郴州,湖南,47816,283.85,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/czs_1/202605/t20260512_33975324.html,terminal
+永州,湖南,42859,255.88,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/yzs_1/202605/t20260521_33982654.html,terminal
+怀化,湖南,39667,227.74,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/hhs_1/202605/t20260512_33975309.html,terminal
+娄底,湖南,41578,191.17,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.hunan.gov.cn/hntj/tjfx/tjgb/szgb/lds_1/202605/t20260512_33975300.html,terminal
+广州,广东,86069,1672.48,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",https://www.gz.gov.cn/zwgk/sjfb/tjgb/content/post_10804075.html,terminal
+韶关,广东,,,,sem dado aberto localizado,,
+深圳,广东,84945,1820.96,2025,"居民人均可支配收入(全市; 城镇化率99,79%) | peso: 城镇常住人口, 万人 | Só publica o total da cidade; urbanização 99,79%",https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/mpost_12805133.html,terminal
+珠海,广东,,,,sem dado aberto localizado,,
+汕头,广东,40569,401.09,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",https://www.shantou.gov.cn/tjj/tjzl/tjgb/content/post_2532926.html,terminal
+佛山,广东,,,,sem dado aberto localizado,,
+江门,广东,51434,337.95,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.jiangmen.gov.cn/attachment/0/377/377386/3494631.pdf,terminal
+湛江,广东,39943,353.5,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.zhanjiang.gov.cn/zwgk/sjfb/tjgb/content/post_2172272.html,terminal
+茂名,广东,38070,310.37,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.maoming.gov.cn/zwgk/sjfb/tjgb/content/post_1612930.html,terminal
+肇庆,广东,,,,sem dado aberto localizado,,
+惠州,广东,56843,457.97,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.huizhou.gov.cn/attachment/0/345/345988/5767578.pdf,terminal
+梅州,广东,,,,sem dado aberto localizado,,
+汕尾,广东,40305,166.01,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.shanwei.gov.cn/swtjj/tjsj/tjgb/content/post_1252321.html,terminal
+河源,广东,35944,152.55,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.heyuan.gov.cn/zwgk/tjsj/tjnb/content/post_700667.html,terminal
+阳江,广东,,,,sem dado aberto localizado,,
+清远,广东,,,,sem dado aberto localizado,,
+东莞,广东,72137,1011.19,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.dg.gov.cn/tjzl/tjgb/content/post_4537415.html,terminal
+中山,广东,,,,sem dado aberto localizado,,
+潮州,广东,,,,sem dado aberto localizado,,
+揭阳,广东,34355,299.62,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.jieyang.gov.cn/attachment/0/172/172898/1030784.pdf,terminal
+云浮,广东,36369,116.5,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.yunfu.gov.cn/attachment/0/130/130084/2010893.pdf,terminal
+南宁,广西,46381,644.91,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+柳州,广西,47689,297.06,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://lztj.liuzhou.gov.cn/zwgk/fdzdgknr/sjfb/tjgb/202605/t20260515_3751736.shtml,terminal
+桂林,广西,45518,273.68,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+梧州,广西,42070,162.39,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+北海,广西,45542,116.99,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+防城港,广西,44363,70.45,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+钦州,广西,44576,152.06,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+贵港,广西,40867,228.57,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+玉林,广西,45128,305.11,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+百色,广西,42512,164.03,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.baise.gov.cn/zwgk/fdzdgknr/sjfb/tjgb/t27765246.shtml,terminal
+贺州,广西,43345,104.33,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.gxhz.gov.cn/sjfw/tjgb/t27798467.shtml,terminal
+河池,广西,37405,160.47,2024,"城镇居民人均可支配收入(年鉴) | peso: 城镇人口(年鉴), 万人",http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/06-22.jpg ; http://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/zk/html/02-05.jpg,terminal
+来宾,广西,45018,103.11,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.laibin.gov.cn/tjxx/t27557569.shtml,terminal
+崇左,广西,42849,97.62,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.gxzf.gov.cn/tjsj/tjgb/sxgb/t28000414.shtml,terminal
+海口,海南,,,,sem dado aberto localizado,,
+三亚,海南,,,,sem dado aberto localizado,,
+三沙,海南,,,,sem dado aberto localizado,,
+儋州,海南,,,,sem dado aberto localizado,,
+成都,四川,57023,1735.31,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+自贡,四川,47442,140.2,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+攀枝花,四川,51804,88.7,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.panzhihua.gov.cn/zfxxgk/fdzdgknr_1/tjsj/tjgb/10291286.shtml,terminal
+泸州,四川,47748,229.61,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+德阳,四川,49058,206.41,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+绵阳,四川,49666,280.21,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+广元,四川,42038,112.5,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+遂宁,四川,43630,169.0,2024 (peso 2025),"城镇居民人均可支配收入(年鉴) | peso: 城镇常住人口, 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; http://stjj.suining.gov.cn/xinwen/show/1e759b7c9a92251c36c9ca87129b3498.html,terminal
+内江,四川,46762,161.99,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+乐山,四川,47276,177.09,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+南充,四川,43860,298.3,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.nanchong.gov.cn/zwgk/sjfb/tjgb_3573/202604/t20260430_2330164.html,terminal
+眉山,四川,47253,159.89,2024 (peso 2025),"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率, 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; http://www.ms.gov.cn/info/6606/1199496.htm,terminal
+宜宾,四川,50126,254.3,2025 (peso 2024),"城镇居民人均可支配收入 | peso: 常住人口×城镇化率(年鉴), 万人",http://tjj.yibin.gov.cn/sjfb/tjgb/202604/P020260416429904378257.pdf ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+广安,四川,45085,152.9,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+达州,四川,42360,279.42,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+雅安,四川,42913,80.21,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+巴中,四川,41996,127.8,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+资阳,四川,43754,99.7,2024,"城镇居民人均可支配收入(年鉴) | peso: 常住人口×城镇化率(年鉴), 万人",https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/09-07.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-02.jpg ; https://tjj.sc.gov.cn/scstjj/tjnjnew/2025/zk/html/03-03.jpg,terminal
+贵阳,贵州,52778,542.84,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.guiyang.gov.cn/2020_zwgk/2020_zdlygk/2020_sjfb/tjgb/202605/t20260509_90153688.html,terminal
+六盘水,贵州,44841,163.2,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.gzlps.gov.cn/bmxxgk/zfxxgk/fdzdgknr/zdly/tjgb_5712552/202605/P020260519578842875342.pdf,terminal
+遵义,贵州,,,,sem dado aberto localizado,,
+安顺,贵州,,,,sem dado aberto localizado,,
+毕节,贵州,43890,,2025 (sem peso),城镇常住居民人均可支配收入,https://www.bijie.gov.cn/zwgk/zfsj/tjxx/tjgb/202604/P020260615603688971924.pdf,terminal
+铜仁,贵州,,,,sem dado aberto localizado,,
+昆明,云南,,,,sem dado aberto localizado,,
+曲靖,云南,,,,sem dado aberto localizado,,
+玉溪,云南,,,,sem dado aberto localizado,,
+保山,云南,45266,96.1,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.baoshan.gov.cn/info/4213/10373824.htm,terminal
+昭通,云南,,,,sem dado aberto localizado,,
+丽江,云南,46784,,2025 (sem peso),城镇常住居民人均可支配收入,http://www.lijiang.gov.cn/ljsrmzf/c102168/202602/1c3d668336f84078807cc0cdf06ace39/files/8c791d874a154395bd3f081704095e35.pdf,terminal
+普洱,云南,40452,104.0,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.puershi.gov.cn/info/17351/1998262.htm,terminal
+临沧,云南,39545,87.6,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.lincang.gov.cn/zfxxgk_lcs/artview/2336/350027.html,terminal
+拉萨,西藏,61802,65.2,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.lasa.gov.cn/tjj/tjgb/202605/f7890507561b4eecb1d299c01cc74cab.shtml,terminal
+日喀则,西藏,,,,sem dado aberto localizado,,
+昌都,西藏,,,,sem dado aberto localizado,,
+林芝,西藏,52918,,2025 (sem peso),城镇居民人均可支配收入,http://tjj.linzhi.gov.cn/tjj/c103535/202605/97e18ef19bcf4a5b8c365c96077632dc.shtml,terminal
+山南,西藏,,,,sem dado aberto localizado,,
+那曲,西藏,,,,sem dado aberto localizado,,
+西安,陕西,56324,1072.27,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.xa.gov.cn/web_files/tjj/file/2026/05/15/202605151000219859531.pdf,terminal
+铜川,陕西,,,,sem dado aberto localizado,,
+宝鸡,陕西,46553,203.87,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.baoji.gov.cn/col1925/col1947/col1959/202606/t20260605_1275705.html,terminal
+咸阳,陕西,,,,sem dado aberto localizado,,
+渭南,陕西,,,,sem dado aberto localizado,,
+延安,陕西,47051,142.08,2025,"城镇居民人均可支配收入 | peso: 常住人口×城镇化率, 万人",http://tjj.yanan.gov.cn/tjxx/tjsj/ndtj/2057657478482497537.html,terminal
+汉中,陕西,,,,sem dado aberto localizado,,
+榆林,陕西,47143,234.8,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.yl.gov.cn/tjsj/tjgb/202606/t20260630_2110837.html,terminal
+安康,陕西,37174,136.44,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://tjj.ankang.gov.cn/Content-2919483.html,terminal
+商洛,陕西,,,,sem dado aberto localizado,,
+兰州,甘肃,,,,sem dado aberto localizado,,
+嘉峪关,甘肃,,,,sem dado aberto localizado,,
+金昌,甘肃,,,,sem dado aberto localizado,,
+白银,甘肃,,,,sem dado aberto localizado,,
+天水,甘肃,39422,147.37,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.tianshui.gov.cn/info/2541/1262602.htm,terminal
+武威,甘肃,,,,sem dado aberto localizado,,
+张掖,甘肃,,,,sem dado aberto localizado,,
+平凉,甘肃,,,,sem dado aberto localizado,,
+酒泉,甘肃,,,,sem dado aberto localizado,,
+庆阳,甘肃,,,,sem dado aberto localizado,,
+定西,甘肃,37012,109.01,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://tjj.dingxi.gov.cn/art/2026/6/1/art_8674_1897004.html,terminal
+陇南,甘肃,,,,sem dado aberto localizado,,
+西宁,青海,,,,sem dado aberto localizado,,
+海东,青海,41826,63.11,2025,"城镇常住居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.haidong.gov.cn/Detailed-document/files/202605120954509531.pdf,terminal
+银川,宁夏,51469,247.7,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202604/t20260427_5226142.html,terminal
+石嘴山,宁夏,,,,sem dado aberto localizado,,
+吴忠,宁夏,41495,85.29,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.wuzhong.gov.cn/tjsj/tjgb_42038/202605/t20260507_5233509.html,terminal
+固原,宁夏,,,,sem dado aberto localizado,,
+中卫,宁夏,,,,sem dado aberto localizado,,
+乌鲁木齐,新疆,54575,404.66,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml,terminal
+克拉玛依,新疆,,,,sem dado aberto localizado,,
+吐鲁番,新疆,45516,37.53,2025,"城镇居民人均可支配收入 | peso: 城镇常住人口, 万人",http://www.tlf.gov.cn/tlfs/c106274/202604/5dac049b5b88481b8363227e425e73d5.shtml,terminal
+哈密,新疆,,,,sem dado aberto localizado,,

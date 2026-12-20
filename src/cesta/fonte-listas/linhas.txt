@@ -1,0 +1,204 @@
+outros|roupa_mulher|Calcinha|mulher|10|1 ano|8|MIS
+outros|roupa_mulher|Sutiã|mulher|3|1 ano|8|MIS
+outros|roupa_mulher|Sutiã esportivo|mulher|3|1 ano e meio|8|MIS
+outros|roupa_mulher|Meia|mulher|7 pares|8 meses|8|MIS
+outros|roupa_mulher|Meia-calça fina|mulher|5|1 ano|8|MIS
+outros|roupa_mulher|Meia-calça grossa, só no inverno|mulher|3|1 mês|8|inverno
+outros|roupa_mulher|Legging|mulher|3|1 ano|8|MIS
+outros|roupa_mulher|Roupa de ginástica (legging e camiseta)|mulher|2 conjuntos|2 anos|8|MIS
+outros|roupa_mulher|Camiseta de manga curta|mulher|6|2 anos|8|MIS
+outros|roupa_mulher|Camiseta de manga longa|mulher|3|2 anos|8|MIS
+outros|roupa_mulher|Regata|mulher|4|2 anos|8|MIS
+outros|roupa_mulher|Blusa|mulher|3|2 anos|8|MIS
+outros|roupa_mulher|Calça jeans|mulher|3|5 anos|8|MIS
+outros|roupa_mulher|Calça social|mulher|2|1 ano|8|MIS
+outros|roupa_mulher|Calça casual|mulher|2|5 anos|8|MIS
+outros|roupa_mulher|Short|mulher|2|5 anos|8|MIS
+outros|roupa_mulher|Vestido (1 de verão, 1 de inverno)|mulher|2|2 anos|8|MIS
+outros|roupa_mulher|Vestido de festa|mulher|1|1 ano|9|MIS
+outros|roupa_mulher|Saia|mulher|1|2 anos|9|MIS
+outros|roupa_mulher|Suéter (1 leve, 1 grosso)|mulher|2|2 anos|9|MIS
+outros|roupa_mulher|Moletom com capuz|mulher|2|3 anos|9|MIS
+outros|roupa_mulher|Casaco social de lã|mulher|1|3 anos|9|MIS
+outros|roupa_mulher|Casaco de inverno|mulher|1|3 anos|9|inverno
+outros|roupa_mulher|Capa de chuva|mulher|1|3 anos|9|MIS
+outros|roupa_mulher|Jaqueta jeans|mulher|1|3 anos|9|MIS
+outros|roupa_mulher|Gorro, luvas e cachecol|mulher|1 de cada|2 anos|9|inverno
+outros|roupa_mulher|Cinto|mulher|1|3 anos|9|MIS
+outros|roupa_mulher|Maiô|mulher|1|1 ano|9|MIS
+outros|roupa_mulher|Pijama|mulher|4|1 ano|9|MIS
+outros|roupa_mulher|Tênis (1 casual, 1 esportivo)|mulher|2 pares|1 ano|15|MIS
+outros|roupa_mulher|Bota (1 de cano curto, 1 de cano alto)|mulher|2 pares|2 anos|15|MIS
+outros|roupa_mulher|Sapato social (1 de salto, 1 baixo)|mulher|2 pares|1 ano|15|MIS
+outros|roupa_mulher|Sandália|mulher|2 pares|1 ano|15|MIS
+outros|roupa_mulher|Chinelo|mulher|1 par|1 ano|15|MIS
+outros|roupa_mulher|Pantufa|mulher|1 par|1 ano|15|MIS
+outros|roupa_homem|Cueca|homem|15|1 ano|9|MIS
+outros|roupa_homem|Meia|homem|10 pares|1 ano|9|MIS
+outros|roupa_homem|Meia esportiva|homem|5 pares|1 ano|9|MIS
+outros|roupa_homem|Camisa social|homem|5|1 ano|9|MIS
+outros|roupa_homem|Camisa casual|homem|2|1 ano|9|MIS
+outros|roupa_homem|Camiseta de manga curta|homem|7|1 ano|10|MIS
+outros|roupa_homem|Camiseta de manga longa|homem|3|1 ano|9|MIS
+outros|roupa_homem|Camisa polo|homem|4|1 ano|10|MIS
+outros|roupa_homem|Moletom com capuz|homem|2|1 ano|10|MIS
+outros|roupa_homem|Suéter (2 leves, 2 grossos)|homem|4|2 anos|10|MIS
+outros|roupa_homem|Calça jeans|homem|3|2 anos|10|MIS
+outros|roupa_homem|Calça social|homem|2|5 anos|10|MIS
+outros|roupa_homem|Calça casual|homem|1|2 anos|10|MIS
+outros|roupa_homem|Calça de moletom|homem|2|1 ano|10|MIS
+outros|roupa_homem|Bermuda (1 social, 1 casual)|homem|2|2 anos|10|MIS
+outros|roupa_homem|Bermuda esportiva|homem|1|1 ano|10|MIS
+outros|roupa_homem|Terno|homem|2|5 anos|10|MIS
+outros|roupa_homem|Gravata|homem|2|5 anos|10|MIS
+outros|roupa_homem|Cinto|homem|2|2 anos|10|MIS
+outros|roupa_homem|Gorro, luvas e cachecol|homem|1 de cada|1 ano|11|inverno
+outros|roupa_homem|Casaco de inverno (1 social, 1 impermeável)|homem|2|5 anos|11|inverno
+outros|roupa_homem|Jaqueta leve|homem|1|2 anos|11|MIS
+outros|roupa_homem|Corta-vento impermeável|homem|1|2 anos|11|MIS
+outros|roupa_homem|Colete acolchoado|homem|1|2 anos|11|MIS
+outros|roupa_homem|Pijama|homem|2|5 anos|11|MIS
+outros|roupa_homem|Sunga|homem|1|3 anos|11|MIS
+outros|roupa_homem|Boné|homem|1|5 anos|11|MIS
+outros|roupa_homem|Sapato social|homem|2 pares|3 anos|15|MIS
+outros|roupa_homem|Sapato casual|homem|1 par|3 anos|15|MIS
+outros|roupa_homem|Tênis (1 do dia a dia, 1 mais arrumado)|homem|2 pares|2 anos|15|MIS
+outros|roupa_homem|Chuteira|homem|1 par|1 ano|15|MIS
+outros|roupa_homem|Bota de caminhada|homem|1 par|3 anos|15|MIS
+outros|roupa_homem|Chinelo|homem|1 par|2 anos|15|MIS
+outros|roupa_homem|Pantufa|homem|1 par|1 ano|16|MIS
+outros|roupa_crianca2|Calcinha|criança de 2 anos|20|1 ano|11|MIS
+outros|roupa_crianca2|Meia|criança de 2 anos|14 pares|1 ano|11|MIS
+outros|roupa_crianca2|Meia-calça|criança de 2 anos|6|1 ano|11|MIS
+outros|roupa_crianca2|Camiseta de baixo|criança de 2 anos|10|1 ano|11|MIS
+outros|roupa_crianca2|Camiseta de manga longa|criança de 2 anos|7|1 ano|11|MIS
+outros|roupa_crianca2|Camiseta de manga curta|criança de 2 anos|7|1 ano|12|MIS
+outros|roupa_crianca2|Calça jeans|criança de 2 anos|2|1 ano|12|MIS
+outros|roupa_crianca2|Legging|criança de 2 anos|5|1 ano|12|MIS
+outros|roupa_crianca2|Saia|criança de 2 anos|3|1 ano|12|MIS
+outros|roupa_crianca2|Vestido|criança de 2 anos|5|1 ano|12|MIS
+outros|roupa_crianca2|Suéter|criança de 2 anos|3|1 ano|12|MIS
+outros|roupa_crianca2|Conjunto de moletom|criança de 2 anos|2|1 ano|12|MIS
+outros|roupa_crianca2|Short|criança de 2 anos|5|1 ano|12|MIS
+outros|roupa_crianca2|Roupa de festa|criança de 2 anos|1|1 ano|12|MIS
+outros|roupa_crianca2|Capa de chuva|criança de 2 anos|1|1 ano|12|MIS
+outros|roupa_crianca2|Casaco de inverno|criança de 2 anos|1|1 ano|12|inverno
+outros|roupa_crianca2|Jaqueta leve|criança de 2 anos|1|1 ano|12|MIS
+outros|roupa_crianca2|Macacão impermeável|criança de 2 anos|1|1 ano|12|MIS
+outros|roupa_crianca2|Gorro, luvas e cachecol|criança de 2 anos|1 de cada|2 anos|12|inverno
+outros|roupa_crianca2|Chapéu de sol|criança de 2 anos|1|1 ano|12|MIS
+outros|roupa_crianca2|Pijama|criança de 2 anos|6|1 ano|12|MIS
+outros|roupa_crianca2|Maiô|criança de 2 anos|1|1 ano|12|MIS
+outros|roupa_crianca2|Avental|criança de 2 anos|1|2 anos|12|MIS
+outros|roupa_crianca2|Tênis|criança de 2 anos|1 par|6 meses|16|MIS
+outros|roupa_crianca2|Sapato|criança de 2 anos|1 par|6 meses|16|MIS
+outros|roupa_crianca2|Sapato de festa|criança de 2 anos|1 par|1 ano|16|MIS
+outros|roupa_crianca2|Sandália|criança de 2 anos|1 par|1 ano|16|MIS
+outros|roupa_crianca2|Pantufa|criança de 2 anos|1 par|1 ano|16|MIS
+outros|roupa_crianca8|Cueca|criança de 8 anos|10|1 ano|13|MIS
+outros|roupa_crianca8|Meia|criança de 8 anos|14 pares|1 ano|13|MIS
+outros|roupa_crianca8|Camiseta de baixo|criança de 8 anos|10|1 ano|13|MIS
+outros|roupa_crianca8|Calça jeans|criança de 8 anos|2|1 ano|13|MIS
+outros|roupa_crianca8|Calça casual|criança de 8 anos|1|1 ano|13|MIS
+outros|roupa_crianca8|Calça de moletom|criança de 8 anos|2|1 ano|13|MIS
+outros|roupa_crianca8|Bermuda (3 de moletom, 2 sociais, 1 de futebol)|criança de 8 anos|6|1 ano|13|MIS
+outros|roupa_crianca8|Camiseta de manga curta|criança de 8 anos|6|1 ano|13|MIS
+outros|roupa_crianca8|Camiseta de manga longa|criança de 8 anos|5|1 ano|13|MIS
+outros|roupa_crianca8|Conjunto de moletom|criança de 8 anos|3|1 ano|13|MIS
+outros|roupa_crianca8|Camisa|criança de 8 anos|1|1 ano|13|MIS
+outros|roupa_crianca8|Camisa polo|criança de 8 anos|2|1 ano|13|MIS
+outros|roupa_crianca8|Suéter|criança de 8 anos|4|1 ano|13|MIS
+outros|roupa_crianca8|Moletom com capuz|criança de 8 anos|3|1 ano|13|MIS
+outros|roupa_crianca8|Casaco de inverno|criança de 8 anos|1|1 ano|13|inverno
+outros|roupa_crianca8|Capa de chuva|criança de 8 anos|1|1 ano|13|MIS
+outros|roupa_crianca8|Boné e chapéu|criança de 8 anos|2|1 ano|13|MIS
+outros|roupa_crianca8|Gorro, luvas e cachecol|criança de 8 anos|1 conjunto|1 ano|13|inverno
+outros|roupa_crianca8|Sunga|criança de 8 anos|1|1 ano|14|MIS
+outros|roupa_crianca8|Pijama (5 de verão, 5 de inverno)|criança de 8 anos|10|1 ano|14|MIS
+outros|roupa_crianca8|Tênis|criança de 8 anos|1 par|6 meses|16|MIS
+outros|roupa_crianca8|Sandália|criança de 8 anos|1 par|1 ano|16|MIS
+outros|roupa_crianca8|Pantufa|criança de 8 anos|1 par|1 ano|16|MIS
+outros|acessorios|Bolsa do dia a dia|mulher|2|1 ano|35|MIS
+outros|acessorios|Carteira|cada adulto|1|1 a 4 anos|35-36|MIS
+outros|acessorios|Mochila|cada adulto|1|4 anos|35-36|MIS
+outros|acessorios|Mala de viagem|cada adulto|1|4 anos|35-36|MIS
+outros|acessorios|Óculos de sol|cada adulto|1|1 a 5 anos|35-36|MIS
+outros|acessorios|Bijuteria e relógio|cada adulto|1 compra|6 anos|35-36|MIS
+outros|acessorios|Mochila infantil|cada criança|1|1 ano|38-39|MIS
+outros|acessorios|Carrinho de bebê dobrável|criança de 2 anos|1|2 anos|38|MIS
+outros|higiene|Sabonete líquido de banho|cada adulto|1 frasco|2 semanas|34-36|MIS
+outros|higiene|Xampu|cada adulto|1 frasco|1 mês|34-36|MIS
+outros|higiene|Condicionador|cada adulto|1 frasco|1 mês|34-36|MIS
+outros|higiene|Desodorante|cada adulto|1|2 semanas|34-36|MIS
+outros|higiene|Pasta de dente|cada adulto|1 tubo|4 semanas|34-36|MIS
+outros|higiene|Escova de dente|cada pessoa|1|2 a 3 meses|34-38|MIS
+outros|higiene|Fio dental|cada adulto|1 rolo|1 mês|34-36|MIS
+outros|higiene|Enxaguante bucal|cada adulto|1 frasco|1 mês|34-36|MIS
+outros|higiene|Hidratante para o rosto|cada adulto|1|1 mês|34-36|MIS
+outros|higiene|Hidratante para o corpo|mulher|1|3 meses|34|MIS
+outros|higiene|Protetor solar|cada pessoa|1|1 ano (a criança de 8 anos, 2 por ano)|34-38|MIS
+outros|higiene|Lâmina de barbear|mulher|4|1 mês|34|MIS
+outros|higiene|Barbeador elétrico|homem|1|10 anos|36|MIS
+outros|higiene|Gel de barbear|cada adulto|1|3 meses|34-36|MIS
+outros|higiene|Absorvente|mulher|1 pacote|1 mês|35|MIS
+outros|higiene|Maquiagem|mulher|1 produto|1 mês|35|MIS
+outros|higiene|Perfume|cada adulto|1|1 ano|35-36|MIS
+outros|higiene|Tintura de cabelo em casa|mulher|1|1 mês|34|MIS
+outros|higiene|Corte de cabelo|cada adulto e a criança de 8 anos|1|1 mês|34-38|MIS
+outros|higiene|Corte de cabelo|criança de 2 anos|1|3 meses|37|MIS
+outros|higiene|Secador e chapinha|mulher|1 de cada|3 anos|34|MIS
+outros|higiene|Escova de cabelo|cada pessoa|1|1 ano|34-38|MIS
+outros|higiene|Elástico de cabelo|mulher e criança de 2 anos|1 pacote|1 a 2 meses|34-38|MIS
+outros|higiene|Papel higiênico|família|8 rolos|1 semana|34-38|MIS
+outros|higiene|Sabonete líquido de mão|casa|1 frasco|2 semanas|36|MIS
+outros|higiene|Cotonete|casa|200|3 meses|36|MIS
+outros|higiene|Tesoura de unha e pinça|casa|1 de cada|10 anos|36|MIS
+outros|higiene|Xampu, condicionador e sabonete infantis|cada criança|1 de cada|1 a 3 meses|37-38|MIS
+outros|higiene|Pasta de dente infantil|cada criança|1 tubo|6 semanas a 6 meses|37-38|MIS
+outros|higiene|Fralda de calça|criança de 2 anos|4 por dia (2 de dia, 2 à noite)|uso diário|38|MIS
+outros|higiene|Lenço umedecido|criança de 2 anos|1 pacote|1 semana|38|MIS
+outros|higiene|Penico e redutor de assento|criança de 2 anos|2 penicos e 1 redutor|2 anos|39|MIS
+outros|higiene|Fralda noturna|criança de 8 anos|1 pacote|1 mês|38|MIS
+outros|higiene|Pente e repelente de piolho|criança de 8 anos|1 de cada|1 a 2 anos|38|MIS
+outros|limpeza|Sabão líquido para roupa|casa|1 frasco|7 semanas para os adultos, mais 1 a cada 20 a 30 semanas por criança|21, 28, 29|MIS
+outros|limpeza|Amaciante|casa|1 frasco|12 semanas para os adultos, mais 1 a cada 17 a 25 semanas por criança|21, 28, 29|MIS
+outros|limpeza|Tira-manchas|casa|1 pote|1 mês|31|MIS
+outros|limpeza|Detergente de louça|casa|1 frasco|1 mês|21|MIS
+outros|limpeza|Água sanitária|casa|1 frasco|2 semanas (banheiro) e 1 mês (cozinha)|21, 24|MIS
+outros|limpeza|Limpador multiuso em spray|casa|1|1 mês (cozinha) e 1 mês (banheiro)|21, 24|MIS
+outros|limpeza|Limpador de chão|casa|1 litro|2 meses|21|MIS
+outros|limpeza|Limpa-vidros|casa|1|1 ano|21|MIS
+outros|limpeza|Limpa-forno|casa|1|6 meses|21|MIS
+outros|limpeza|Esponja|casa|6|6 semanas|22|MIS
+outros|limpeza|Pano de microfibra|casa|8|1 ano|22|MIS
+outros|limpeza|Pano de banheiro descartável|casa|25|6 meses|24|MIS
+outros|limpeza|Papel-toalha|casa|2 rolos|2 meses|22|MIS
+outros|limpeza|Saco de lixo|casa|30|10 semanas (cozinha), mais 25 a cada 6 meses (banheiro)|22, 24|MIS
+outros|limpeza|Escova de vaso|casa|1|1 ano|24|MIS
+outros|limpeza|Rodo, balde e refil|casa|1 conjunto|2 anos|22|MIS
+outros|limpeza|Pá e vassourinha|casa|1|1 ano|22|MIS
+outros|celular|Celular simples, que roda os aplicativos comuns|cada adulto|1|2 anos|32|MIS
+lazer|lazer|Academia ou aula de atividade física|cada adulto|1 mensalidade|1 por mês|45|proposta
+lazer|lazer|Cinema, teatro ou show|cada adulto|1|1 por mês|45|proposta
+lazer|lazer|Comer fora com amigos ou colegas|cada adulto|1|1 por mês|45|proposta
+lazer|lazer|Saída do casal|casal|1|6 por ano|45|MIS
+lazer|lazer|Assinatura de streaming|casa|1|1 por mês|45|MIS
+lazer|lazer|Passeio de um dia em família (entrada e comida)|família|1|1 por ano|45|MIS
+lazer|lazer|Férias em hospedagem simples com cozinha, perto do mar, na alta temporada|família|1 semana|1 por ano|45|MIS
+lazer|lazer|Dinheiro para gastar nas férias|cada pessoa|7 dias|1 por ano|45|MIS
+lazer|lazer|Presente de aniversário para parentes e amigos|casal|12|1 por ano|43|MIS
+lazer|lazer|Presente de fim de ano para parentes e amigos|casal|12|1 por ano|43|MIS
+lazer|lazer|Presente de aniversário e de fim de ano do parceiro|cada adulto|2|1 por ano|43|MIS
+lazer|lazer|Presente para casamento e outras ocasiões|casal|4|1 por ano|43|MIS
+lazer|lazer|Atividade paga (natação, brinquedoteca, parque pago)|criança de 2 anos|1|1 por semana|44|MIS
+lazer|lazer|Brinquedos, jogos e livros|criança de 2 anos|1 compra|1 por mês|43|MIS
+lazer|lazer|Aniversário da própria criança (presentes, bolo e festa simples)|cada criança|1|1 por ano|43-44|MIS
+lazer|lazer|Presentes de fim de ano da própria criança|cada criança|1|1 por ano|43-44|MIS
+lazer|lazer|Presente para aniversário de colegas|criança de 2 anos|3|1 por ano|44|MIS
+lazer|lazer|Presente para aniversário de colegas|criança de 8 anos|8|1 por ano|44|MIS
+lazer|lazer|Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material|criança de 8 anos|2 mensalidades|1 por mês|44|MIS
+lazer|lazer|Brinquedos, jogos e livros|criança de 8 anos|1 compra|1 por semana|44|MIS
+lazer|lazer|Tablet infantil com capa|criança de 8 anos|1|troca a cada 3 anos|44|MIS
+lazer|lazer|Assinatura de jogo online|criança de 8 anos|1|1 por ano|46|MIS
+lazer|lazer|Óculos de natação|cada adulto e a criança de 8 anos|1|1 por ano|43-44|MIS
+lazer|lazer|Livro para adulto|cada adulto|1|1 a cada 2 meses||proposta_sem_mis

@@ -1,0 +1,992 @@
+indicador,pais,lugar,link,idioma,por_que,resultado,formato,fonte_id,data,linha,item,rodada
+outros,BR,BR-SP,https://www.magazineluiza.com.br/busca/geladeira/,pt,Página de busca da Magazine Luiza respondeu 403 ao terminal; produtos dela aparecem como vendedora dentro da Americanas,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-MED,https://www.magazineluiza.com.br/busca/geladeira/,pt,Página de busca da Magazine Luiza respondeu 403 ao terminal; produtos dela aparecem como vendedora dentro da Americanas,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-RICO,https://www.magazineluiza.com.br/busca/geladeira/,pt,Página de busca da Magazine Luiza respondeu 403 ao terminal; produtos dela aparecem como vendedora dentro da Americanas,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-POBRE,https://www.magazineluiza.com.br/busca/geladeira/,pt,Página de busca da Magazine Luiza respondeu 403 ao terminal; produtos dela aparecem como vendedora dentro da Americanas,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-RURAL,https://www.magazineluiza.com.br/busca/geladeira/,pt,Página de busca da Magazine Luiza respondeu 403 ao terminal; produtos dela aparecem como vendedora dentro da Americanas,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-SP,https://www.casasbahia.com.br/geladeira/b,pt,Casas Bahia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-MED,https://www.casasbahia.com.br/geladeira/b,pt,Casas Bahia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-RICO,https://www.casasbahia.com.br/geladeira/b,pt,Casas Bahia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-POBRE,https://www.casasbahia.com.br/geladeira/b,pt,Casas Bahia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-RURAL,https://www.casasbahia.com.br/geladeira/b,pt,Casas Bahia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-SP,https://www.carrefour.com.br/api/catalog_system/pub/products/search?ft=geladeira,pt,Carrefour respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-MED,https://www.carrefour.com.br/api/catalog_system/pub/products/search?ft=geladeira,pt,Carrefour respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-RICO,https://www.carrefour.com.br/api/catalog_system/pub/products/search?ft=geladeira,pt,Carrefour respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-POBRE,https://www.carrefour.com.br/api/catalog_system/pub/products/search?ft=geladeira,pt,Carrefour respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-RURAL,https://www.carrefour.com.br/api/catalog_system/pub/products/search?ft=geladeira,pt,Carrefour respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,BR,BR-SP,https://www.mobly.com.br/catalogsearch/result/?q=cama,pt,"Mobly não foi necessária: vende também dentro da Americanas, e a busca da Americanas por preço já trouxe opção mais barata",nao_resolve,,,2026-11-12,216,Cama de casal,1
+outros,BR,BR-MED,https://www.mobly.com.br/catalogsearch/result/?q=cama,pt,"Mobly não foi necessária: vende também dentro da Americanas, e a busca da Americanas por preço já trouxe opção mais barata",nao_resolve,,,2026-11-12,216,Cama de casal,1
+outros,BR,BR-RICO,https://www.mobly.com.br/catalogsearch/result/?q=cama,pt,"Mobly não foi necessária: vende também dentro da Americanas, e a busca da Americanas por preço já trouxe opção mais barata",nao_resolve,,,2026-11-12,216,Cama de casal,1
+outros,BR,BR-POBRE,https://www.mobly.com.br/catalogsearch/result/?q=cama,pt,"Mobly não foi necessária: vende também dentro da Americanas, e a busca da Americanas por preço já trouxe opção mais barata",nao_resolve,,,2026-11-12,216,Cama de casal,1
+outros,BR,BR-RURAL,https://www.mobly.com.br/catalogsearch/result/?q=cama,pt,"Mobly não foi necessária: vende também dentro da Americanas, e a busca da Americanas por preço já trouxe opção mais barata",nao_resolve,,,2026-11-12,216,Cama de casal,1
+outros,BR,BR-SP,https://www.riachuelo.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Riachuelo respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-MED,https://www.riachuelo.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Riachuelo respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-RICO,https://www.riachuelo.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Riachuelo respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-POBRE,https://www.riachuelo.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Riachuelo respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-RURAL,https://www.riachuelo.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Riachuelo respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-SP,https://www.marisa.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Marisa respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-MED,https://www.marisa.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Marisa respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-RICO,https://www.marisa.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Marisa respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-POBRE,https://www.marisa.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Marisa respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-RURAL,https://www.marisa.com.br/api/catalog_system/pub/products/search?ft=calcinha,pt,Marisa respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-SP,https://www.lojasrenner.com.br/b?Ntt=calcinha,pt,"Renner abre, mas os preços só aparecem por JavaScript; sem preço legível pelo terminal",sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-MED,https://www.lojasrenner.com.br/b?Ntt=calcinha,pt,"Renner abre, mas os preços só aparecem por JavaScript; sem preço legível pelo terminal",sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-RICO,https://www.lojasrenner.com.br/b?Ntt=calcinha,pt,"Renner abre, mas os preços só aparecem por JavaScript; sem preço legível pelo terminal",sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-POBRE,https://www.lojasrenner.com.br/b?Ntt=calcinha,pt,"Renner abre, mas os preços só aparecem por JavaScript; sem preço legível pelo terminal",sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-RURAL,https://www.lojasrenner.com.br/b?Ntt=calcinha,pt,"Renner abre, mas os preços só aparecem por JavaScript; sem preço legível pelo terminal",sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,BR,BR-SP,https://lista.mercadolivre.com.br/capa-de-chuva,pt,Mercado Livre redireciona para verificação de conta,recusou_acesso,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-MED,https://lista.mercadolivre.com.br/capa-de-chuva,pt,Mercado Livre redireciona para verificação de conta,recusou_acesso,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-RICO,https://lista.mercadolivre.com.br/capa-de-chuva,pt,Mercado Livre redireciona para verificação de conta,recusou_acesso,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-POBRE,https://lista.mercadolivre.com.br/capa-de-chuva,pt,Mercado Livre redireciona para verificação de conta,recusou_acesso,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-RURAL,https://lista.mercadolivre.com.br/capa-de-chuva,pt,Mercado Livre redireciona para verificação de conta,recusou_acesso,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-SP,https://www.havan.com.br/catalogsearch/result/?q=capa+de+chuva,pt,"Havan abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-MED,https://www.havan.com.br/catalogsearch/result/?q=capa+de+chuva,pt,"Havan abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-RICO,https://www.havan.com.br/catalogsearch/result/?q=capa+de+chuva,pt,"Havan abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-POBRE,https://www.havan.com.br/catalogsearch/result/?q=capa+de+chuva,pt,"Havan abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-RURAL,https://www.havan.com.br/catalogsearch/result/?q=capa+de+chuva,pt,"Havan abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-SP,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Americanas não tem capa de chuva adulta à venda,sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-MED,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Americanas não tem capa de chuva adulta à venda,sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-RICO,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Americanas não tem capa de chuva adulta à venda,sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-POBRE,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Americanas não tem capa de chuva adulta à venda,sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-RURAL,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Americanas não tem capa de chuva adulta à venda,sem_o_dado,,,2026-11-12,24,Capa de chuva,1
+outros,BR,BR-SP,https://www.centauro.com.br/busca?q=chuteira,pt,Centauro respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-MED,https://www.centauro.com.br/busca?q=chuteira,pt,Centauro respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-RICO,https://www.centauro.com.br/busca?q=chuteira,pt,Centauro respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-POBRE,https://www.centauro.com.br/busca?q=chuteira,pt,Centauro respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-RURAL,https://www.centauro.com.br/busca?q=chuteira,pt,Centauro respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-SP,https://www.netshoes.com.br/api/catalog_system/pub/products/search?ft=chuteira,pt,Netshoes respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-MED,https://www.netshoes.com.br/api/catalog_system/pub/products/search?ft=chuteira,pt,Netshoes respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-RICO,https://www.netshoes.com.br/api/catalog_system/pub/products/search?ft=chuteira,pt,Netshoes respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-POBRE,https://www.netshoes.com.br/api/catalog_system/pub/products/search?ft=chuteira,pt,Netshoes respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-RURAL,https://www.netshoes.com.br/api/catalog_system/pub/products/search?ft=chuteira,pt,Netshoes respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,66,Chuteira,1
+outros,BR,BR-SP,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=terno%20masculino,pt,"Americanas, Torra e C&A não tinham terno pronto à venda",sem_o_dado,,,2026-11-12,52,Terno,1
+outros,BR,BR-MED,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=terno%20masculino,pt,"Americanas, Torra e C&A não tinham terno pronto à venda",sem_o_dado,,,2026-11-12,52,Terno,1
+outros,BR,BR-RICO,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=terno%20masculino,pt,"Americanas, Torra e C&A não tinham terno pronto à venda",sem_o_dado,,,2026-11-12,52,Terno,1
+outros,BR,BR-POBRE,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=terno%20masculino,pt,"Americanas, Torra e C&A não tinham terno pronto à venda",sem_o_dado,,,2026-11-12,52,Terno,1
+outros,BR,BR-RURAL,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=terno%20masculino,pt,"Americanas, Torra e C&A não tinham terno pronto à venda",sem_o_dado,,,2026-11-12,52,Terno,1
+outros,BR,BR-SP,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=macac%C3%A3o%20infantil,pt,Só macacão de algodão; nenhum impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-MED,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=macac%C3%A3o%20infantil,pt,Só macacão de algodão; nenhum impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-RICO,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=macac%C3%A3o%20infantil,pt,Só macacão de algodão; nenhum impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-POBRE,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=macac%C3%A3o%20infantil,pt,Só macacão de algodão; nenhum impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-RURAL,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=macac%C3%A3o%20infantil,pt,Só macacão de algodão; nenhum impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-SP,https://www.lojastorra.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Torra não tem capa de chuva nem macacão impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-MED,https://www.lojastorra.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Torra não tem capa de chuva nem macacão impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-RICO,https://www.lojastorra.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Torra não tem capa de chuva nem macacão impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-POBRE,https://www.lojastorra.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Torra não tem capa de chuva nem macacão impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-RURAL,https://www.lojastorra.com.br/api/catalog_system/pub/products/search?ft=capa%20de%20chuva,pt,Torra não tem capa de chuva nem macacão impermeável,sem_o_dado,,,2026-11-12,87,Macacão impermeável,1
+outros,BR,BR-SP,https://www.drogasil.com.br/search?w=xampu,pt,Drogasil respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-MED,https://www.drogasil.com.br/search?w=xampu,pt,Drogasil respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-RICO,https://www.drogasil.com.br/search?w=xampu,pt,Drogasil respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-POBRE,https://www.drogasil.com.br/search?w=xampu,pt,Drogasil respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-RURAL,https://www.drogasil.com.br/search?w=xampu,pt,Drogasil respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-SP,https://www.drogaraia.com.br/api/io/_v/api/intelligent-search/product_search/?query=xampu,pt,Droga Raia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-MED,https://www.drogaraia.com.br/api/io/_v/api/intelligent-search/product_search/?query=xampu,pt,Droga Raia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-RICO,https://www.drogaraia.com.br/api/io/_v/api/intelligent-search/product_search/?query=xampu,pt,Droga Raia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-POBRE,https://www.drogaraia.com.br/api/io/_v/api/intelligent-search/product_search/?query=xampu,pt,Droga Raia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-RURAL,https://www.drogaraia.com.br/api/io/_v/api/intelligent-search/product_search/?query=xampu,pt,Droga Raia respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,BR,BR-SP,https://mercado.carrefour.com.br/api/catalog_system/pub/products/search?ft=detergente,pt,Carrefour Mercado respondeu 503 ao terminal,recusou_acesso,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-MED,https://mercado.carrefour.com.br/api/catalog_system/pub/products/search?ft=detergente,pt,Carrefour Mercado respondeu 503 ao terminal,recusou_acesso,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-RICO,https://mercado.carrefour.com.br/api/catalog_system/pub/products/search?ft=detergente,pt,Carrefour Mercado respondeu 503 ao terminal,recusou_acesso,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-POBRE,https://mercado.carrefour.com.br/api/catalog_system/pub/products/search?ft=detergente,pt,Carrefour Mercado respondeu 503 ao terminal,recusou_acesso,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-RURAL,https://mercado.carrefour.com.br/api/catalog_system/pub/products/search?ft=detergente,pt,Carrefour Mercado respondeu 503 ao terminal,recusou_acesso,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-SP,https://www.paodeacucar.com/busca?terms=detergente,pt,"Pão de Açúcar abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-MED,https://www.paodeacucar.com/busca?terms=detergente,pt,"Pão de Açúcar abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-RICO,https://www.paodeacucar.com/busca?terms=detergente,pt,"Pão de Açúcar abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-POBRE,https://www.paodeacucar.com/busca?terms=detergente,pt,"Pão de Açúcar abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-RURAL,https://www.paodeacucar.com/busca?terms=detergente,pt,"Pão de Açúcar abre, mas os preços só aparecem por JavaScript",sem_o_dado,,,2026-11-12,163,Sabão líquido para roupa,1
+outros,BR,BR-SP,https://www.leroymerlin.com.br/search?term=cortina,pt,Leroy Merlin respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-MED,https://www.leroymerlin.com.br/search?term=cortina,pt,Leroy Merlin respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-RICO,https://www.leroymerlin.com.br/search?term=cortina,pt,Leroy Merlin respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-POBRE,https://www.leroymerlin.com.br/search?term=cortina,pt,Leroy Merlin respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-RURAL,https://www.leroymerlin.com.br/search?term=cortina,pt,Leroy Merlin respondeu 403 ao terminal,recusou_acesso,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-SP,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=cortina%20box,pt,"Americanas, Torra e Atacadão sem cortina de box",sem_o_dado,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-MED,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=cortina%20box,pt,"Americanas, Torra e Atacadão sem cortina de box",sem_o_dado,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-RICO,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=cortina%20box,pt,"Americanas, Torra e Atacadão sem cortina de box",sem_o_dado,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-POBRE,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=cortina%20box,pt,"Americanas, Torra e Atacadão sem cortina de box",sem_o_dado,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-RURAL,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=cortina%20box,pt,"Americanas, Torra e Atacadão sem cortina de box",sem_o_dado,,,2026-11-12,255,Cortina de box,1
+outros,BR,BR-SP,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=abridor,pt,Sem abridor de latas; só saca-rolhas,sem_o_dado,,,2026-11-12,238,"Utensílios de cozinha (concha, espátula, abridor, ralador, peneira, escorredor de massa)",1
+outros,BR,BR-MED,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=abridor,pt,Sem abridor de latas; só saca-rolhas,sem_o_dado,,,2026-11-12,238,"Utensílios de cozinha (concha, espátula, abridor, ralador, peneira, escorredor de massa)",1
+outros,BR,BR-RICO,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=abridor,pt,Sem abridor de latas; só saca-rolhas,sem_o_dado,,,2026-11-12,238,"Utensílios de cozinha (concha, espátula, abridor, ralador, peneira, escorredor de massa)",1
+outros,BR,BR-POBRE,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=abridor,pt,Sem abridor de latas; só saca-rolhas,sem_o_dado,,,2026-11-12,238,"Utensílios de cozinha (concha, espátula, abridor, ralador, peneira, escorredor de massa)",1
+outros,BR,BR-RURAL,https://www.americanas.com.br/api/catalog_system/pub/products/search?ft=abridor,pt,Sem abridor de latas; só saca-rolhas,sem_o_dado,,,2026-11-12,238,"Utensílios de cozinha (concha, espátula, abridor, ralador, peneira, escorredor de massa)",1
+lazer,BR,BR-SP,https://www.decathlon.com.br/api/catalog_system/pub/products/search?ft=oculos%20natacao,pt,Decathlon não respondeu à busca pública,sem_o_dado,,,2026-11-12,203,Óculos de natação,1
+lazer,BR,BR-MED,https://www.decathlon.com.br/api/catalog_system/pub/products/search?ft=oculos%20natacao,pt,Decathlon não respondeu à busca pública,sem_o_dado,,,2026-11-12,203,Óculos de natação,1
+lazer,BR,BR-RICO,https://www.decathlon.com.br/api/catalog_system/pub/products/search?ft=oculos%20natacao,pt,Decathlon não respondeu à busca pública,sem_o_dado,,,2026-11-12,203,Óculos de natação,1
+lazer,BR,BR-POBRE,https://www.decathlon.com.br/api/catalog_system/pub/products/search?ft=oculos%20natacao,pt,Decathlon não respondeu à busca pública,sem_o_dado,,,2026-11-12,203,Óculos de natação,1
+lazer,BR,BR-RURAL,https://www.decathlon.com.br/api/catalog_system/pub/products/search?ft=oculos%20natacao,pt,Decathlon não respondeu à busca pública,sem_o_dado,,,2026-11-12,203,Óculos de natação,1
+outros,CN,CN-SH,https://search.jd.com/Search?keyword=美的冰箱,zh,"A busca do 京东 redirecionou para a página de controle de risco (cfe.m.jd.com/risk_handler); parei no site, sem contornar",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-MED,https://search.jd.com/Search?keyword=美的冰箱,zh,"A busca do 京东 redirecionou para a página de controle de risco (cfe.m.jd.com/risk_handler); parei no site, sem contornar",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RICO,https://search.jd.com/Search?keyword=美的冰箱,zh,"A busca do 京东 redirecionou para a página de controle de risco (cfe.m.jd.com/risk_handler); parei no site, sem contornar",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-POBRE,https://search.jd.com/Search?keyword=美的冰箱,zh,"A busca do 京东 redirecionou para a página de controle de risco (cfe.m.jd.com/risk_handler); parei no site, sem contornar",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RURAL,https://search.jd.com/Search?keyword=美的冰箱,zh,"A busca do 京东 redirecionou para a página de controle de risco (cfe.m.jd.com/risk_handler); parei no site, sem contornar",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-SH,https://www.jd.com/tupian/737b0e20aa655731e32.html,zh,"Página de listagem do 京东 abre e mostra os modelos 自营, mas o preço não vem no conteúdo da página",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-MED,https://www.jd.com/tupian/737b0e20aa655731e32.html,zh,"Página de listagem do 京东 abre e mostra os modelos 自营, mas o preço não vem no conteúdo da página",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RICO,https://www.jd.com/tupian/737b0e20aa655731e32.html,zh,"Página de listagem do 京东 abre e mostra os modelos 自营, mas o preço não vem no conteúdo da página",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-POBRE,https://www.jd.com/tupian/737b0e20aa655731e32.html,zh,"Página de listagem do 京东 abre e mostra os modelos 自营, mas o preço não vem no conteúdo da página",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RURAL,https://www.jd.com/tupian/737b0e20aa655731e32.html,zh,"Página de listagem do 京东 abre e mostra os modelos 自营, mas o preço não vem no conteúdo da página",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-SH,https://search.suning.com/冰箱/,zh,"A busca do 苏宁易购 lista os modelos, mas sem preço no conteúdo da página (preço carregado por script)",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-MED,https://search.suning.com/冰箱/,zh,"A busca do 苏宁易购 lista os modelos, mas sem preço no conteúdo da página (preço carregado por script)",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RICO,https://search.suning.com/冰箱/,zh,"A busca do 苏宁易购 lista os modelos, mas sem preço no conteúdo da página (preço carregado por script)",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-POBRE,https://search.suning.com/冰箱/,zh,"A busca do 苏宁易购 lista os modelos, mas sem preço no conteúdo da página (preço carregado por script)",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RURAL,https://search.suning.com/冰箱/,zh,"A busca do 苏宁易购 lista os modelos, mas sem preço no conteúdo da página (preço carregado por script)",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-SH,https://list.tmall.com/search_product.htm?q=冰箱,zh,"天猫 redireciona para a busca do 淘宝, que exige login; parei no site",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-MED,https://list.tmall.com/search_product.htm?q=冰箱,zh,"天猫 redireciona para a busca do 淘宝, que exige login; parei no site",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RICO,https://list.tmall.com/search_product.htm?q=冰箱,zh,"天猫 redireciona para a busca do 淘宝, que exige login; parei no site",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-POBRE,https://list.tmall.com/search_product.htm?q=冰箱,zh,"天猫 redireciona para a busca do 淘宝, que exige login; parei no site",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RURAL,https://list.tmall.com/search_product.htm?q=冰箱,zh,"天猫 redireciona para a busca do 淘宝, que exige login; parei no site",recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-SH,https://search.gome.com.cn/search?question=冰箱,zh,国美 redireciona a busca para a página de verificação (ep.gome.com.cn); parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-MED,https://search.gome.com.cn/search?question=冰箱,zh,国美 redireciona a busca para a página de verificação (ep.gome.com.cn); parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RICO,https://search.gome.com.cn/search?question=冰箱,zh,国美 redireciona a busca para a página de verificação (ep.gome.com.cn); parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-POBRE,https://search.gome.com.cn/search?question=冰箱,zh,国美 redireciona a busca para a página de verificação (ep.gome.com.cn); parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RURAL,https://search.gome.com.cn/search?question=冰箱,zh,国美 redireciona a busca para a página de verificação (ep.gome.com.cn); parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-SH,https://www.midea.cn/,zh,A loja oficial da 美的 não mostra preço no conteúdo da página,sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-MED,https://www.midea.cn/,zh,A loja oficial da 美的 não mostra preço no conteúdo da página,sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RICO,https://www.midea.cn/,zh,A loja oficial da 美的 não mostra preço no conteúdo da página,sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-POBRE,https://www.midea.cn/,zh,A loja oficial da 美的 não mostra preço no conteúdo da página,sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-RURAL,https://www.midea.cn/,zh,A loja oficial da 美的 não mostra preço no conteúdo da página,sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,CN,CN-SH,https://www.uniqlo.cn/,zh,O site do 优衣库 só monta a página por script; o conteúdo lido não traz produto nem preço,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-MED,https://www.uniqlo.cn/,zh,O site do 优衣库 só monta a página por script; o conteúdo lido não traz produto nem preço,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RICO,https://www.uniqlo.cn/,zh,O site do 优衣库 só monta a página por script; o conteúdo lido não traz produto nem preço,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-POBRE,https://www.uniqlo.cn/,zh,O site do 优衣库 só monta a página por script; o conteúdo lido não traz produto nem preço,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RURAL,https://www.uniqlo.cn/,zh,O site do 优衣库 só monta a página por script; o conteúdo lido não traz produto nem preço,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-SH,https://www.decathlon.com.cn/,zh,迪卡侬 China respondeu 406 (recusa) ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-MED,https://www.decathlon.com.cn/,zh,迪卡侬 China respondeu 406 (recusa) ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RICO,https://www.decathlon.com.cn/,zh,迪卡侬 China respondeu 406 (recusa) ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-POBRE,https://www.decathlon.com.cn/,zh,迪卡侬 China respondeu 406 (recusa) ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RURAL,https://www.decathlon.com.cn/,zh,迪卡侬 China respondeu 406 (recusa) ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-SH,https://www.hm.com/zh_cn/,zh,H&M China respondeu 403 ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-MED,https://www.hm.com/zh_cn/,zh,H&M China respondeu 403 ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RICO,https://www.hm.com/zh_cn/,zh,H&M China respondeu 403 ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-POBRE,https://www.hm.com/zh_cn/,zh,H&M China respondeu 403 ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RURAL,https://www.hm.com/zh_cn/,zh,H&M China respondeu 403 ao terminal; parei no site,recusou_acesso,,,2026-11-12,1,Calcinha,1
+lazer,CN,CN-SH,https://search.dangdang.com/?key=绘本,zh,当当 respondeu 405 (recusa) à busca pelo terminal; parei no site,recusou_acesso,,,2026-11-12,204,Livro para adulto,1
+lazer,CN,CN-MED,https://search.dangdang.com/?key=绘本,zh,当当 respondeu 405 (recusa) à busca pelo terminal; parei no site,recusou_acesso,,,2026-11-12,204,Livro para adulto,1
+lazer,CN,CN-RICO,https://search.dangdang.com/?key=绘本,zh,当当 respondeu 405 (recusa) à busca pelo terminal; parei no site,recusou_acesso,,,2026-11-12,204,Livro para adulto,1
+lazer,CN,CN-POBRE,https://search.dangdang.com/?key=绘本,zh,当当 respondeu 405 (recusa) à busca pelo terminal; parei no site,recusou_acesso,,,2026-11-12,204,Livro para adulto,1
+lazer,CN,CN-RURAL,https://search.dangdang.com/?key=绘本,zh,当当 respondeu 405 (recusa) à busca pelo terminal; parei no site,recusou_acesso,,,2026-11-12,204,Livro para adulto,1
+outros,CN,CN-SH,https://wiki.smzdm.com/p/w8qxn7j/,zh,O 什么值得买 passou a pedir CAPTCHA (TencentCaptcha) nas páginas de produto; parei no site,recusou_acesso,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,CN,CN-MED,https://wiki.smzdm.com/p/w8qxn7j/,zh,O 什么值得买 passou a pedir CAPTCHA (TencentCaptcha) nas páginas de produto; parei no site,recusou_acesso,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,CN,CN-RICO,https://wiki.smzdm.com/p/w8qxn7j/,zh,O 什么值得买 passou a pedir CAPTCHA (TencentCaptcha) nas páginas de produto; parei no site,recusou_acesso,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,CN,CN-POBRE,https://wiki.smzdm.com/p/w8qxn7j/,zh,O 什么值得买 passou a pedir CAPTCHA (TencentCaptcha) nas páginas de produto; parei no site,recusou_acesso,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,CN,CN-RURAL,https://wiki.smzdm.com/p/w8qxn7j/,zh,O 什么值得买 passou a pedir CAPTCHA (TencentCaptcha) nas páginas de produto; parei no site,recusou_acesso,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,CN,CN-SH,https://search.smzdm.com/?c=home&s=优衣库 袜子,zh,"A busca do 什么值得买 respondeu 202 com verificação, sem resultados; não usei a busca",recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-MED,https://search.smzdm.com/?c=home&s=优衣库 袜子,zh,"A busca do 什么值得买 respondeu 202 com verificação, sem resultados; não usei a busca",recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RICO,https://search.smzdm.com/?c=home&s=优衣库 袜子,zh,"A busca do 什么值得买 respondeu 202 com verificação, sem resultados; não usei a busca",recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-POBRE,https://search.smzdm.com/?c=home&s=优衣库 袜子,zh,"A busca do 什么值得买 respondeu 202 com verificação, sem resultados; não usei a busca",recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RURAL,https://search.smzdm.com/?c=home&s=优衣库 袜子,zh,"A busca do 什么值得买 respondeu 202 com verificação, sem resultados; não usei a busca",recusou_acesso,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-SH,https://www.mi.com/shop/buy/detail?product_id=22504,zh,A página de produto do 小米商城 não traz o preço no conteúdo; só a lista de produtos traz,sem_o_dado,,,2026-11-12,208,Televisão,1
+outros,CN,CN-MED,https://www.mi.com/shop/buy/detail?product_id=22504,zh,A página de produto do 小米商城 não traz o preço no conteúdo; só a lista de produtos traz,sem_o_dado,,,2026-11-12,208,Televisão,1
+outros,CN,CN-RICO,https://www.mi.com/shop/buy/detail?product_id=22504,zh,A página de produto do 小米商城 não traz o preço no conteúdo; só a lista de produtos traz,sem_o_dado,,,2026-11-12,208,Televisão,1
+outros,CN,CN-POBRE,https://www.mi.com/shop/buy/detail?product_id=22504,zh,A página de produto do 小米商城 não traz o preço no conteúdo; só a lista de produtos traz,sem_o_dado,,,2026-11-12,208,Televisão,1
+outros,CN,CN-RURAL,https://www.mi.com/shop/buy/detail?product_id=22504,zh,A página de produto do 小米商城 não traz o preço no conteúdo; só a lista de produtos traz,sem_o_dado,,,2026-11-12,208,Televisão,1
+lazer,CN,CN-SH,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 sem preço no conteúdo lido (montado por script),sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-MED,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 sem preço no conteúdo lido (montado por script),sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-RICO,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 sem preço no conteúdo lido (montado por script),sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-POBRE,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 sem preço no conteúdo lido (montado por script),sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-RURAL,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 sem preço no conteúdo lido (montado por script),sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-SH,https://film.qq.com/,zh,Página do 腾讯视频 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-MED,https://film.qq.com/,zh,Página do 腾讯视频 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-RICO,https://film.qq.com/,zh,Página do 腾讯视频 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-POBRE,https://film.qq.com/,zh,Página do 腾讯视频 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-RURAL,https://film.qq.com/,zh,Página do 腾讯视频 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-SH,https://vip.youku.com/,zh,Página do 优酷 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-MED,https://vip.youku.com/,zh,Página do 优酷 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-RICO,https://vip.youku.com/,zh,Página do 优酷 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-POBRE,https://vip.youku.com/,zh,Página do 优酷 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,CN,CN-RURAL,https://vip.youku.com/,zh,Página do 优酷 sem preço da assinatura no conteúdo lido,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+outros,CN,CN-SH,https://www.watsons.com.cn/,zh,O site do 屈臣氏 não vende pela página; a loja fica no mini-programa do WeChat,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-MED,https://www.watsons.com.cn/,zh,O site do 屈臣氏 não vende pela página; a loja fica no mini-programa do WeChat,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-RICO,https://www.watsons.com.cn/,zh,O site do 屈臣氏 não vende pela página; a loja fica no mini-programa do WeChat,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-POBRE,https://www.watsons.com.cn/,zh,O site do 屈臣氏 não vende pela página; a loja fica no mini-programa do WeChat,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-RURAL,https://www.watsons.com.cn/,zh,O site do 屈臣氏 não vende pela página; a loja fica no mini-programa do WeChat,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-SH,https://search.yhd.com/c0-0/k牙膏/,zh,1号店 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-MED,https://search.yhd.com/c0-0/k牙膏/,zh,1号店 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-RICO,https://search.yhd.com/c0-0/k牙膏/,zh,1号店 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-POBRE,https://search.yhd.com/c0-0/k牙膏/,zh,1号店 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-RURAL,https://search.yhd.com/c0-0/k牙膏/,zh,1号店 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-SH,https://search.jumei.com/?search=洗发水,zh,聚美优品 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-MED,https://search.jumei.com/?search=洗发水,zh,聚美优品 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-RICO,https://search.jumei.com/?search=洗发水,zh,聚美优品 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-POBRE,https://search.jumei.com/?search=洗发水,zh,聚美优品 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-RURAL,https://search.jumei.com/?search=洗发水,zh,聚美优品 não respondeu à busca pelo terminal (conexão recusada); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-SH,https://www.vip.com/search?keyword=牙膏,zh,A busca do 唯品会 redirecionou para página de erro 404,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-MED,https://www.vip.com/search?keyword=牙膏,zh,A busca do 唯品会 redirecionou para página de erro 404,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-RICO,https://www.vip.com/search?keyword=牙膏,zh,A busca do 唯品会 redirecionou para página de erro 404,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-POBRE,https://www.vip.com/search?keyword=牙膏,zh,A busca do 唯品会 redirecionou para página de erro 404,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-RURAL,https://www.vip.com/search?keyword=牙膏,zh,A busca do 唯品会 redirecionou para página de erro 404,sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,CN,CN-SH,https://www.muji.com.cn/cn/store/,zh,O site do 无印良品 China só monta a loja por script; sem produto nem preço no conteúdo,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-MED,https://www.muji.com.cn/cn/store/,zh,O site do 无印良品 China só monta a loja por script; sem produto nem preço no conteúdo,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RICO,https://www.muji.com.cn/cn/store/,zh,O site do 无印良品 China só monta a loja por script; sem produto nem preço no conteúdo,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-POBRE,https://www.muji.com.cn/cn/store/,zh,O site do 无印良品 China só monta a loja por script; sem produto nem preço no conteúdo,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RURAL,https://www.muji.com.cn/cn/store/,zh,O site do 无印良品 China só monta a loja por script; sem produto nem preço no conteúdo,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-SH,https://www.zara.cn/cn/,zh,A página da Zara China não traz preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-MED,https://www.zara.cn/cn/,zh,A página da Zara China não traz preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RICO,https://www.zara.cn/cn/,zh,A página da Zara China não traz preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-POBRE,https://www.zara.cn/cn/,zh,A página da Zara China não traz preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RURAL,https://www.zara.cn/cn/,zh,A página da Zara China não traz preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-SH,https://www.gu-global.com/cn/zh_CN/,zh,Página da GU China sem preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-MED,https://www.gu-global.com/cn/zh_CN/,zh,Página da GU China sem preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RICO,https://www.gu-global.com/cn/zh_CN/,zh,Página da GU China sem preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-POBRE,https://www.gu-global.com/cn/zh_CN/,zh,Página da GU China sem preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RURAL,https://www.gu-global.com/cn/zh_CN/,zh,Página da GU China sem preço no conteúdo lido,sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-SH,https://www.balabala.com.cn/,zh,"O site da 巴拉巴拉 com preço é a loja internacional em dólar, não a da China",nao_resolve,,,2026-11-12,70,Calcinha,1
+outros,CN,CN-MED,https://www.balabala.com.cn/,zh,"O site da 巴拉巴拉 com preço é a loja internacional em dólar, não a da China",nao_resolve,,,2026-11-12,70,Calcinha,1
+outros,CN,CN-RICO,https://www.balabala.com.cn/,zh,"O site da 巴拉巴拉 com preço é a loja internacional em dólar, não a da China",nao_resolve,,,2026-11-12,70,Calcinha,1
+outros,CN,CN-POBRE,https://www.balabala.com.cn/,zh,"O site da 巴拉巴拉 com preço é a loja internacional em dólar, não a da China",nao_resolve,,,2026-11-12,70,Calcinha,1
+outros,CN,CN-RURAL,https://www.balabala.com.cn/,zh,"O site da 巴拉巴拉 com preço é a loja internacional em dólar, não a da China",nao_resolve,,,2026-11-12,70,Calcinha,1
+outros,CN,CN-SH,https://www.miniso.cn/,zh,Site do 名创优品 sem produto com preço no conteúdo lido,sem_o_dado,,,2026-11-12,121,Bolsa do dia a dia,1
+outros,CN,CN-MED,https://www.miniso.cn/,zh,Site do 名创优品 sem produto com preço no conteúdo lido,sem_o_dado,,,2026-11-12,121,Bolsa do dia a dia,1
+outros,CN,CN-RICO,https://www.miniso.cn/,zh,Site do 名创优品 sem produto com preço no conteúdo lido,sem_o_dado,,,2026-11-12,121,Bolsa do dia a dia,1
+outros,CN,CN-POBRE,https://www.miniso.cn/,zh,Site do 名创优品 sem produto com preço no conteúdo lido,sem_o_dado,,,2026-11-12,121,Bolsa do dia a dia,1
+outros,CN,CN-RURAL,https://www.miniso.cn/,zh,Site do 名创优品 sem produto com preço no conteúdo lido,sem_o_dado,,,2026-11-12,121,Bolsa do dia a dia,1
+outros,CN,CN-SH,https://d.uniqlo.cn/,zh,Ler os dados internos do site do 优衣库 foi bloqueado pela regra de não contornar acesso; não usei,nao_resolve,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-MED,https://d.uniqlo.cn/,zh,Ler os dados internos do site do 优衣库 foi bloqueado pela regra de não contornar acesso; não usei,nao_resolve,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RICO,https://d.uniqlo.cn/,zh,Ler os dados internos do site do 优衣库 foi bloqueado pela regra de não contornar acesso; não usei,nao_resolve,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-POBRE,https://d.uniqlo.cn/,zh,Ler os dados internos do site do 优衣库 foi bloqueado pela regra de não contornar acesso; não usei,nao_resolve,,,2026-11-12,1,Calcinha,1
+outros,CN,CN-RURAL,https://d.uniqlo.cn/,zh,Ler os dados internos do site do 优衣库 foi bloqueado pela regra de não contornar acesso; não usei,nao_resolve,,,2026-11-12,1,Calcinha,1
+outros,US,US-NY,https://www.walmart.com/search?q=top+freezer+refrigerator,en,Walmart mostrou verificação 'Robot or human?'; parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-MED,https://www.walmart.com/search?q=top+freezer+refrigerator,en,Walmart mostrou verificação 'Robot or human?'; parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RICO,https://www.walmart.com/search?q=top+freezer+refrigerator,en,Walmart mostrou verificação 'Robot or human?'; parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-POBRE,https://www.walmart.com/search?q=top+freezer+refrigerator,en,Walmart mostrou verificação 'Robot or human?'; parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RURAL,https://www.walmart.com/search?q=top+freezer+refrigerator,en,Walmart mostrou verificação 'Robot or human?'; parei no site,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-NY,https://www.homedepot.com/b/Appliances-Refrigerators-Top-Freezer-Refrigerators/N-5yc1vZc3oo,en,Home Depot respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-MED,https://www.homedepot.com/b/Appliances-Refrigerators-Top-Freezer-Refrigerators/N-5yc1vZc3oo,en,Home Depot respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RICO,https://www.homedepot.com/b/Appliances-Refrigerators-Top-Freezer-Refrigerators/N-5yc1vZc3oo,en,Home Depot respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-POBRE,https://www.homedepot.com/b/Appliances-Refrigerators-Top-Freezer-Refrigerators/N-5yc1vZc3oo,en,Home Depot respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RURAL,https://www.homedepot.com/b/Appliances-Refrigerators-Top-Freezer-Refrigerators/N-5yc1vZc3oo,en,Home Depot respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-NY,https://www.lowes.com/pl/appliances/refrigerators/top-freezer-refrigerators/4294857973,en,Lowe's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-MED,https://www.lowes.com/pl/appliances/refrigerators/top-freezer-refrigerators/4294857973,en,Lowe's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RICO,https://www.lowes.com/pl/appliances/refrigerators/top-freezer-refrigerators/4294857973,en,Lowe's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-POBRE,https://www.lowes.com/pl/appliances/refrigerators/top-freezer-refrigerators/4294857973,en,Lowe's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RURAL,https://www.lowes.com/pl/appliances/refrigerators/top-freezer-refrigerators/4294857973,en,Lowe's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-NY,https://www.bestbuy.com/site/6472691.p?skuId=6472691,en,Best Buy derrubou a conexão (timeout e ECONNRESET) nas páginas de produto,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-MED,https://www.bestbuy.com/site/6472691.p?skuId=6472691,en,Best Buy derrubou a conexão (timeout e ECONNRESET) nas páginas de produto,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RICO,https://www.bestbuy.com/site/6472691.p?skuId=6472691,en,Best Buy derrubou a conexão (timeout e ECONNRESET) nas páginas de produto,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-POBRE,https://www.bestbuy.com/site/6472691.p?skuId=6472691,en,Best Buy derrubou a conexão (timeout e ECONNRESET) nas páginas de produto,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RURAL,https://www.bestbuy.com/site/6472691.p?skuId=6472691,en,Best Buy derrubou a conexão (timeout e ECONNRESET) nas páginas de produto,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-NY,https://www.ajmadison.com/b.php/Top-Freezer-Refrigerators/N~4294928093+4294963588,en,AJ Madison respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-MED,https://www.ajmadison.com/b.php/Top-Freezer-Refrigerators/N~4294928093+4294963588,en,AJ Madison respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RICO,https://www.ajmadison.com/b.php/Top-Freezer-Refrigerators/N~4294928093+4294963588,en,AJ Madison respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-POBRE,https://www.ajmadison.com/b.php/Top-Freezer-Refrigerators/N~4294928093+4294963588,en,AJ Madison respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RURAL,https://www.ajmadison.com/b.php/Top-Freezer-Refrigerators/N~4294928093+4294963588,en,AJ Madison respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-NY,https://www.conns.com/appliances/refrigerators/top-freezer-refrigerators,en,Conn's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-MED,https://www.conns.com/appliances/refrigerators/top-freezer-refrigerators,en,Conn's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RICO,https://www.conns.com/appliances/refrigerators/top-freezer-refrigerators,en,Conn's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-POBRE,https://www.conns.com/appliances/refrigerators/top-freezer-refrigerators,en,Conn's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-RURAL,https://www.conns.com/appliances/refrigerators/top-freezer-refrigerators,en,Conn's respondeu HTTP 403,recusou_acesso,,,2026-11-12,205,Geladeira,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=top+freezer+refrigerator,en,"Target só vende frigobar (até 4,3 pés cúbicos), não geladeira de tamanho normal",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=top+freezer+refrigerator,en,"Target só vende frigobar (até 4,3 pés cúbicos), não geladeira de tamanho normal",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=top+freezer+refrigerator,en,"Target só vende frigobar (até 4,3 pés cúbicos), não geladeira de tamanho normal",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=top+freezer+refrigerator,en,"Target só vende frigobar (até 4,3 pés cúbicos), não geladeira de tamanho normal",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=top+freezer+refrigerator,en,"Target só vende frigobar (até 4,3 pés cúbicos), não geladeira de tamanho normal",sem_o_dado,,,2026-11-12,205,Geladeira,1
+outros,US,US-NY,https://www.geappliances.com/appliance/GE-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTS18GTNRWW,en,"Loja do fabricante GE: US$ 854, fora de estoque e mais cara que o varejo",nao_resolve,,,2026-11-12,205,Geladeira,1
+outros,US,US-MED,https://www.geappliances.com/appliance/GE-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTS18GTNRWW,en,"Loja do fabricante GE: US$ 854, fora de estoque e mais cara que o varejo",nao_resolve,,,2026-11-12,205,Geladeira,1
+outros,US,US-RICO,https://www.geappliances.com/appliance/GE-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTS18GTNRWW,en,"Loja do fabricante GE: US$ 854, fora de estoque e mais cara que o varejo",nao_resolve,,,2026-11-12,205,Geladeira,1
+outros,US,US-POBRE,https://www.geappliances.com/appliance/GE-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTS18GTNRWW,en,"Loja do fabricante GE: US$ 854, fora de estoque e mais cara que o varejo",nao_resolve,,,2026-11-12,205,Geladeira,1
+outros,US,US-RURAL,https://www.geappliances.com/appliance/GE-17-5-Cu-Ft-Top-Freezer-Refrigerator-GTS18GTNRWW,en,"Loja do fabricante GE: US$ 854, fora de estoque e mais cara que o varejo",nao_resolve,,,2026-11-12,205,Geladeira,1
+outros,US,US-NY,https://www.cvs.com/shop/personal-care/hair-care/shampoo,en,CVS respondeu HTTP 403,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,US,US-MED,https://www.cvs.com/shop/personal-care/hair-care/shampoo,en,CVS respondeu HTTP 403,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,US,US-RICO,https://www.cvs.com/shop/personal-care/hair-care/shampoo,en,CVS respondeu HTTP 403,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,US,US-POBRE,https://www.cvs.com/shop/personal-care/hair-care/shampoo,en,CVS respondeu HTTP 403,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,US,US-RURAL,https://www.cvs.com/shop/personal-care/hair-care/shampoo,en,CVS respondeu HTTP 403,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,1
+outros,US,US-NY,https://oldnavy.gap.com/browse/category.do?cid=1185233,en,Old Navy não mostra produtos nem preços sem JavaScript (0 de 0 itens),sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,US,US-MED,https://oldnavy.gap.com/browse/category.do?cid=1185233,en,Old Navy não mostra produtos nem preços sem JavaScript (0 de 0 itens),sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,US,US-RICO,https://oldnavy.gap.com/browse/category.do?cid=1185233,en,Old Navy não mostra produtos nem preços sem JavaScript (0 de 0 itens),sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,US,US-POBRE,https://oldnavy.gap.com/browse/category.do?cid=1185233,en,Old Navy não mostra produtos nem preços sem JavaScript (0 de 0 itens),sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,US,US-RURAL,https://oldnavy.gap.com/browse/category.do?cid=1185233,en,Old Navy não mostra produtos nem preços sem JavaScript (0 de 0 itens),sem_o_dado,,,2026-11-12,1,Calcinha,1
+outros,US,US-NY,https://www.abt.com/Electric-Ranges/c/406.html,en,Lista sem ordenação mostrava GE a US$ 599; a ordenação por preço achou o Amana a US$ 578,nao_resolve,,,2026-11-12,206,Fogão com forno,1
+outros,US,US-MED,https://www.abt.com/Electric-Ranges/c/406.html,en,Lista sem ordenação mostrava GE a US$ 599; a ordenação por preço achou o Amana a US$ 578,nao_resolve,,,2026-11-12,206,Fogão com forno,1
+outros,US,US-RICO,https://www.abt.com/Electric-Ranges/c/406.html,en,Lista sem ordenação mostrava GE a US$ 599; a ordenação por preço achou o Amana a US$ 578,nao_resolve,,,2026-11-12,206,Fogão com forno,1
+outros,US,US-POBRE,https://www.abt.com/Electric-Ranges/c/406.html,en,Lista sem ordenação mostrava GE a US$ 599; a ordenação por preço achou o Amana a US$ 578,nao_resolve,,,2026-11-12,206,Fogão com forno,1
+outros,US,US-RURAL,https://www.abt.com/Electric-Ranges/c/406.html,en,Lista sem ordenação mostrava GE a US$ 599; a ordenação por preço achou o Amana a US$ 578,nao_resolve,,,2026-11-12,206,Fogão com forno,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=laptop&sortBy=PriceLow,en,Os mais baratos são recondicionados ou usados (a partir de US$ 106),nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=laptop&sortBy=PriceLow,en,Os mais baratos são recondicionados ou usados (a partir de US$ 106),nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=laptop&sortBy=PriceLow,en,Os mais baratos são recondicionados ou usados (a partir de US$ 106),nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=laptop&sortBy=PriceLow,en,Os mais baratos são recondicionados ou usados (a partir de US$ 106),nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=laptop&sortBy=PriceLow,en,Os mais baratos são recondicionados ou usados (a partir de US$ 106),nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=chromebook&sortBy=PriceLow,en,"Novos de vendedor terceiro com preço de referência inflado (US$ 279,99 a US$ 299,99, 'reg' até US$ 599,98); o HP Chromebook 14 polegadas sem promoção custa US$ 399,99",nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=chromebook&sortBy=PriceLow,en,"Novos de vendedor terceiro com preço de referência inflado (US$ 279,99 a US$ 299,99, 'reg' até US$ 599,98); o HP Chromebook 14 polegadas sem promoção custa US$ 399,99",nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=chromebook&sortBy=PriceLow,en,"Novos de vendedor terceiro com preço de referência inflado (US$ 279,99 a US$ 299,99, 'reg' até US$ 599,98); o HP Chromebook 14 polegadas sem promoção custa US$ 399,99",nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=chromebook&sortBy=PriceLow,en,"Novos de vendedor terceiro com preço de referência inflado (US$ 279,99 a US$ 299,99, 'reg' até US$ 599,98); o HP Chromebook 14 polegadas sem promoção custa US$ 399,99",nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=chromebook&sortBy=PriceLow,en,"Novos de vendedor terceiro com preço de referência inflado (US$ 279,99 a US$ 299,99, 'reg' até US$ 599,98); o HP Chromebook 14 polegadas sem promoção custa US$ 399,99",nao_resolve,,,2026-11-12,209,Notebook,1
+outros,US,US-NY,https://www.hp.com/us-en/shop/vwa/laptops/sort=price_asc,en,Loja da HP não respondeu (timeout),recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-MED,https://www.hp.com/us-en/shop/vwa/laptops/sort=price_asc,en,Loja da HP não respondeu (timeout),recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-RICO,https://www.hp.com/us-en/shop/vwa/laptops/sort=price_asc,en,Loja da HP não respondeu (timeout),recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-POBRE,https://www.hp.com/us-en/shop/vwa/laptops/sort=price_asc,en,Loja da HP não respondeu (timeout),recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-RURAL,https://www.hp.com/us-en/shop/vwa/laptops/sort=price_asc,en,Loja da HP não respondeu (timeout),recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-NY,https://www.officedepot.com/b/laptops/N-1463001?sort=price_asc,en,Office Depot mostrou 'not available in your country',recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-MED,https://www.officedepot.com/b/laptops/N-1463001?sort=price_asc,en,Office Depot mostrou 'not available in your country',recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-RICO,https://www.officedepot.com/b/laptops/N-1463001?sort=price_asc,en,Office Depot mostrou 'not available in your country',recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-POBRE,https://www.officedepot.com/b/laptops/N-1463001?sort=price_asc,en,Office Depot mostrou 'not available in your country',recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-RURAL,https://www.officedepot.com/b/laptops/N-1463001?sort=price_asc,en,Office Depot mostrou 'not available in your country',recusou_acesso,,,2026-11-12,209,Notebook,1
+outros,US,US-NY,https://homeguide.com/costs/central-air-conditioning-installation-cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-MED,https://homeguide.com/costs/central-air-conditioning-installation-cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RICO,https://homeguide.com/costs/central-air-conditioning-installation-cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-POBRE,https://homeguide.com/costs/central-air-conditioning-installation-cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RURAL,https://homeguide.com/costs/central-air-conditioning-installation-cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-NY,https://www.angi.com/articles/central-air-conditioner-cost.htm,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-MED,https://www.angi.com/articles/central-air-conditioner-cost.htm,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RICO,https://www.angi.com/articles/central-air-conditioner-cost.htm,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-POBRE,https://www.angi.com/articles/central-air-conditioner-cost.htm,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RURAL,https://www.angi.com/articles/central-air-conditioner-cost.htm,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-NY,https://www.forbes.com/home-improvement/hvac/central-air-conditioner-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-MED,https://www.forbes.com/home-improvement/hvac/central-air-conditioner-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RICO,https://www.forbes.com/home-improvement/hvac/central-air-conditioner-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-POBRE,https://www.forbes.com/home-improvement/hvac/central-air-conditioner-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RURAL,https://www.forbes.com/home-improvement/hvac/central-air-conditioner-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-NY,https://modernize.com/hvac/central-air-conditioning/cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-MED,https://modernize.com/hvac/central-air-conditioning/cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RICO,https://modernize.com/hvac/central-air-conditioning/cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-POBRE,https://modernize.com/hvac/central-air-conditioning/cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RURAL,https://modernize.com/hvac/central-air-conditioning/cost,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-NY,https://www.homeadvisor.com/cost/heating-and-cooling/install-an-ac-unit/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-MED,https://www.homeadvisor.com/cost/heating-and-cooling/install-an-ac-unit/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RICO,https://www.homeadvisor.com/cost/heating-and-cooling/install-an-ac-unit/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-POBRE,https://www.homeadvisor.com/cost/heating-and-cooling/install-an-ac-unit/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RURAL,https://www.homeadvisor.com/cost/heating-and-cooling/install-an-ac-unit/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=queen+mattress&sortBy=PriceLow,en,"Só colchões de vendedores terceiros, com preço por faixa de tamanho",nao_resolve,,,2026-11-12,217,Colchão de casal,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=queen+mattress&sortBy=PriceLow,en,"Só colchões de vendedores terceiros, com preço por faixa de tamanho",nao_resolve,,,2026-11-12,217,Colchão de casal,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=queen+mattress&sortBy=PriceLow,en,"Só colchões de vendedores terceiros, com preço por faixa de tamanho",nao_resolve,,,2026-11-12,217,Colchão de casal,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=queen+mattress&sortBy=PriceLow,en,"Só colchões de vendedores terceiros, com preço por faixa de tamanho",nao_resolve,,,2026-11-12,217,Colchão de casal,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=queen+mattress&sortBy=PriceLow,en,"Só colchões de vendedores terceiros, com preço por faixa de tamanho",nao_resolve,,,2026-11-12,217,Colchão de casal,1
+outros,US,US-NY,https://www.ikea.com/us/en/cat/curtains-10656/,en,Endereço levou a saboneteiras; usei a Target,sem_o_dado,,,2026-11-12,230,Cortina,1
+outros,US,US-MED,https://www.ikea.com/us/en/cat/curtains-10656/,en,Endereço levou a saboneteiras; usei a Target,sem_o_dado,,,2026-11-12,230,Cortina,1
+outros,US,US-RICO,https://www.ikea.com/us/en/cat/curtains-10656/,en,Endereço levou a saboneteiras; usei a Target,sem_o_dado,,,2026-11-12,230,Cortina,1
+outros,US,US-POBRE,https://www.ikea.com/us/en/cat/curtains-10656/,en,Endereço levou a saboneteiras; usei a Target,sem_o_dado,,,2026-11-12,230,Cortina,1
+outros,US,US-RURAL,https://www.ikea.com/us/en/cat/curtains-10656/,en,Endereço levou a saboneteiras; usei a Target,sem_o_dado,,,2026-11-12,230,Cortina,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=iron+and+ironing+board&sortBy=PriceLow,en,Ordenação por preço trouxe só tábuas de vendedores terceiros e capas,nao_resolve,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=iron+and+ironing+board&sortBy=PriceLow,en,Ordenação por preço trouxe só tábuas de vendedores terceiros e capas,nao_resolve,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=iron+and+ironing+board&sortBy=PriceLow,en,Ordenação por preço trouxe só tábuas de vendedores terceiros e capas,nao_resolve,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=iron+and+ironing+board&sortBy=PriceLow,en,Ordenação por preço trouxe só tábuas de vendedores terceiros e capas,nao_resolve,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=iron+and+ironing+board&sortBy=PriceLow,en,Ordenação por preço trouxe só tábuas de vendedores terceiros e capas,nao_resolve,,,2026-11-12,215,Ferro de passar e tábua,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=women%27s+coat,en,"Lã de verdade só a partir de US$ 179,99; registrei o de lã sintética e anotei",nao_resolve,,,2026-11-12,22,Casaco social de lã,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=women%27s+coat,en,"Lã de verdade só a partir de US$ 179,99; registrei o de lã sintética e anotei",nao_resolve,,,2026-11-12,22,Casaco social de lã,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=women%27s+coat,en,"Lã de verdade só a partir de US$ 179,99; registrei o de lã sintética e anotei",nao_resolve,,,2026-11-12,22,Casaco social de lã,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=women%27s+coat,en,"Lã de verdade só a partir de US$ 179,99; registrei o de lã sintética e anotei",nao_resolve,,,2026-11-12,22,Casaco social de lã,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=women%27s+coat,en,"Lã de verdade só a partir de US$ 179,99; registrei o de lã sintética e anotei",nao_resolve,,,2026-11-12,22,Casaco social de lã,1
+outros,US,US-NY,https://www.ikea.com/us/en/cat/childrens-art-craft-supplies-19092/,en,"Endereço caiu na página geral de produtos da IKEA, sem o avental MÅLA",sem_o_dado,,,2026-11-12,92,Avental,1
+outros,US,US-MED,https://www.ikea.com/us/en/cat/childrens-art-craft-supplies-19092/,en,"Endereço caiu na página geral de produtos da IKEA, sem o avental MÅLA",sem_o_dado,,,2026-11-12,92,Avental,1
+outros,US,US-RICO,https://www.ikea.com/us/en/cat/childrens-art-craft-supplies-19092/,en,"Endereço caiu na página geral de produtos da IKEA, sem o avental MÅLA",sem_o_dado,,,2026-11-12,92,Avental,1
+outros,US,US-POBRE,https://www.ikea.com/us/en/cat/childrens-art-craft-supplies-19092/,en,"Endereço caiu na página geral de produtos da IKEA, sem o avental MÅLA",sem_o_dado,,,2026-11-12,92,Avental,1
+outros,US,US-RURAL,https://www.ikea.com/us/en/cat/childrens-art-craft-supplies-19092/,en,"Endereço caiu na página geral de produtos da IKEA, sem o avental MÅLA",sem_o_dado,,,2026-11-12,92,Avental,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=winter+scarf,en,Sem cachecol infantil nas páginas lidas,sem_o_dado,,,2026-11-12,88,"Gorro, luvas e cachecol",1
+outros,US,US-MED,https://www.target.com/s?searchTerm=winter+scarf,en,Sem cachecol infantil nas páginas lidas,sem_o_dado,,,2026-11-12,88,"Gorro, luvas e cachecol",1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=winter+scarf,en,Sem cachecol infantil nas páginas lidas,sem_o_dado,,,2026-11-12,88,"Gorro, luvas e cachecol",1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=winter+scarf,en,Sem cachecol infantil nas páginas lidas,sem_o_dado,,,2026-11-12,88,"Gorro, luvas e cachecol",1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=winter+scarf,en,Sem cachecol infantil nas páginas lidas,sem_o_dado,,,2026-11-12,88,"Gorro, luvas e cachecol",1
+outros,US,US-NY,https://www.target.com/s?searchTerm=pull-ups+training+pants+2T-3T,en,Busca só mostra faixas de preço por tamanho; abri a página do produto,nao_resolve,,,2026-11-12,158,Fralda de calça,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=pull-ups+training+pants+2T-3T,en,Busca só mostra faixas de preço por tamanho; abri a página do produto,nao_resolve,,,2026-11-12,158,Fralda de calça,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=pull-ups+training+pants+2T-3T,en,Busca só mostra faixas de preço por tamanho; abri a página do produto,nao_resolve,,,2026-11-12,158,Fralda de calça,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=pull-ups+training+pants+2T-3T,en,Busca só mostra faixas de preço por tamanho; abri a página do produto,nao_resolve,,,2026-11-12,158,Fralda de calça,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=pull-ups+training+pants+2T-3T,en,Busca só mostra faixas de preço por tamanho; abri a página do produto,nao_resolve,,,2026-11-12,158,Fralda de calça,1
+outros,US,US-NY,https://www.target.com/p/pampers-ninjamas-nighttime-boys-underwear-select-size-and-count/-/A-50442680,en,"Só mostra o preço do L/XL 68 (US$ 55,99); sem preço do S/M",nao_resolve,,,2026-11-12,161,Fralda noturna,1
+outros,US,US-MED,https://www.target.com/p/pampers-ninjamas-nighttime-boys-underwear-select-size-and-count/-/A-50442680,en,"Só mostra o preço do L/XL 68 (US$ 55,99); sem preço do S/M",nao_resolve,,,2026-11-12,161,Fralda noturna,1
+outros,US,US-RICO,https://www.target.com/p/pampers-ninjamas-nighttime-boys-underwear-select-size-and-count/-/A-50442680,en,"Só mostra o preço do L/XL 68 (US$ 55,99); sem preço do S/M",nao_resolve,,,2026-11-12,161,Fralda noturna,1
+outros,US,US-POBRE,https://www.target.com/p/pampers-ninjamas-nighttime-boys-underwear-select-size-and-count/-/A-50442680,en,"Só mostra o preço do L/XL 68 (US$ 55,99); sem preço do S/M",nao_resolve,,,2026-11-12,161,Fralda noturna,1
+outros,US,US-RURAL,https://www.target.com/p/pampers-ninjamas-nighttime-boys-underwear-select-size-and-count/-/A-50442680,en,"Só mostra o preço do L/XL 68 (US$ 55,99); sem preço do S/M",nao_resolve,,,2026-11-12,161,Fralda noturna,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=toilet+brush+dustpan+mop+bucket,en,Sem refil de esfregão na página,sem_o_dado,,,2026-11-12,178,"Rodo, balde e refil",1
+outros,US,US-MED,https://www.target.com/s?searchTerm=toilet+brush+dustpan+mop+bucket,en,Sem refil de esfregão na página,sem_o_dado,,,2026-11-12,178,"Rodo, balde e refil",1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=toilet+brush+dustpan+mop+bucket,en,Sem refil de esfregão na página,sem_o_dado,,,2026-11-12,178,"Rodo, balde e refil",1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=toilet+brush+dustpan+mop+bucket,en,Sem refil de esfregão na página,sem_o_dado,,,2026-11-12,178,"Rodo, balde e refil",1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=toilet+brush+dustpan+mop+bucket,en,Sem refil de esfregão na página,sem_o_dado,,,2026-11-12,178,"Rodo, balde e refil",1
+outros,US,US-NY,https://www.target.com/s?searchTerm=room+essentials+comforter+pillow,en,Busca mostra só faixa de preço por tamanho; não abri a página de cada tamanho,nao_resolve,,,2026-11-12,246,Edredom ou cobertor,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=room+essentials+comforter+pillow,en,Busca mostra só faixa de preço por tamanho; não abri a página de cada tamanho,nao_resolve,,,2026-11-12,246,Edredom ou cobertor,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=room+essentials+comforter+pillow,en,Busca mostra só faixa de preço por tamanho; não abri a página de cada tamanho,nao_resolve,,,2026-11-12,246,Edredom ou cobertor,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=room+essentials+comforter+pillow,en,Busca mostra só faixa de preço por tamanho; não abri a página de cada tamanho,nao_resolve,,,2026-11-12,246,Edredom ou cobertor,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=room+essentials+comforter+pillow,en,Busca mostra só faixa de preço por tamanho; não abri a página de cada tamanho,nao_resolve,,,2026-11-12,246,Edredom ou cobertor,1
+lazer,US,US-NY,https://help.netflix.com/en/node/24926,en,"A página de planos da Netflix mostra os preços do Brasil (localização do acesso), não os dos EUA",sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-MED,https://help.netflix.com/en/node/24926,en,"A página de planos da Netflix mostra os preços do Brasil (localização do acesso), não os dos EUA",sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-RICO,https://help.netflix.com/en/node/24926,en,"A página de planos da Netflix mostra os preços do Brasil (localização do acesso), não os dos EUA",sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-POBRE,https://help.netflix.com/en/node/24926,en,"A página de planos da Netflix mostra os preços do Brasil (localização do acesso), não os dos EUA",sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-RURAL,https://help.netflix.com/en/node/24926,en,"A página de planos da Netflix mostra os preços do Brasil (localização do acesso), não os dos EUA",sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-NY,https://www.peacocktv.com/plans/all-monthly,en,Peacock diz que não está disponível na região do acesso,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-MED,https://www.peacocktv.com/plans/all-monthly,en,Peacock diz que não está disponível na região do acesso,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-RICO,https://www.peacocktv.com/plans/all-monthly,en,Peacock diz que não está disponível na região do acesso,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-POBRE,https://www.peacocktv.com/plans/all-monthly,en,Peacock diz que não está disponível na região do acesso,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-RURAL,https://www.peacocktv.com/plans/all-monthly,en,Peacock diz que não está disponível na região do acesso,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-NY,https://www.hulu.com/welcome,en,Redireciona para a Disney+ fora dos EUA; página de ajuda da Hulu veio vazia,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-MED,https://www.hulu.com/welcome,en,Redireciona para a Disney+ fora dos EUA; página de ajuda da Hulu veio vazia,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-RICO,https://www.hulu.com/welcome,en,Redireciona para a Disney+ fora dos EUA; página de ajuda da Hulu veio vazia,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-POBRE,https://www.hulu.com/welcome,en,Redireciona para a Disney+ fora dos EUA; página de ajuda da Hulu veio vazia,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-RURAL,https://www.hulu.com/welcome,en,Redireciona para a Disney+ fora dos EUA; página de ajuda da Hulu veio vazia,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-NY,https://en.wikipedia.org/wiki/Netflix,en,"Diz que a Netflix subiu os preços nos EUA em março/abril de 2026, sem os valores",nao_resolve,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-MED,https://en.wikipedia.org/wiki/Netflix,en,"Diz que a Netflix subiu os preços nos EUA em março/abril de 2026, sem os valores",nao_resolve,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-RICO,https://en.wikipedia.org/wiki/Netflix,en,"Diz que a Netflix subiu os preços nos EUA em março/abril de 2026, sem os valores",nao_resolve,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-POBRE,https://en.wikipedia.org/wiki/Netflix,en,"Diz que a Netflix subiu os preços nos EUA em março/abril de 2026, sem os valores",nao_resolve,,,2026-11-12,185,Assinatura de streaming,1
+lazer,US,US-RURAL,https://en.wikipedia.org/wiki/Netflix,en,"Diz que a Netflix subiu os preços nos EUA em março/abril de 2026, sem os valores",nao_resolve,,,2026-11-12,185,Assinatura de streaming,1
+outros,US,US-NY,https://www.homeserve.com/en-us/blog/cost-guide/central-ac-installation-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-MED,https://www.homeserve.com/en-us/blog/cost-guide/central-ac-installation-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RICO,https://www.homeserve.com/en-us/blog/cost-guide/central-ac-installation-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-POBRE,https://www.homeserve.com/en-us/blog/cost-guide/central-ac-installation-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-RURAL,https://www.homeserve.com/en-us/blog/cost-guide/central-ac-installation-cost/,en,HTTP 403,recusou_acesso,,,2026-11-12,213,Ar-condicionado,1
+outros,US,US-NY,https://www.target.com/s?searchTerm=backpack+luggage+suitcase,en,A mala mais barata (US$ 60) é infantil Cat & Jack; usei a adulta,nao_resolve,,,2026-11-12,124,Mala de viagem,1
+outros,US,US-MED,https://www.target.com/s?searchTerm=backpack+luggage+suitcase,en,A mala mais barata (US$ 60) é infantil Cat & Jack; usei a adulta,nao_resolve,,,2026-11-12,124,Mala de viagem,1
+outros,US,US-RICO,https://www.target.com/s?searchTerm=backpack+luggage+suitcase,en,A mala mais barata (US$ 60) é infantil Cat & Jack; usei a adulta,nao_resolve,,,2026-11-12,124,Mala de viagem,1
+outros,US,US-POBRE,https://www.target.com/s?searchTerm=backpack+luggage+suitcase,en,A mala mais barata (US$ 60) é infantil Cat & Jack; usei a adulta,nao_resolve,,,2026-11-12,124,Mala de viagem,1
+outros,US,US-RURAL,https://www.target.com/s?searchTerm=backpack+luggage+suitcase,en,A mala mais barata (US$ 60) é infantil Cat & Jack; usei a adulta,nao_resolve,,,2026-11-12,124,Mala de viagem,1
+outros,BR,BR-MED,https://booksy.com/pt-br/185145_infinity-experience-barbearia_barbearias_991309_capivari,pt,Perfil desativado (empresa não está mais disponível),sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-MED,https://booksy.com/pt-br/s/saloes-de-beleza/991309_capivari,pt,Só duas barbearias listadas em Capivari; nenhum salão feminino com preço,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-MED,https://www.apontador.com.br/em/--capivari-sp/beleza-e-estetica,pt,"Lista salões de Capivari (Season Cabelos, Cibele Cabelos etc.) sem preços",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+lazer,BR,BR-MED,https://www.adorocinema.com/programacao/cinema-G0GS0/,pt,"Confirma o Cine Vera Cruz em Capivari, sem preço",sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,BR,BR-MED,https://cineshop.online/?movie_id=29,pt,"Página de venda mostra só a meia promocional (R$ 15) da sessão do dia, sem a inteira",nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,BR,BR-MED,https://skyfitacademia.com/unidade/capivari-sp/,pt,Página montada por script; sem preços no HTML lido pelo terminal,sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-MED,https://wellhub.com/pt-br/search/partners/skyfit-academia-capivari-capivari/,pt,"Só preços do Wellhub (Basic+ R$ 99,99), não da academia",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-MED,https://totalpass.com/br/academias/skyfit-academia-capivari/,pt,"Só preços do TotalPass, não da academia",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-MED,https://www.temporadalivre.com/aluguel-temporada/brasil/sao-paulo/praia-grande/ocian/126323-ap-ocian-praia-grande-200-mts-da-praia-garagem-elevador,pt,"Janeiro 2027 a R$ 250 a diária, mais caro que o de Vila Tupi",nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-MED,https://www.clickbus.com.br/onibus/capivari-sp/praia-grande-sp,pt,"Rota de ônibus existe (VB Transportes, Cometa, via Campinas, cerca de 8h50), mas sem preço sem escolher data",sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-MED,https://www.rotamapas.com.br/distancia-entre-capivari-sp-e-praia-grande-sp,pt,Erro 500 no site,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-MED,https://www.zooparque.com.br/ingressos,pt,Site do Zooparque Itatiba montado por script; nenhum preço legível pelo terminal,sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-MED,https://pt.wikipedia.org/wiki/Zooparque_Itatiba,pt,Página não existe (404),sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-MED,https://parquemaeda.com.br/precos-avulsos/,pt,"Parque Maeda (Itu): entrada R$ 30 a partir de 11 anos; ficou como alternativa, não é zoológico, aquário ou parque temático",nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-MED,https://pt.restaurantguru.com/Capivari-Sao-Paulo,pt,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-MED,https://www.ifood.com.br/restaurantes/capivari-sp,pt,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-MED,https://www.apontador.com.br/em/--capivari-sp/restaurantes,pt,Zero resultados para Capivari,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-MED,https://www.guiamais.com.br/capivari-sp/alimentacao/restaurantes,pt,Página não existe (404),sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-MED,https://aiqfome.com/sp/capivari,pt,Página não existe (404),sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-MED,https://www.abbt.org.br/,pt,Site da pesquisa de preço médio da refeição não abriu (certificado vencido),sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-MED,https://www.jornalosemanario.com.br/,pt,Jornal local sem matéria ou anúncio com preço de refeição,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-MED,https://wellhub.com/pt-br/search/partners/phisical-sport-academia-c3bbfed2-948f-424d-90ee-26044b127e05/,pt,"Confirma natação em Capivari, mas só com preço do Wellhub",nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-MED,https://wellhub.com/pt-br/search/partners/academia-arte-movimento-jardim-morada-do-sol-capivari,pt,Erro 500 no site,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-MED,https://capivari.sp.gov.br/portal/secretarias/esporte/,pt,Programa gratuito Atletas do Futuro (7 a 17 anos); sem escolinha paga nem natação,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,BR,BR-POBRE,https://redeondadigital.com.br/amazonas/projeto-itinerante-leva-cinema-gratuito-a-municipios-do-amazonas-saiba-quais,pt,HTTP 403 ao abrir a matéria do cinema itinerante,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,BR,BR-POBRE,http://www.custodevida.com.br/am/itacoatiara/,pt,"Dá cinema R$ 13,33, mas são 6 colaborações de 2012 a 2023, de quando o cinema ainda existia",nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,BR,BR-POBRE,https://academiasbrasil.com/amazonas/itacoatiara/,pt,Site fora do ar (DNS não resolve); o resumo da busca só dava faixa genérica R$ 100 a 300,sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-POBRE,https://triceleads.com/segmentos/9313100/itacoatiara,pt,HTTP 410; faixa estimada R$ 90 a 245 sem academia identificada,sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+outros,BR,BR-POBRE,https://booksy.com/pt-br/194468_dj-barbearia_barbearias_212714_itacoatiara,pt,Página da DJ Barbearia diz que a empresa não está mais disponível no Booksy (o resumo da busca mostrava corte social R$ 25 e degradê R$ 35),sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-POBRE,https://glamspot.com.br/cidades/itacoatiara-am,pt,"19 salões listados em Itacoatiara, nenhum com preço (preço combinado pelo WhatsApp)",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-POBRE,https://booksy.com/pt-br/s/barbearias/212714_itacoatiara,pt,Busca do Booksy em Itacoatiara sem resultado,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+lazer,BR,BR-POBRE,https://www.balneariosdaamazonia.com/en/amazonas,pt,"Lista os balneários de Itacoatiara (Igarapé Grande, Beija-flor, Mirante do Serpa, Pérola do Piquiá) sem preço de entrada",nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+outros,BR,BR-POBRE,https://www.fresha.com/lp/en/tt/eyelash-extensions/in/br-itacoatiara,en,Fresha só tem cílios em Itacoatiara; páginas de cabelo e barbearia dão 404,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-POBRE,https://booksy.com/pt-br/s/cabelo/212714_itacoatiara,pt,"Booksy sem nenhum negócio em Itacoatiara (cabelo, barbearias, unhas)",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-POBRE,https://glamspot.com.br/salao/studio_neide_cardoso,pt,Salão de Itacoatiara sem preço: combinado pelo WhatsApp,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+lazer,BR,BR-POBRE,https://www.ifood.com.br/delivery/itacoatiara-am,pt,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-POBRE,https://www.tripadvisor.com.br/Restaurants-g2343328-Itacoatiara_State_of_Amazonas.html,pt,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-POBRE,https://magicpin.com/brazil/Itacoatiara/Itacoatiara/Restaurant/Tacacá-Da-Teté/store/2a348c8,pt,Sem cardápio nem preço em reais,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-POBRE,https://www.deliverymuch.com.br/itacoatiara-am,pt,Página só funciona com JavaScript,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-POBRE,https://www.numbeo.com/cost-of-living/in/Itacoatiara,en,Numbeo não tem Itacoatiara,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-POBRE,https://www.acritica.com/entretenimento/zoologico-do-cigs-reabre-para-visitac-o-publica-em-manaus-1.52029,pt,"Matéria de 2020 (atualizada 2022) com inteira R$ 15, anterior ao reajuste para R$ 20; confirma meia para moradores do AM",nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-POBRE,https://manausagil.com/zoologico-do-cigs/,pt,HTTP 403,recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-POBRE,https://www.cigs.eb.mil.br/index.php/zoologico,pt,Domínio não resolve,sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-POBRE,https://itacoatiara.am.gov.br/turismo/locais-para-visitar/,pt,"Site de turismo da prefeitura: praças e orla gratuitas, sem balneário nem parque pago",sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-POBRE,https://portalamazonia.com/turismo/ferias-conheca-cinco-praias-de-agua-doce-para-curtir-o-verao-no-amazonas/,pt,"Lista praias de rio do AM (Tupé, Açutuba, Ponta Negra, Barcelos, Maués), nenhuma ligada a Itacoatiara",nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-POBRE,http://www.custodevida.com.br/am/presidente-figueiredo/,pt,"Almoço barato R$ 11,33, dados de 2013 a 2019",nao_resolve,,,2026-11-12,188,Dinheiro para gastar nas férias,1
+lazer,BR,BR-POBRE,https://www.sesc-am.com.br/home/unidades/,pt,Sesc Itacoatiara é centro educacional; natação não informada,nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-POBRE,https://itacoatiara.am.gov.br/?s=escolinha,pt,Busca no site da prefeitura sem notícia de escolinha ou natação,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,BR,BR-RICO,https://mercadomineiro.com.br/pesquisa/salao-de-beleza-pesquisa-precos,pt,Tabela do Mercado Mineiro só carrega por formulário dinâmico; a leitura da página não traz os preços por estabelecimento,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-RICO,https://www.portaltela.com/noticias/economia/2026/06/22/corte-masculino-em-bh-fica-mais-caro-media-supera-r-70/,pt,"Média do Mercado Mineiro (R$ 73) e faixa R$ 50 a R$ 150, sem estabelecimento; usada só como referência",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-RICO,https://www.fresha.com/lp/en/tt/children%27s-haircuts/in/br-belo-horizonte,pt,Salões infantis de BH listados sem preço; só barbearias com corte infantil a R$ 40,nao_resolve,,,2026-11-12,148,Corte de cabelo,1
+lazer,BR,BR-RICO,https://www.smartfit.com.br/planos,pt,"Página nacional só dá preços 'a partir de' (Fit R$ 99,90, Smart R$ 119,90); em BH os planos custam mais, por isso usei a página da unidade",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-RICO,https://www.pratiquefitness.com.br/,pt,"Rede de BH, plano mais barato a partir de R$ 149,90, acima da Smart Fit",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-RICO,https://www.cineart.com.br/cinema/cineart-cidade,pt,Unidade do Centro mais cara (R$ 32 a R$ 34 em dia de semana),nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,BR,BR-RICO,https://mercadomineiro.com.br/pesquisa/comida-quilo-pf-marmitex,pt,Tabela por restaurante só carrega por formulário dinâmico; a leitura da página não traz preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RICO,https://www.ifood.com.br/restaurantes/belo-horizonte-mg,pt,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RICO,https://www.numbeo.com/cost-of-living/in/Belo-Horizonte?displayCurrency=BRL,pt,"Dado colaborativo, usado só para conferir a ordem de grandeza",nao_resolve,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RICO,https://www.giraffas.com.br/cardapio,pt,Cardápio sem preços na leitura da página,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RICO,https://www.clickbus.com.br/onibus/belo-horizonte-mg/guarapari-es,pt,"Página da rota sem preço; só empresas (Gontijo, Itapemirim) e duração",sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-RICO,https://vale.com/pt/trem-de-passageiros/efvm,pt,"Tarifas do trem num documento à parte (não baixado, pela regra)",sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-RICO,https://www.numbeo.com/cost-of-living/in/Guarapari?displayCurrency=BRL,pt,Numbeo não tem Guarapari; usei Vitória só como referência,sem_o_dado,,,2026-11-12,188,Dinheiro para gastar nas férias,1
+lazer,BR,BR-RICO,https://sescmg.com.br/servico/natacao/,pt,"Lista unidades com natação, idade mínima 6 anos, sem preço",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-RICO,https://www.aqualita.com.br/,pt,Site da academia da zona norte de BH não publica preço; pede contato por WhatsApp,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-RICO,https://booksy.com/pt-br/s/aulas-de-natacao/459592_belo-horizonte,pt,Plataforma não lista escolas de natação em BH,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-RICO,https://sescmg.com.br/servico/futebol/,pt,Página do serviço sem preço,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,BR,BR-RICO,https://diariodocomercio.com.br/?s=escolinha+de+futebol,pt,"Busca no site do jornal: só matérias antigas sobre escolinhas de clubes, sem preço",nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,BR,BR-RICO,https://mercadomineiro.com.br/pesquisa/escola-material-aulas-precos,pt,Pesquisa de escola e aulas sem categoria de esporte infantil legível na página,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,BR,BR-RURAL,https://www.diariodepernambuco.com.br/amp/viver/2026/03/11710424-conheca-seu-aurelio-ex-pedreiro-que-construiu-e-comanda-unico-cinema-de-rua-do-agreste-setentrional.html,pt,"Cine Aurélio, em Toritama (66 km), é o único cinema de rua do Agreste Setentrional e só abre no fim de semana; não serve para ingresso de dia de semana.",nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,BR,BR-RURAL,https://www.adorocinema.com/programacao/cinema-F0954/,pt,"Confirma o Centerplex Shopping Carpina (PE-041), mas sem preço.",sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+outros,BR,BR-RURAL,https://www.fresha.com/lp/en/bt/barbershops/in/br-bom-jardim,pt,"Fresha não tem página de Bom Jardim, Limoeiro nem Surubim (404).",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-RURAL,https://www.getninjas.com.br/moda-e-beleza/barbeiro/pe,pt,Página de barbeiros de Pernambuco sem preço.,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,BR,BR-RURAL,https://booksy.com/pt-br/s/barbear/646966_recife,pt,"Preços de barbearias de Recife (R$ 20 a R$ 70); cidade grande, só serve de referência.",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+lazer,BR,BR-RURAL,https://wellhub.com/pt-br/search/partners/academia-central-fit-bom-jardim/,pt,"Academia de Fortaleza (CE), e o preço é do plano Wellhub, não a mensalidade da academia.",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-RURAL,https://www.guiamais.com.br/bom-jardim-pe/academias,pt,"Página genérica, sem academia listada nem preço.",sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-RURAL,https://www.expatistan.com/cost-of-living/caruaru,pt,Expatistan devolveu 403 para Recife e Caruaru.,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-RURAL,https://www.ifood.com.br/delivery/bom-jardim-pe,pt,iFood devolveu 403 com desafio de JavaScript (Cloudflare); parei nesse site.,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RURAL,https://www.deliverymuch.com.br/bom-jardim-pe,pt,Página só funciona com JavaScript; sem cardápio legível.,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RURAL,https://www.aiqfome.com/pe/bom-jardim,pt,"aiqfome não atende Bom Jardim, Limoeiro nem Surubim (404).",sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RURAL,https://wanderlog.com/place/details/2839144/restaurante-do-chapolin,pt,"Restaurante de Bom Jardim, distrito de Nobres (MT), fechado; outro município.",nao_resolve,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RURAL,https://transparencia.bomjardim.pe.gov.br/,pt,Portal da transparência devolveu 403; ia procurar preço de refeição nas licitações.,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RURAL,"https://overpass-api.de/api/interpreter (OpenStreetMap, área urbana de Bom Jardim)",pt,"Lista restaurantes, praças e uma piscina sem nome, mas sem preço.",nao_resolve,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-RURAL,https://www.parquedoisirmaos.pe.gov.br/,pt,Domínio próprio do parque não respondeu; a página do governo serviu.,sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-RURAL,https://www.clickbus.com.br/onibus/bom-jardim-pe/recife-pe,pt,ClickBus não tem a linha de Bom Jardim (PE) a Recife.,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-RURAL,https://www.buscaonibus.com.br/horario/bom-jardim-pe/recife-pe,pt,"Sem ônibus à venda de Bom Jardim a Recife; só carona da BlaBlaCar, de R$ 24 a R$ 37.",nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-RURAL,https://bomjardim.pe.gov.br/?s=natacao,pt,"Nenhuma notícia de natação, piscina ou escolinha no site da prefeitura.",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-RURAL,https://vendas.online.sistemapacto.com.br/loja?un=16&k=34ff1df5da3616856532aa015b4c9a1f,pt,Loja on-line do Sesc Surubim só abre com JavaScript e pede a credencial Sesc; não li os preços.,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-RURAL,https://wellhub.com/pt-br/search/partners/academia-performance-limoeiro/,pt,Nenhuma das 7 academias de Limoeiro no Wellhub oferece natação nem futebol.,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,BR,BR-SP,https://www.panobiancoacademia.com.br/,pt,"Plano Orange R$ 119,90/mês com fidelidade de 12 meses: mais caro que o Fit da Smart Fit.",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-SP,https://www.bluefit.com.br/academias,pt,"Planos PRO R$ 139,90, Premium R$ 159,90, Select R$ 189,90: mais caros.",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-SP,https://www.skyfitacademia.com/planos,pt,"Site da Skyfit não mostra preço sem JavaScript; buscas só trouxeram preços do Wellhub (R$ 69,99 Basic), que é plano corporativo, não mensalidade da academia.",sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-SP,https://www.panobianco.com.br/,pt,Domínio não é o site da rede (mostra pedido de pagamento em BTC); ignorado.,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,BR,BR-SP,https://playartecinemas.com.br/cinema/playarte-maraba,pt,"Inteira R$ 40,00 todos os dias; promoção 'todos pagam meia' seg-sex (R$ 20,00) anotada em observação.",nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,BR,BR-SP,https://www.cinemark.com.br/sao-paulo/cinemas,pt,Preços carregados por API do site; a página só mostra valores do Cinemark Club e de parcerias.,sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,BR,BR-SP,https://www.cinepolis.com.br/,pt,Site respondeu 403 (bloqueio de acesso automático); não insisti.,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+outros,BR,BR-SP,https://www.trinks.com/sao-paulo-sp/tatuape?latitude=-23.5352452&longitude=-46.575463&pesquisa=corte,pt,Lista do Trinks é montada por JavaScript; sem preços no HTML.,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+lazer,BR,BR-SP,https://www.abbt.org.br/,pt,"Pesquisa de preço da refeição da ABBT: site com certificado vencido, não abriu.",sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-SP,https://www.divinofogao.com.br/cardapio,pt,"Redes de restaurante (Divino Fogão, Almanara, Viena, Spoleto, China in Box, Bob's, Habib's, McDonald's) não publicam preço no site.",sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,BR,BR-SP,https://ingressos.zoologico.com.br/produto/vitrine/zoo-opcionais,pt,"Só atrações extras (Acqua Zoo R$ 29,90, Mundo Dino R$ 39,90, traslado Jabaquara R$ 9,10); sem preço de comida.",sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,BR,BR-SP,https://www.clickbus.com.br/onibus/sao-paulo-jabaquara-sp/praia-grande-sp,pt,Página da rota sem preço no HTML.,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,BR,BR-SP,https://www.numbeo.com/cost-of-living/in/Praia-Grande?displayCurrency=BRL,pt,Numbeo sem dados de preço para Praia Grande; usado Santos.,sem_o_dado,,,2026-11-12,188,Dinheiro para gastar nas férias,1
+lazer,BR,BR-SP,https://www.academiagb.com.br/beb%C3%AA,pt,"Academia Gustavo Borges descreve natação para bebês, mas as unidades são de Curitiba e não há preço.",nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-SP,https://www.sescsp.org.br/editorial/tudo-o-que-voce-precisa-saber-sobre-as-piscinas-no-sesc-interlagos/,pt,Piscinas do Sesc só para Credencial Plena (trabalhadores do comércio); não é preço de mercado.,nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-SP,https://www.superprof.com.br/aulas/natacao/sao-paulo/,pt,Superprof respondeu 403; não insisti.,recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-SP,https://booksy.com/pt-br/s/natacao/1047773_sao-paulo,pt,Booksy não lista escolas de natação.,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,BR,BR-SP,https://palmeiras.com.br/escolinhas/,pt,"Página das escolinhas oficiais do Palmeiras só tem notícias, sem mensalidade.",sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,BR,BR-SP,https://www.chuteinicial.com.br/,pt,Site da escolinha Chute Inicial (Corinthians) respondeu 410 (fora do ar).,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,BR,BR-SP,https://www.ciaathletica.com.br/,pt,"Academia premium; preços na página são pacotes de fisioterapia e pilates, não natação infantil.",nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,CN,CN-MED,https://www.dianping.com/zhengzhou/ch50/g157,zh,"大众点评 redirecionou para a verificação anti-robô do 美团 (verify.meituan.com, spiderindefence); parei nesse site",recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-MED,https://zz.58.com/xijianchui/,zh,58同城 redirecionou para antibot/verifycode; parei nesse site,recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-MED,https://www.bing.com/search?q=郑州+儿童理发+价格&mkt=zh-CN,zh,Bing em chinês pelo terminal devolve a página sem resultados legíveis; passei a buscar pelo DuckDuckGo HTML em chinês,nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-MED,https://k.sina.cn/article_7880068208_1d5b04c7006801ymqe.html,zh,"Guia de lojas de Zhengzhou (set/2026) com 10元快剪 e 人民理发店 30-50元(估), mas o próprio texto diz que foi gerado por IA e os valores são estimados; não usei como preço",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-MED,https://zz.meituan.com/meishi/,zh,As páginas de cidade do 美团 no PC redirecionam para about.meituan.com; sem preços,nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-MED,https://public.zhengzhou.gov.cn/D300202X/10308672.jhtml,zh,"价格监测快报 do 郑州市发改委 (3º tri 2026) só traz água, luz e gás nos serviços; sem 理发, cinema ou restaurante",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-MED,https://www.douyin.com/search/郑州儿童理发店排名前十名,zh,"Resultado de busca do 抖音 cita 爱美宝专业儿童理发 a 33,9元 em pacote 团购 (promoção); não abri o 抖音",nao_resolve,,,2026-11-12,148,Corte de cabelo,1
+lazer,CN,CN-MED,https://cu.manmanbuy.com/discuxiao_588361259.aspx,zh,"金属狗 月卡 a 158,9元 no 美团, mas é preço de plataforma de 团购 e 'só para mulheres'; preferi a tabela da rede 健怪兽",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-MED,https://k.sina.cn/article_7879777065_1d5abdb2906801hw6k.html,zh,乐刻运动: tabela ~159元/mês em cidades de 2ª linha e 239元 nacional; não é mais barato que 健怪兽,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-MED,https://www.maoyan.com/cinemas?ci=73,zh,猫眼 devolveu redirecionamentos em loop (302) para a lista de cinemas de Zhengzhou; parei nesse site,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-MED,https://dianying.taobao.com/cinemaList.htm?city=410100,zh,淘票票 não pôde ser lido pelo terminal; parei nesse site,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-MED,https://www.zzshangye.com/detail/12572.html,zh,"Ranking dos cinemas de Zhengzhou no festival da primavera 2026; números só em imagem, sem preço médio",sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-MED,https://newpaper.dahe.cn/dhb/html/2025-07/30/content_990_1750031.htm,zh,Edição em papel do 大河报 devolveu HTTP 403; li a mesma matéria no app 大河新闻,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,CN,CN-MED,https://www.topnews.cn/news/145FDEE342B14979,zh,Matéria 'Heji subiu para 22 a tigela' (jul/2026) devolveu HTTP 403,recusou_acesso,,,2026-11-12,184,Saída do casal,1
+lazer,CN,CN-MED,https://www.douyin.com/search/郑州  合记烩面价格表,zh,"Trechos de vídeos do 抖音 (jan/2026) no resultado da busca: '合记烩面一楼19块钱一碗', '特优烩面25一碗'; não abri o 抖音",nao_resolve,,,2026-11-12,184,Saída do casal,1
+lazer,CN,CN-MED,https://www.ha.chinanews.com.cn/news/tg/2025/1008/63463.shtml,zh,"银基度假区 (新密) é o mais visitado da província em feriados, mas a maioria dos visitantes é de fora (64,7%) e o ingresso é ~7 vezes maior; ficou como alternativa",nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-MED,https://www.tujia.com/qingdao_gongyu/,zh,途家 redirecionou para a página de login (passport.tujia.com); parei nesse site,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-MED,https://hotels.ctrip.com/hotels/list?city=7,zh,携程 mostra '登录以查看会员价': preço só com login; parei nesse site,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-MED,https://hotel.qunar.com/cn/qingdao/,zh,去哪儿 redireciona a lista de hotéis de Qingdao para a página inicial,nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-MED,https://www.booking.com/searchresults.zh-cn.html?ss=Qingdao&checkin=2027-07-20&checkout=2027-07-27,zh,Booking devolveu página vazia pelo terminal,nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-MED,https://qd.xiaozhu.com/,zh,小猪民宿 recusou a conexão (ECONNREFUSED),recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-MED,"https://www.trip.com/hotels/list?city=7&checkin=2027-07-20&checkout=2027-07-27&adult=2&children=2&ages=2,8&crn=1&curr=CNY&locale=zh-CN",zh,Trip.com mostra preço de julho/2027 só para 5 hotéis sem cozinha (704-1.490元/noite); páginas de apartamentos com cozinha não mostram preço sem JavaScript,nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-MED,https://www.trip.com/trains/china/route/zhengzhou-to-qingdao/?locale=zh-CN&curr=CNY,zh,"Trem Zhengzhou-Qingdao: 630 km, 3h15 no G2034, passagens de 135,5 a 568元; sem o preço exato do 二等座",nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-MED,https://tyj.zhengzhou.gov.cn/qmjs/index.jhtml,zh,Página do 郑州市体育局 (全民健身) sem curso de natação ou futebol infantil; o limite de buscas na web acabou antes de achar preço pago,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,CN,CN-POBRE,https://www.dianping.com/hengshui/ch50/g157,zh,"大众点评 redireciona para verify.meituan.com (verificação anti-robô, spiderindefence); parei no site, sem contornar",recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-POBRE,https://hs.meituan.com/,zh,Página da cidade do 美团 (hs.meituan.com) redireciona para a página inicial; sem lista de lojas de Hengshui,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-POBRE,https://www.sogou.com/web?query=衡水+理发店+剪发+价格,zh,Busca do 搜狗 pede código de verificação (CAPTCHA); parei no site,recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-POBRE,https://www.so.com/s?q=衡水+理发店+剪发+价格,zh,Busca do 360 entra em laço de redirecionamento; não abre,recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-POBRE,https://www.baidu.com/s?wd=衡水理发价格,zh,Busca do 百度 derruba a conexão (socket hang up),recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-POBRE,https://html.duckduckgo.com/html/?q=衡水+理发+价格,zh,DuckDuckGo pede desafio de imagem (CAPTCHA); parei no site,recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+lazer,CN,CN-POBRE,https://www.maoyan.com/cinemas?cityId=181,zh,猫眼 entra em laço de redirecionamento (anti-robô); parei no site,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+outros,CN,CN-POBRE,http://www.hengshui.gov.cn/,zh,"Portal da prefeitura (e fgw.hengshui.gov.cn, do 发改委) não responde de fora da China; sem acesso ao monitoramento de preços",recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+lazer,CN,CN-POBRE,https://www.imstlife.com/news/7261.html,zh,Página de SEO (nov/2023) com faixas genéricas (300 a 800 por mês) sem academia nem preço identificados,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-POBRE,https://www.qianggen.net/tuan/078142103/,zh,"墙根网: oferta de grupo do 中都影城(衡百国际) a 25,8 por ingresso, já encerrada, provavelmente de 2022, sem preço de balcão",nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-POBRE,https://you.ctrip.com/sight/hengshui461.html,zh,携程: a seção de atrações (e a busca interna) responde HTTP 432 (bloqueio anti-robô); parei de usar o 携程 a partir daqui,recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-POBRE,https://www.tujia.com/beidaihe_gongyu/,zh,途家 (aluguel por temporada em 北戴河) redireciona para a página de login; parei no site,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-POBRE,https://huoche.8684.cn/z_K866,zh,8684 derruba a conexão (socket hang up); sem tarifa por trecho,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-POBRE,http://hs.bendibao.com/cyfw/201411/137.shtm,zh,"衡水本地宝: página de cinemas de 2014 só aponta para theater.mtime.com, que não existe mais (ENOTFOUND)",sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-POBRE,http://hs.bendibao.com/jingdian/hengshuiyeshengdongwuyuan/,zh,"衡水本地宝 passou a pedir quebra-cabeça (拼图验证, CAPTCHA); parei no site",recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-POBRE,https://touch.piao.qunar.com/touch/list.htm?region=衡水,zh,A lista de ingressos do 去哪儿 ignora a cidade e mostra Pequim; sem brinquedoteca ou piscina de Hengshui,nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-POBRE,http://checi.114piaowu.com/K866,zh,114票务 entra em laço de redirecionamento http↔https; sem tarifa do trecho 衡水→秦皇岛,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+outros,CN,CN-RICO,https://www.dianping.com/hangzhou/ch30/g157,zh,大众点评 redireciona para verify.meituan.com (verificação anti-robô); parei no site,recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-RICO,https://hz.meituan.com/s/%E5%BF%AB%E5%89%AA/,zh,美团 web devolve 404 na busca (só funciona no app com login),recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-RICO,https://hznews.hangzhou.com.cn/shehui/content/2024-05/20/content_8732019_0.htm,zh,"Barraca de rua sob a ponte 潮王桥 a 5 元: é o pior serviço, não o comum",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+lazer,CN,CN-RICO,https://www.leoao.com/,zh,Site oficial do 乐刻运动 não mostra preços; manda para o app,sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-RICO,https://www.sina.cn/news/article/niizerm1317806.html,zh,"Link do guia de preços do 乐刻 abre a capa do sina.cn, sem o texto",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-RICO,https://www.yzwb.net/news/sh/202606/t20260624_365690.html,zh,"Só traz 季卡 de 414 em promoção (loja 西湖文化广场, fechada em 06/2026)",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-RICO,https://www.maoyan.com/cinemas?ci=50,zh,Versão desktop do 猫眼 entra em laço de redirecionamento,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-RICO,https://m.maoyan.com/shows/27581,zh,"Página de sessões do 万达 vazia sem script; leitura pela API do 猫眼 foi barrada pela permissão, não insisti",sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-RICO,https://m.dianping.com/hangzhou/ch10,zh,大众点评 móvel redireciona para login por SMS; parei no site,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,CN,CN-RICO,https://www.waipojia.com/,zh,Site do 外婆家 (rede barata de Hangzhou) recusa a conexão,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,CN,CN-RICO,https://www.laoniangjiu.com/,zh,Site do 老娘舅 (rede de comida chinesa rápida de Zhejiang) recusa a conexão,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,CN,CN-RICO,https://baike.baidu.com/item/%E5%A4%96%E5%A9%86%E5%AE%B6,zh,百度百科 devolve 403,recusou_acesso,,,2026-11-12,184,Saída do casal,1
+lazer,CN,CN-RICO,https://www.tujia.com/zhoushan_gongyu/,zh,途家 (aluguel de temporada) redireciona para login,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RICO,https://zhoushan.xiaozhu.com/,zh,小猪民宿 recusa a conexão,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RICO,https://hotel.meituan.com/zhoushan/,zh,美团酒店 devolve 403,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RICO,https://hotel.qunar.com/cn/zhoushan/,zh,去哪儿 redireciona para a página inicial,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RICO,https://www.booking.com/searchresults.html?ss=Zhujiajian,en,Busca com datas de julho/2027 e página do apartamento vêm vazias (carregam por script),sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RICO,https://www.agoda.com/city/zhoushan-cn.html,en,Página vazia sem script,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RICO,https://www.booking.com/apartments/city/cn/zhoushan.html,en,"Só um apartamento, preço 'a partir de' sem datas e sem confirmar cozinha",nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RICO,https://i.meituan.com/s/hangzhou-%E5%84%BF%E7%AB%A5%E6%B8%B8%E6%B3%B3,zh,美团 móvel redireciona para verify.meituan.com (verificação anti-robô); parei no site,recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,CN,CN-RICO,https://ty.hangzhou.gov.cn/col/col1693533/index.html,zh,Seção 群众体育 do 杭州市体育局 vem vazia (carrega por script); a página inicial não lista preços de piscina nem de curso,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,CN,CN-RICO,https://www.decathlon.com.cn/search?Ntt=%E5%84%BF%E7%AB%A5%E6%B3%B3%E9%95%9C,zh,Decathlon China devolve HTTP 406 na busca de material,recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,CN,CN-RURAL,https://www.dianping.com/,zh,"大众点评 redirecionou para verificação anti-robô (verify.meituan.com, spiderindefence); parei nesse site",recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+lazer,CN,CN-RURAL,https://www.maoyan.com/cinemas,zh,猫眼 responde 302 para a própria página (laço de redirecionamento); parei nesse site,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-RURAL,https://you.ctrip.com/sightlist/tancheng2908.html,zh,携程 respondeu HTTP 432 na lista de atrações de 郯城; parei de usar o 携程 a partir daí (a lista de restaurantes tinha sido lida antes),recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-RURAL,https://www.tujia.com/rizhao_gongyu/,zh,途家 redireciona para a página de login (passport.tujia.com),recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+outros,CN,CN-RURAL,https://www.bing.com/?q=%E9%83%AF%E5%9F%8E+%E5%BD%B1%E5%9F%8E+%E7%A5%A8%E4%BB%B7&mkt=zh-CN,zh,"cn.bing.com redireciona a busca para a página inicial, sem resultados",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-RURAL,https://tancheng.58.com/ssmeifa/,zh,58同城 de 郯城 (seção 美发) redirecionou para verificação anti-robô (callback.58.com/antibot/verifycode); parei nesse site,recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+lazer,CN,CN-RURAL,https://tancheng.58.com/jianshen/,zh,58同城 de 郯城 (seção 健身) redirecionou para verificação anti-robô; parei nesse site,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+outros,CN,CN-RURAL,http://www.tancheng.gov.cn/so/s,zh,Busca do site do governo de 郯城 é montada por script; a página lida não traz resultados,nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+lazer,CN,CN-RURAL,https://www.numbeo.com/cost-of-living/in/Linyi-China?displayCurrency=CNY,zh,"Numbeo 临沂 dá média de 364,44 元/mês (110 a 833,33), da cidade e não do condado, e não é o plano básico da academia mais barata; não usado como preço",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-RURAL,https://www.dahepiao.com/lvyounews1/20251124538243.html,zh,"Site de ingressos com preço de plataforma (40 a 44 元, nov/2025); preferi o preço oficial do 发改委",nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-RURAL,https://www.booking.com/searchresults.html?ss=Lianyungang&checkin=2027-07-20&checkout=2027-07-27&group_adults=2&group_children=2&age=2&age=8&no_rooms=1&selected_currency=CNY&nflt=ht_id%3D201,zh,Booking devolve página vazia (conteúdo montado por script),nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RURAL,https://www.muniao.com/rizhao/null-0-0-0-0-0-1-0-5.html?start_date=2027-07-20&end_date=2027-07-27&tn=mn19091015,zh,"木鸟民宿 lista apartamentos com cozinha em 日照 por preço, mas o preço da lista é o mesmo para novembro e para julho (preço-base); o calendário de julho e agosto é carregado por script e não pude lê-lo",nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RURAL,https://www.muniao.com/lianyungang/,zh,木鸟民宿 não tem página de 连云港 (redireciona para página de erro),sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RURAL,https://www.rome2rio.com/s/Tancheng/Lianyungang,zh,"Distância 郯城 a 连云港: 84,9 km de estrada e 117 km em linha reta (números incoerentes); usado só como indicação de que 连云港 é mais perto que 日照",nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-RURAL,http://www.tancheng.gov.cn/info/1307/416586.htm,zh,Notícia oficial (02/11/2026) do torneio de futebol de cinco de adultos no 县文体中心体育场; não fala de escolinha infantil nem de preço,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,CN,CN-SH,https://www.dianping.com/search/keyword/1/0_%E5%BF%AB%E5%89%AA,zh,"大众点评 redireciona para verify.meituan.com (verificação anti-robô, action=spiderindefence); parei nesse site e não usei 大众点评 nos outros itens",recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://m.thepaper.cn/newsDetail_forward_33499455,zh,Notícia de processo contra cabeleireiro; não traz preço de corte,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://www.meituan.com/s/%E7%90%86%E5%8F%91/,zh,A busca web do 美团 devolve 404 (sh.meituan.com redireciona para www.meituan.com/s/ e a página não existe),sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://m.21jingji.com/article/20261108/herald/392f8229b9d089021a4e5b8baf3cedba.html,zh,"21财经 (08/11/2026): 优剪 洗剪吹 por 50 元 na compra em grupo, relatos de 38→58 元; sem cidade, e compra em grupo é promoção",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://www.thepaper.cn/newsDetail_forward_34435311,zh,"澎湃 (09/11/2026) sobre 快剪 de 10–15 元: só Guangzhou e Tianjin, nada de Xangai",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://news.china.com/socialgd/10000169/20261106/49847426_all.html,zh,中华网 (06/11/2026): 快剪 de 10 元 em Jinan; nada de Xangai,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://post.smzdm.com/p/az87lg6n/,zh,"什么值得买: 快剪 de 10–15 元 em Pequim, Chengdu e Tianjin; Xangai só na expressão 北上广深",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://news.qq.com/rain/a/20261029A08G7000,zh,腾讯新闻 redireciona para página de erro (artigo indisponível),sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://www.sina.cn/news/article/comos_niuqywm7009476.html,zh,"Lista de barbearias masculinas de Xangai a partir de 59 元: são barbearias de estilo, não o barbeiro comum; texto de autopromoção",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,CN,CN-SH,https://www.chinanews.com.cn/cul/2014/03-03/5903248.shtml,zh,"中新网 (2014): corte de bebê em centro infantil 28 元 no dia a dia, 16–28 元 em corte curto; antigo demais e sem cidade",nao_resolve,,,2026-11-12,148,Corte de cabelo,1
+outros,CN,CN-SH,https://weibo.com/2/detail/comos:niueeuf4433521,zh,"Texto de autopromoção sobre salões infantis (Xangai: 49,9–180 元); sem data clara e de baixa confiança; só usado na observação",nao_resolve,,,2026-11-12,148,Corte de cabelo,1
+lazer,CN,CN-SH,https://www.leoao.com/,zh,Site oficial do 乐刻: não publica preço; só 'cadastre-se no app',sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-SH,https://cj.sina.com.cn/articles/view/7879996100/1d5af32c4068011qis,zh,"Texto de autopromoção: mensalidade de 69–99 元 só no primeiro mês, para novo cliente (promoção, fora da regra)",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,CN,CN-SH,https://www.maoyan.com/cinemas?ci=10,zh,"猫眼 (grupo 美团) entra em ciclo de redirecionamento (mais de 10), o que parece verificação anti-robô; parei nesse site",recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-SH,https://dianying.taobao.com/cinemaList.htm?city=310100,zh,淘票票 (dianying.taobao.com): a ferramenta não consegue ler o site,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-SH,https://www.ruyifilm.com/,zh,Site da rede 万达 (wandacinemas.com redireciona para ruyifilm.com): sem preço; compra só pelo app,sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,CN,CN-SH,https://www.dianping.com/search/keyword/1/0_%E5%BF%AB%E5%89%AA,zh,大众点评 já tinha bloqueado na linha 147 (verificação anti-robô); não tentei de novo,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,CN,CN-SH,http://www.shanghaizoo.cn/goupiao.ashx,zh,"Site oficial do 上海动物园: as páginas de ingresso (goupiao.ashx), de guia (zhinan.ashx) e de avisos devolvem a mensagem 页面出错啦此页面不存在或正在维护中; a página inicial não mostra preço",sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-SH,https://baike.baidu.com/item/%E4%B8%8A%E6%B5%B7%E5%8A%A8%E7%89%A9%E5%9B%AD,zh,百度百科 devolve HTTP 403,recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-SH,https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%8A%A8%E7%89%A9%E5%9B%AD,zh,Wikipédia (zh e en): sem preço de ingresso nem visitantes por ano,sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-SH,https://shwzoo.techown.com/gwgp/,zh,Página de ingressos do 上海野生动物园 (aberta pela página oficial swap-shendi.com): só mostra o título; o preço carrega por script,sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,CN,CN-SH,https://www.tujia.com/zhoushan_gongyu/,zh,途家 redireciona para a página de login (passport.tujia.com); parei nesse site,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-SH,https://www.booking.com/searchresults.zh-cn.html?ss=%E6%9C%B1%E5%AE%B6%E5%B0%96&checkin=2027-07-17&checkout=2027-07-24&group_adults=2&group_children=2&age=2&age=8&no_rooms=1&selected_currency=CNY,zh,"Booking (朱家尖, 7 noites em julho de 2027, 2 adultos e 2 crianças): página vazia sem script",sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,CN,CN-SH,https://www.numbeo.com/cost-of-living/in/Ningbo?displayCurrency=CNY,en,"Numbeo 宁波: refeição barata 19 元 (15–25), 241 registros; usado só como referência (象山 é de 宁波)",nao_resolve,,,2026-11-12,188,Dinheiro para gastar nas férias,1
+outros,US,US-MED,https://salons.greatclips.com/us/tx/fort-worth/628-harrold-st/salon-services,en,"Outra unidade em Fort Worth, mais cara (US$ 23 adulto, US$ 21 criança)",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-MED,https://salons.greatclips.com/us/tx/fort-worth/7451-n-beach-st/salon-services,en,Página retornou 404,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-MED,https://booksy.com/en-us/409304_thee-xperience-barbershop-bernard-jordan_barber-shop_134610_fort-worth,en,"Barbearia de bairro via busca: US$ 25 homem/mulher e US$ 20 menino, acima da Great Clips",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+lazer,US,US-MED,https://www.planetfitness.com/gyms/fort-worth-e-lancaster-tx/offers,en,HTTP 403 na leitura da página; parei nesse site e usei o texto indexado pela busca,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-MED,https://fitnessconnection.com/join-now,en,"Rede texana barata, mas a página de planos só carrega com JavaScript; sites de terceiros dão US$ 10 a 20 sem data",sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-MED,https://cinemark.com/theatres/tx-fort-worth/cinemark-rave-ridgmar-13-and-xd,en,Página da sala carrega horários e preços só com JavaScript,sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-MED,https://www.marcustheatres.com/theatre-locations/movie-tavern-hulen,en,HTTP 403,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-MED,https://www.atomtickets.com/theaters/ridgmar-mall-13-and-xd/34623,en,HTTP 403,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-MED,https://www.fandango.com/amc-hulen-10-aaugx/theater-page,en,Horários e preços não carregam sem JavaScript,sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-MED,https://www.cinemark.com/movie-news/articles/movie-ticket-prices-guide,en,"Só média nacional (US$ 16,08 em 2025), sem preço da sala",nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-MED,https://www.dixiehousecafe.com/menu,en,Página sem conteúdo legível,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://www.pariscoffeeshop.net/,en,Certificado do site inválido; não lido,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://www.olsouthpancakehouse.com/menu,en,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://www.elfenix.com/menu,en,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://www.kincaidshamburgers.com/menu,en,Cardápio sem preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://www.chilis.com/menu/3-for-me,en,Preço só carrega com JavaScript,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://joets.com/,en,Erro de certificado / conexão fechada,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://www.mexicaninncafe.com/,en,Sem preço; cardápio só no sistema de pedidos que carrega com JavaScript,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://www.pulidos.com/menu,en,Certificado expirado; não lido,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-MED,https://tickets.fortworthzoo.org/webstore/shop/viewItems.aspx?CG=ga&C=tickets,en,HTTP 403 na loja de ingressos; usei a página de visita do site principal,recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-MED,https://www.fortworthzoo.org/dining-and-gift-shops,en,"Lista os restaurantes do zoo, sem preço",sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-MED,https://www.vrbo.com/vacation-rentals/usa/texas/gulf-coast/galveston,en,HTTP 429 (bloqueio por excesso de pedidos),recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-MED,https://www.airbnb.com/galveston-tx/stays?currency=USD,en,"Média de todas as casas (US$ 230/noite em julho), inclui casas grandes; preferi a média dos condos",nao_resolve,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-MED,"https://www.travelmath.com/driving-distance/from/Fort+Worth,+TX/to/Galveston,+TX",en,HTTP 403,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-MED,https://www.distance-cities.com/distance-fort-worth-tx-to-galveston-tx,en,HTTP 403,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-MED,https://ymcafw.org/swimming/group-lessons/,en,Página do YMCA sem preço; diretório de turmas vazio sem JavaScript,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-MED,https://www.fortworthtexas.gov/departments/parks/services/pools-and-aquatics/swimming-lessons,en,"Oferta pública de verão sem preço (curso de prevenção gratuito), anotada em observação",nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-MED,https://ymcafw.org/youth-sports/soccer/,en,Liga de futebol do YMCA sem taxa publicada,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-MED,https://www.i9sports.com/youth-soccer,en,HTTP 403,recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-MED,https://anc.apm.activecommunities.com/cityoffortworth/activity/search?onlineSiteId=0&locale=en-US&activity_select_param=2&activity_other_category_ids=37&viewMode=list,en,Inscrição das ligas da prefeitura só carrega com JavaScript,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-MED,https://www.academy.com/c/sports/soccer/soccer-shin-guards,en,Pediu verificação de humano (CAPTCHA); parei nesse site,recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-MED,https://www.decathlon.com/collections/soccer-shin-guards,en,HTTP 429,recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,US,US-NY,https://booksy.com/en-us/1315000_platinum-label-barbershop-and-parlor_barber-shop_30067_new-york-city,en,"Barbeiro móvel de luxo (corte a US$ 50-100), não é barbearia comum de bairro",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-NY,https://squareup.com/us/en/menu-pricing/salon-and-barber-shop-prices-in-brooklyn,en,"Médias de Brooklyn (masculino US$ 54, feminino US$ 90, infantil US$ 40) sem data nem método; usadas só como referência",nao_resolve,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-NY,https://www.thepricer.org/supercuts-prices/,en,"Busca por preço da Supercuts em Queens: só tabelas nacionais antigas (2023-2024), sem loja de NYC",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+lazer,US,US-NY,https://www.planetfitness.com/gyms/queens-wyckoff-ny/offers,en,HTTP 403 na leitura da página; parei no site,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-NY,https://www.planetfitness.com/gyms/queens-astoria-ny/offers,en,HTTP 403 de novo; preço tirado dos trechos da busca,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-NY,https://www.puregym.com/us/gyms/ny/brooklyn-5109-fourth-avenue,en,"PureGym (ex-Blink): menor plano US$ 19,99 exige 12 meses e só horário fora de pico; sem fidelidade US$ 33,99; mais cara que a Planet Fitness",nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-NY,https://www.atomtickets.com/theaters/regal-atlas-park/10000,en,HTTP 403 ao ler a página do Regal Atlas Park (Queens),recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-NY,https://www.cinemaclock.com/movie-theaters/cinemart-cinemas-forest-hills,en,Preços do Cinemart gravados em 2023 (US$ 12); substituídos pela tabela do próprio cinema,nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-NY,https://www.georgiadiner.com/,en,"HTTP 403 no site do Georgia Diner (Elmhurst, Queens)",recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-NY,https://www.belairediner.com/,en,Domínio do Bel Aire Diner (Astoria) está à venda; sem cardápio,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-NY,https://www.kelloggsdiner.com/,en,Domínio virou site de apostas; sem cardápio,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-NY,https://www.juniorscheesecake.com/pages/brooklyn,en,"Cardápio do Junior's só em PDF, que as regras não deixam baixar",nao_resolve,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-NY,https://squareup.com/us/en/menu-pricing/restaurant-prices-in-brooklyn,en,Página de preços de restaurante da Square não existe (404) para Brooklyn nem Queens,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-NY,https://lodging.wildwoodsnj.com/,en,Lista de 160 hotéis e motéis de Wildwood (NJ) sem tarifas,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-NY,https://lodging.wildwoodsnj.com/property/9772/beau-rivage-beach-resort,en,"Suítes com cozinha, mas sem tarifa na página",sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-NY,https://www.lollipopmotel.com/,en,HTTP 403 no site do Lollipop Motel (Wildwood Crest),recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-NY,https://caribbeanmotel.com/rooms/,en,Caribbean Motel (Wildwood Crest) não publica tarifas nem diz se há cozinha,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-NY,https://www.oceanholiday.com/,en,Domínio do Ocean Holiday Motor Inn está à venda,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-NY,https://www.panamericanhotel.com/,en,"Pan American Hotel (Wildwood Crest) tem quartos Efficiency com kitchenette, mas tarifa só no motor de reservas",sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-NY,https://armadamotel.com/,en,"Armada By-the-Sea tem suítes com kitchenette, sem tarifa na página",sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-NY,https://ymcanyc.org/programs/swimming-ymca/swim-lessons,en,Página geral de natação da YMCA sem preços; levou às páginas de inscrição,nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-NY,https://www.nycgovparks.org/programs/aquatics,en,Página do NYC Parks veio vazia; não verifiquei aula pública gratuita de natação,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-NY,https://www.walmart.com/search?q=youth+soccer+shin+guards,en,Walmart pediu verificação de robô (CAPTCHA); parei no site,recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-NY,https://www.nycgovparks.org/facilities/recreationcenters,en,Página dos centros de recreação do NYC Parks veio vazia,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,US,US-POBRE,https://salons.greatclips.com/us/tx/beaumont,en,Página de Great Clips para Beaumont TX não existe (404); redes não publicam preço por salão,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-POBRE,https://www.fresha.com/lvp/cost-cutters-dowlen-road-beaumont-MVDLeb,en,Cost Cutters de Beaumont no Fresha lista o serviço sem preço,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-POBRE,https://bestprosintown.com/tx/beaumont/best-little-hair-house-in-texas-,en,HTTP 403 ao tentar conferir a tabela da Best Little Hair House,recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-POBRE,https://fresha.com/lp/en/tt/children's-haircuts/in/us-beaumont,en,Fresha dá corte infantil em Beaumont a partir de US$ 30; mais caro que os salões de bairro do diretório,nao_resolve,,,2026-11-12,148,Corte de cabelo,1
+lazer,US,US-POBRE,https://www.planetfitness.com/gyms/beaumont-tx/offers,en,HTTP 403; preço Classic US$ 15/mês visto só no trecho do buscador,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-POBRE,https://www.cinemark.com/theatres/tx-beaumont/cinemark-beaumont-15-and-xd,en,Página da Cinemark carrega a tabela por script e não mostra preço,sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-POBRE,https://www.regmovies.com/theatres/regal-star-1639,en,HTTP 403,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-POBRE,https://www.bbtheatres.com/prices/,en,Tabela da B&B só aparece depois de escolher o cinema no site (script),sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-POBRE,https://fareharbor.com/embeds/book/gatorcountry/items/739667/?full-items=yes&flow=1658381,en,Página de venda de ingressos do Gator Country (FareHarbor) só carrega por script,sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-POBRE,https://www.houstonzoo.org/plan-your-visit/prices-and-discounts/,en,Zoológico de Houston (140 km) não mostra o preço do adulto na página,sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-POBRE,https://www.casaole.com/,en,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-POBRE,https://www.novrozskys.com/,en,HTTP 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-POBRE,https://www.allmenus.com/tx/beaumont/33766-cracker-barrel-old-country-store/menu/,en,Cardápio do Cracker Barrel de Beaumont sem preço,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-POBRE,https://www.galveston.com/hotels-condos/,en,Guia de Galveston lista hospedagens com cozinha mas sem diárias,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-POBRE,https://galvestontxbeachrental.com/casa-del-mar,en,Site de aluguel sem tabela de diárias,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-POBRE,https://www.vrbo.com/vacation-rentals/usa/texas/gulf-coast/galveston,en,HTTP 429,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",1
+lazer,US,US-POBRE,https://www.beaumonttexas.gov/,en,HTTP 403 no site da prefeitura de Beaumont (parques e piscinas),recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-POBRE,https://britishswimschool.com/locations/,en,Sem unidade em Beaumont ou Port Arthur,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-POBRE,https://www.ci.nederland.tx.us/departments/parks_recreation/swimming_pool.php,en,Piscina municipal de Nederland dá aulas de natação no verão sem preço na página,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-POBRE,https://nederland.recdesk.com/Community/Program,en,HTTP 403 no portal de programas de Nederland,recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-POBRE,https://www.portarthurtx.gov/,en,Conexão recusada,recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-POBRE,https://www.lamar.edu/,en,Site da Lamar University sem link para aulas de natação ou esportes infantis abertos ao público,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,US,US-RICO,https://salons.greatclips.com/us/mn/minneapolis/4620-nicollet-ave/salon-services,en,URL errada (404); a certa termina em -ave-s,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+lazer,US,US-RICO,https://www.planetfitness.com/gyms/minneapolis-northeast-mn,en,"Página da unidade respondeu 403 à leitura direta; preço tirado do trecho indexado na busca (Classic $15/mo, $49 startup fee)",recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-RICO,https://www.planetfitness.com/gyms/minneapolis-minnehaha-mn/offers,en,"403; o trecho indexado mostra também Classic sem fidelidade a $20/mo com adesão $29, oferta temporária, não usada",recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-RICO,https://www.showplaceicon.com/,en,403 na leitura direta,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-RICO,https://www.amctheatres.com/movie-theatres/states/minnesota/edina,en,403 na leitura direta; AMC Southdale 16 não teve preço,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-RICO,https://manntheatres.com/theatre/or/89/Edina-4,en,403 na leitura direta; a tabela de preços do Edina 4 veio do trecho indexado na busca,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-RICO,https://www.familyfuntwincities.com/cheap-movie-theaters-twin-cities/,en,Lista de cinemas baratos com preços verificados em jan/2023; serve só de comparação (Riverview $7-8),nao_resolve,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-RICO,https://www.toasttab.com/local/order/longfellow-grill,en,Cardápio on-line do Longfellow Grill no Toast respondeu 403,recusou_acesso,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-RICO,https://www.longfellowgrill.com/food-and-drink,en,"Cardápio só em PDF, que não pode ser baixado",sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-RICO,https://pizzaluce.com/menu/,en,Página do cardápio sem preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-RICO,https://mattsbar.com/,en,Site sem cardápio nem preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,1
+lazer,US,US-RICO,https://mnzoo.org/visit/admission/,en,"Minnesota Zoo (Apple Valley), provável atração paga mais visitada da região, respondeu 403",recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-RICO,https://www.zorbaz.com/,en,Restaurante típico da região dos lagos (Gull Lake/Nisswa) respondeu 403,recusou_acesso,,,2026-11-12,188,Dinheiro para gastar nas férias,1
+lazer,US,US-RICO,https://www.fossswimschool.com/,en,Escola de natação comum nas Twin Cities respondeu 403,recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-RICO,https://www.minneapolisparks.org/activities-events/water-activities/classes_lessons__clubs/,en,Aulas de natação do Park Board sem preço na página (inscrição em sistema à parte),sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-RICO,https://teamsideline.com/sites/minneapolisparks/content/11326/6U-8U-Fall-Sport-Leagues,en,Página da liga de futebol 6U-8U do Park Board respondeu 403,recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-RICO,https://www.ymcanorth.org/kid__teen_activities/sports/youth_sports_classes,en,"Aulas de futebol de 8 semanas (Southdale, Eagan), sem preço",sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-RICO,https://www.edinasoccer.org/,en,"Liga de outono K-8, sem preço",sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-RICO,https://www.walmart.com/search?q=youth+soccer+shin+guards,en,Pediu verificação de robô (CAPTCHA),recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-RURAL,https://m.facebook.com/thehistoricdevontheater/,en,Facebook bloqueou a leitura (página de navegador não suportado); post com US$ 6 só visto no resumo da busca,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-RURAL,https://devon-theatre.wheree.com/,en,HTTP 403,recusou_acesso,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-RURAL,https://www.bigscreen.com/Marquee.php?theater=8311&view=ticketprices,en,Cinema não informou preço ao guia,sem_o_dado,,,2026-11-12,182,"Cinema, teatro ou show",1
+lazer,US,US-RURAL,https://beefhouserolls.com/full-menu/early-bird-menu,en,Early Bird só até 18h de ter a sex; anotado como alternativa em observacao,nao_resolve,,,2026-11-12,184,Saída do casal,1
+outros,US,US-RURAL,https://www.fresha.com/lvp/rooted-salon-4th-street-covington-wX7JDG,en,"Salão de Covington com corte feminino, mas sem preço (só 'ligue para agendar')",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-RURAL,https://www.fresha.com/lvp/luxe22-mens-grooming-studio-perry-street-attica-jwE0WP,en,"Barbearia de Attica com corte masculino e infantil, sem preço",sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-RURAL,https://luxe22.square.site/shop/haircut-services/2,en,Loja Square da Luxe22 carrega os preços por JavaScript; a página lida não traz preço,sem_o_dado,,,2026-11-12,147,Corte de cabelo,1
+outros,US,US-RURAL,https://www.yelp.com/search?find_desc=Barbers&find_loc=Covington%2C+IN+47932,en,HTTP 403,recusou_acesso,,,2026-11-12,147,Corte de cabelo,1
+lazer,US,US-RURAL,https://gymdues.com/gyms/the-grind-fitness-center,en,Erro de conexão (TLS) em duas tentativas; a página teria o preço da academia de Attica,sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-RURAL,https://www.planetfitness.com/gyms/danville-il,en,HTTP 403,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-RURAL,https://www.planetfitness.com/gyms/lafayette-in,en,HTTP 403,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-RURAL,https://www.superpages.com/covington-in/west-loop-gym,en,HTTP 403,recusou_acesso,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-RURAL,https://danvilleymca.org/membership/,en,YMCA adulto US$ 51/mês + US$ 70 de adesão; fora do condado e não é a rede mais barata; anotado em observacao,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,1
+lazer,US,US-RURAL,https://www.in.gov/dnr/state-parks/recreation/entrance-fees/,en,Conexão recusada (ECONNREFUSED) pelo servidor do estado,recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-RURAL,https://www.columbianparkzoo.org/,en,"Conexão recusada (ECONNREFUSED); o site da prefeitura de Lafayette, no mesmo servidor, também",recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-RURAL,https://tickets.indyzoo.com/webstore/shop/viewitems.aspx?cg=ga&c=gatkt,en,HTTP 403 na loja de ingressos do Indianapolis Zoo,recusou_acesso,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-RURAL,https://www.indianainns.com/turkey-run-inn,en,Conexão caiu (ECONNRESET),sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-RURAL,https://www.stateparks.com/turkey_run_state_park_in_indiana.html,en,Não traz o valor da taxa de entrada,sem_o_dado,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),1
+lazer,US,US-RURAL,https://www.allmenus.com/in/michigan-city/11161-dennys/menu/,en,Cardápio do Denny's de Michigan City com preços velhos (©2023 ou antes),nao_resolve,,,2026-11-12,188,Dinheiro para gastar nas férias,1
+lazer,US,US-RURAL,https://www.swingbellys.com/,en,Domínio à venda; restaurante de praia sem cardápio on-line,sem_o_dado,,,2026-11-12,188,Dinheiro para gastar nas férias,1
+lazer,US,US-RURAL,https://lafayettefamilyymca.org/swimming-lessons-near-me/,en,Só preço de aula particular (4 x 30 min: US$ 130 não sócio); turma sem preço,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",1
+lazer,US,US-RURAL,https://danvilleymca.org/programs/sports-recreation/youth-indoor-soccer/,en,Futebol indoor infantil sem preço nem idade na página,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-RURAL,https://lafayettefamilyymca.org/youth-sports-sessions/,en,Esportes em sessões de 8 semanas; preço só no guia de programas,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+lazer,US,US-RURAL,https://www.walmart.com/search?q=youth+basketball+size+5,en,CAPTCHA (confirme que é humano); parei no site,recusou_acesso,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",1
+outros,CN,CN-SH,https://item.jd.com/100062845160.html,zh,"Página de produto do 京东 lida pelo terminal: só o esqueleto da página, sem preço (o preço vem por script)",sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-MED,https://item.jd.com/100062845160.html,zh,"Página de produto do 京东 lida pelo terminal: só o esqueleto da página, sem preço (o preço vem por script)",sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-RICO,https://item.jd.com/100062845160.html,zh,"Página de produto do 京东 lida pelo terminal: só o esqueleto da página, sem preço (o preço vem por script)",sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-POBRE,https://item.jd.com/100062845160.html,zh,"Página de produto do 京东 lida pelo terminal: só o esqueleto da página, sem preço (o preço vem por script)",sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-RURAL,https://item.jd.com/100062845160.html,zh,"Página de produto do 京东 lida pelo terminal: só o esqueleto da página, sem preço (o preço vem por script)",sem_o_dado,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-SH,https://www.gwdang.com/list/14040300,zh,购物党 (comparador) redirecionou para verificação por slider (slider/verify.html); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-MED,https://www.gwdang.com/list/14040300,zh,购物党 (comparador) redirecionou para verificação por slider (slider/verify.html); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-RICO,https://www.gwdang.com/list/14040300,zh,购物党 (comparador) redirecionou para verificação por slider (slider/verify.html); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-POBRE,https://www.gwdang.com/list/14040300,zh,购物党 (comparador) redirecionou para verificação por slider (slider/verify.html); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-RURAL,https://www.gwdang.com/list/14040300,zh,购物党 (comparador) redirecionou para verificação por slider (slider/verify.html); parei no site,recusou_acesso,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-SH,https://you.163.com/item/list?categoryId=1043000&subCategoryId=109249010,zh,As categorias de higiene do 网易严选 (口腔、面部、头发、身体护理) só têm aparelhos elétricos; nenhum produto de higiene comum,nao_resolve,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-MED,https://you.163.com/item/list?categoryId=1043000&subCategoryId=109249010,zh,As categorias de higiene do 网易严选 (口腔、面部、头发、身体护理) só têm aparelhos elétricos; nenhum produto de higiene comum,nao_resolve,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-RICO,https://you.163.com/item/list?categoryId=1043000&subCategoryId=109249010,zh,As categorias de higiene do 网易严选 (口腔、面部、头发、身体护理) só têm aparelhos elétricos; nenhum produto de higiene comum,nao_resolve,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-POBRE,https://you.163.com/item/list?categoryId=1043000&subCategoryId=109249010,zh,As categorias de higiene do 网易严选 (口腔、面部、头发、身体护理) só têm aparelhos elétricos; nenhum produto de higiene comum,nao_resolve,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-RURAL,https://you.163.com/item/list?categoryId=1043000&subCategoryId=109249010,zh,As categorias de higiene do 网易严选 (口腔、面部、头发、身体护理) só têm aparelhos elétricos; nenhum produto de higiene comum,nao_resolve,,,2026-11-12,129,Sabonete líquido de banho,2
+outros,CN,CN-SH,https://www.smzdm.com/p/139431051/,zh,O 什么值得买 (www.smzdm.com) passou a responder com CAPTCHA (TencentCaptcha) depois de ~25 páginas lidas; parei no site e não usei mais nenhuma página dele,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-MED,https://www.smzdm.com/p/139431051/,zh,O 什么值得买 (www.smzdm.com) passou a responder com CAPTCHA (TencentCaptcha) depois de ~25 páginas lidas; parei no site e não usei mais nenhuma página dele,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-RICO,https://www.smzdm.com/p/139431051/,zh,O 什么值得买 (www.smzdm.com) passou a responder com CAPTCHA (TencentCaptcha) depois de ~25 páginas lidas; parei no site e não usei mais nenhuma página dele,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-POBRE,https://www.smzdm.com/p/139431051/,zh,O 什么值得买 (www.smzdm.com) passou a responder com CAPTCHA (TencentCaptcha) depois de ~25 páginas lidas; parei no site e não usei mais nenhuma página dele,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-RURAL,https://www.smzdm.com/p/139431051/,zh,O 什么值得买 (www.smzdm.com) passou a responder com CAPTCHA (TencentCaptcha) depois de ~25 páginas lidas; parei no site e não usei mais nenhuma página dele,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-SH,https://www.maigoo.com/search/?q=名创优品,zh,A busca interna do 买购网 (maigoo) respondeu 403 ao terminal; usei só as páginas de marca abertas diretamente,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-MED,https://www.maigoo.com/search/?q=名创优品,zh,A busca interna do 买购网 (maigoo) respondeu 403 ao terminal; usei só as páginas de marca abertas diretamente,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-RICO,https://www.maigoo.com/search/?q=名创优品,zh,A busca interna do 买购网 (maigoo) respondeu 403 ao terminal; usei só as páginas de marca abertas diretamente,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-POBRE,https://www.maigoo.com/search/?q=名创优品,zh,A busca interna do 买购网 (maigoo) respondeu 403 ao terminal; usei só as páginas de marca abertas diretamente,recusou_acesso,,,2026-11-12,145,Perfume,2
+outros,CN,CN-RURAL,https://www.maigoo.com/search/?q=名创优品,zh,A busca interna do 买购网 (maigoo) respondeu 403 ao terminal; usei só as páginas de marca abertas diretamente,recusou_acesso,,,2026-11-12,145,Perfume,2
+lazer,CN,CN-SH,https://search.winxuan.com/search?keyword=活着 余华,zh,"A busca do 文轩网 monta os resultados por script; usei o 博库网, que traz preço no conteúdo da página",sem_o_dado,,,2026-11-12,204,Livro para adulto,2
+lazer,CN,CN-MED,https://search.winxuan.com/search?keyword=活着 余华,zh,"A busca do 文轩网 monta os resultados por script; usei o 博库网, que traz preço no conteúdo da página",sem_o_dado,,,2026-11-12,204,Livro para adulto,2
+lazer,CN,CN-RICO,https://search.winxuan.com/search?keyword=活着 余华,zh,"A busca do 文轩网 monta os resultados por script; usei o 博库网, que traz preço no conteúdo da página",sem_o_dado,,,2026-11-12,204,Livro para adulto,2
+lazer,CN,CN-POBRE,https://search.winxuan.com/search?keyword=活着 余华,zh,"A busca do 文轩网 monta os resultados por script; usei o 博库网, que traz preço no conteúdo da página",sem_o_dado,,,2026-11-12,204,Livro para adulto,2
+lazer,CN,CN-RURAL,https://search.winxuan.com/search?keyword=活着 余华,zh,"A busca do 文轩网 monta os resultados por script; usei o 博库网, que traz preço no conteúdo da página",sem_o_dado,,,2026-11-12,204,Livro para adulto,2
+lazer,CN,CN-SH,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 (versão móvel) sem preço no conteúdo lido; o preço vem por script,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,2
+lazer,CN,CN-MED,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 (versão móvel) sem preço no conteúdo lido; o preço vem por script,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,2
+lazer,CN,CN-RICO,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 (versão móvel) sem preço no conteúdo lido; o preço vem por script,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,2
+lazer,CN,CN-POBRE,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 (versão móvel) sem preço no conteúdo lido; o preço vem por script,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,2
+lazer,CN,CN-RURAL,https://vip.iqiyi.com/,zh,Página de assinatura do 爱奇艺 (versão móvel) sem preço no conteúdo lido; o preço vem por script,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,2
+lazer,CN,CN-SH,https://www.booking.com/searchresults.zh-cn.html?ss=Qingdao&checkin=2027-07-15&checkout=2027-07-22,zh,"Booking.com respondeu com página de verificação por script (HTTP 202, desafio anti-robô); parei no site",recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",2
+lazer,CN,CN-MED,https://www.booking.com/searchresults.zh-cn.html?ss=Qingdao&checkin=2027-07-15&checkout=2027-07-22,zh,"Booking.com respondeu com página de verificação por script (HTTP 202, desafio anti-robô); parei no site",recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",2
+lazer,CN,CN-RICO,https://www.booking.com/searchresults.zh-cn.html?ss=Qingdao&checkin=2027-07-15&checkout=2027-07-22,zh,"Booking.com respondeu com página de verificação por script (HTTP 202, desafio anti-robô); parei no site",recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",2
+lazer,CN,CN-POBRE,https://www.booking.com/searchresults.zh-cn.html?ss=Qingdao&checkin=2027-07-15&checkout=2027-07-22,zh,"Booking.com respondeu com página de verificação por script (HTTP 202, desafio anti-robô); parei no site",recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",2
+lazer,CN,CN-RURAL,https://www.booking.com/searchresults.zh-cn.html?ss=Qingdao&checkin=2027-07-15&checkout=2027-07-22,zh,"Booking.com respondeu com página de verificação por script (HTTP 202, desafio anti-robô); parei no site",recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",2
+lazer,CN,CN-SH,https://hznews.hangzhou.com.cn/sports/content/content_9325239.html,zh,"Notícia do curso gratuito de natação 黄龙 (Hangzhou, set/2026), sem preço de curso pago",nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",2
+lazer,CN,CN-MED,https://hznews.hangzhou.com.cn/sports/content/content_9325239.html,zh,"Notícia do curso gratuito de natação 黄龙 (Hangzhou, set/2026), sem preço de curso pago",nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",2
+lazer,CN,CN-RICO,https://hznews.hangzhou.com.cn/sports/content/content_9325239.html,zh,"Notícia do curso gratuito de natação 黄龙 (Hangzhou, set/2026), sem preço de curso pago",nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",2
+lazer,CN,CN-POBRE,https://hznews.hangzhou.com.cn/sports/content/content_9325239.html,zh,"Notícia do curso gratuito de natação 黄龙 (Hangzhou, set/2026), sem preço de curso pago",nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",2
+lazer,CN,CN-RURAL,https://hznews.hangzhou.com.cn/sports/content/content_9325239.html,zh,"Notícia do curso gratuito de natação 黄龙 (Hangzhou, set/2026), sem preço de curso pago",nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",2
+lazer,CN,CN-SH,https://trains.ctrip.com/trainbooking/zhengzhou-qingdao,zh,携程 trens pediu verificação (verify.ctrip.com); não contornado,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-MED,https://trains.ctrip.com/trainbooking/zhengzhou-qingdao,zh,携程 trens pediu verificação (verify.ctrip.com); não contornado,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-RICO,https://trains.ctrip.com/trainbooking/zhengzhou-qingdao,zh,携程 trens pediu verificação (verify.ctrip.com); não contornado,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-POBRE,https://trains.ctrip.com/trainbooking/zhengzhou-qingdao,zh,携程 trens pediu verificação (verify.ctrip.com); não contornado,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-RURAL,https://trains.ctrip.com/trainbooking/zhengzhou-qingdao,zh,携程 trens pediu verificação (verify.ctrip.com); não contornado,recusou_acesso,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-SH,https://hotels.ctrip.com/hotels/110910895.html,zh,Páginas de hotel da 携程 abrem sem diária,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-MED,https://hotels.ctrip.com/hotels/110910895.html,zh,Páginas de hotel da 携程 abrem sem diária,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-RICO,https://hotels.ctrip.com/hotels/110910895.html,zh,Páginas de hotel da 携程 abrem sem diária,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-POBRE,https://hotels.ctrip.com/hotels/110910895.html,zh,Páginas de hotel da 携程 abrem sem diária,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,CN,CN-RURAL,https://hotels.ctrip.com/hotels/110910895.html,zh,Páginas de hotel da 携程 abrem sem diária,sem_o_dado,,,2026-11-12,187,"Férias em hospedagem simples com cozinha, perto do mar, na alta temporada",3
+lazer,BR,BR-SP,https://help.netflix.com/en/node/24926,en,Página mostra só preços do Brasil,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,3
+lazer,BR,BR-MED,https://help.netflix.com/en/node/24926,en,Página mostra só preços do Brasil,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,3
+lazer,BR,BR-RICO,https://help.netflix.com/en/node/24926,en,Página mostra só preços do Brasil,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,3
+lazer,BR,BR-POBRE,https://help.netflix.com/en/node/24926,en,Página mostra só preços do Brasil,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,3
+lazer,BR,BR-RURAL,https://help.netflix.com/en/node/24926,en,Página mostra só preços do Brasil,sem_o_dado,,,2026-11-12,185,Assinatura de streaming,3
+outros,BR,BR-SP,https://www.decathlon.com.br/pesquisa?q=cortina%20box,pt,Sem cortina de box,sem_o_dado,,,2026-11-12,255,Cortina de box,3
+outros,BR,BR-MED,https://www.decathlon.com.br/pesquisa?q=cortina%20box,pt,Sem cortina de box,sem_o_dado,,,2026-11-12,255,Cortina de box,3
+outros,BR,BR-RICO,https://www.decathlon.com.br/pesquisa?q=cortina%20box,pt,Sem cortina de box,sem_o_dado,,,2026-11-12,255,Cortina de box,3
+outros,BR,BR-POBRE,https://www.decathlon.com.br/pesquisa?q=cortina%20box,pt,Sem cortina de box,sem_o_dado,,,2026-11-12,255,Cortina de box,3
+outros,BR,BR-RURAL,https://www.decathlon.com.br/pesquisa?q=cortina%20box,pt,Sem cortina de box,sem_o_dado,,,2026-11-12,255,Cortina de box,3
+outros,BR,BR-SP,https://www.amazon.com.br/Macac%C3%A3o-infantil-meninos-meninas-imperme%C3%A1vel/dp/B0B5T32H23,pt,Erro 503,nao_resolve,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-MED,https://www.amazon.com.br/Macac%C3%A3o-infantil-meninos-meninas-imperme%C3%A1vel/dp/B0B5T32H23,pt,Erro 503,nao_resolve,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-RICO,https://www.amazon.com.br/Macac%C3%A3o-infantil-meninos-meninas-imperme%C3%A1vel/dp/B0B5T32H23,pt,Erro 503,nao_resolve,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-POBRE,https://www.amazon.com.br/Macac%C3%A3o-infantil-meninos-meninas-imperme%C3%A1vel/dp/B0B5T32H23,pt,Erro 503,nao_resolve,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-RURAL,https://www.amazon.com.br/Macac%C3%A3o-infantil-meninos-meninas-imperme%C3%A1vel/dp/B0B5T32H23,pt,Erro 503,nao_resolve,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-SP,https://m.magazineluiza.com.br/busca/roupa+de+chuva/,pt,403,recusou_acesso,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-MED,https://m.magazineluiza.com.br/busca/roupa+de+chuva/,pt,403,recusou_acesso,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-RICO,https://m.magazineluiza.com.br/busca/roupa+de+chuva/,pt,403,recusou_acesso,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-POBRE,https://m.magazineluiza.com.br/busca/roupa+de+chuva/,pt,403,recusou_acesso,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-RURAL,https://m.magazineluiza.com.br/busca/roupa+de+chuva/,pt,403,recusou_acesso,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-SP,https://www.drogariaspacheco.com.br/capa-de-chuva-macaco-skip-hop-9138528/p,pt,Sem preço na página,sem_o_dado,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-MED,https://www.drogariaspacheco.com.br/capa-de-chuva-macaco-skip-hop-9138528/p,pt,Sem preço na página,sem_o_dado,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-RICO,https://www.drogariaspacheco.com.br/capa-de-chuva-macaco-skip-hop-9138528/p,pt,Sem preço na página,sem_o_dado,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-POBRE,https://www.drogariaspacheco.com.br/capa-de-chuva-macaco-skip-hop-9138528/p,pt,Sem preço na página,sem_o_dado,,,2026-11-12,87,Macacão impermeável,3
+outros,BR,BR-RURAL,https://www.drogariaspacheco.com.br/capa-de-chuva-macaco-skip-hop-9138528/p,pt,Sem preço na página,sem_o_dado,,,2026-11-12,87,Macacão impermeável,3
+lazer,BR,BR-SP,https://www.teamsideline.com/sites/minneapolisparks/content/9200/Soccer-Youth,en,Conexão recusada,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-MED,https://www.teamsideline.com/sites/minneapolisparks/content/9200/Soccer-Youth,en,Conexão recusada,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-RICO,https://www.teamsideline.com/sites/minneapolisparks/content/9200/Soccer-Youth,en,Conexão recusada,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-POBRE,https://www.teamsideline.com/sites/minneapolisparks/content/9200/Soccer-Youth,en,Conexão recusada,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-RURAL,https://www.teamsideline.com/sites/minneapolisparks/content/9200/Soccer-Youth,en,Conexão recusada,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-SP,https://ymcafw.org/youth-sports/soccer/,en,Sem taxa na página,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-MED,https://ymcafw.org/youth-sports/soccer/,en,Sem taxa na página,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-RICO,https://ymcafw.org/youth-sports/soccer/,en,Sem taxa na página,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-POBRE,https://ymcafw.org/youth-sports/soccer/,en,Sem taxa na página,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-RURAL,https://ymcafw.org/youth-sports/soccer/,en,Sem taxa na página,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,US,US-NY,https://www.in.gov/dnr/state-parks/rates-and-fees/,en,Conexão recusada; US$ 7 por veículo só em resumo de busca,nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),3
+lazer,US,US-MED,https://www.in.gov/dnr/state-parks/rates-and-fees/,en,Conexão recusada; US$ 7 por veículo só em resumo de busca,nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),3
+lazer,US,US-RICO,https://www.in.gov/dnr/state-parks/rates-and-fees/,en,Conexão recusada; US$ 7 por veículo só em resumo de busca,nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),3
+lazer,US,US-POBRE,https://www.in.gov/dnr/state-parks/rates-and-fees/,en,Conexão recusada; US$ 7 por veículo só em resumo de busca,nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),3
+lazer,US,US-RURAL,https://www.in.gov/dnr/state-parks/rates-and-fees/,en,Conexão recusada; US$ 7 por veículo só em resumo de busca,nao_resolve,,,2026-11-12,186,Passeio de um dia em família (entrada e comida),3
+lazer,BR,BR-SP,https://gymdues.com/gyms/the-grind-fitness-center,en,Erro de SSL,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-MED,https://gymdues.com/gyms/the-grind-fitness-center,en,Erro de SSL,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-RICO,https://gymdues.com/gyms/the-grind-fitness-center,en,Erro de SSL,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-POBRE,https://gymdues.com/gyms/the-grind-fitness-center,en,Erro de SSL,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-RURAL,https://gymdues.com/gyms/the-grind-fitness-center,en,Erro de SSL,nao_resolve,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-SP,https://www.themaxchallenge.com/?p=2796,en,"Outra empresa, sem Covington",sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-MED,https://www.themaxchallenge.com/?p=2796,en,"Outra empresa, sem Covington",sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-RICO,https://www.themaxchallenge.com/?p=2796,en,"Outra empresa, sem Covington",sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-POBRE,https://www.themaxchallenge.com/?p=2796,en,"Outra empresa, sem Covington",sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-RURAL,https://www.themaxchallenge.com/?p=2796,en,"Outra empresa, sem Covington",sem_o_dado,,,2026-11-12,181,Academia ou aula de atividade física,3
+lazer,BR,BR-SP,https://mpounders.infantswim.com/locations,en,ISR Beaumont sem preço,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",3
+lazer,BR,BR-MED,https://mpounders.infantswim.com/locations,en,ISR Beaumont sem preço,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",3
+lazer,BR,BR-RICO,https://mpounders.infantswim.com/locations,en,ISR Beaumont sem preço,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",3
+lazer,BR,BR-POBRE,https://mpounders.infantswim.com/locations,en,ISR Beaumont sem preço,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",3
+lazer,BR,BR-RURAL,https://mpounders.infantswim.com/locations,en,ISR Beaumont sem preço,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",3
+lazer,BR,BR-SP,https://pratiquefitness.com.br/en/natacao-infantil-em-bh-onde-fazer/,pt,Artigo de 2021 sem preço,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-MED,https://pratiquefitness.com.br/en/natacao-infantil-em-bh-onde-fazer/,pt,Artigo de 2021 sem preço,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-RICO,https://pratiquefitness.com.br/en/natacao-infantil-em-bh-onde-fazer/,pt,Artigo de 2021 sem preço,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-POBRE,https://pratiquefitness.com.br/en/natacao-infantil-em-bh-onde-fazer/,pt,Artigo de 2021 sem preço,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-RURAL,https://pratiquefitness.com.br/en/natacao-infantil-em-bh-onde-fazer/,pt,Artigo de 2021 sem preço,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",3
+lazer,BR,BR-SP,https://cardapio.menu/restaurants/capivari/dom-joao,pt,Cardápio sem preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,3
+lazer,BR,BR-MED,https://cardapio.menu/restaurants/capivari/dom-joao,pt,Cardápio sem preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,3
+lazer,BR,BR-RICO,https://cardapio.menu/restaurants/capivari/dom-joao,pt,Cardápio sem preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,3
+lazer,BR,BR-POBRE,https://cardapio.menu/restaurants/capivari/dom-joao,pt,Cardápio sem preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,3
+lazer,BR,BR-RURAL,https://cardapio.menu/restaurants/capivari/dom-joao,pt,Cardápio sem preços,sem_o_dado,,,2026-11-12,183,Comer fora com amigos ou colegas,3
+outros,CN,CN-SH,https://www.maigoo.com/brand/product_17091.html,zh,"UNIQLO: só camisa adulta (199), nada infantil",sem_o_dado,,,2026-11-12,108,Camisa,4
+outros,CN,CN-MED,https://www.maigoo.com/brand/product_17091.html,zh,"UNIQLO: só camisa adulta (199), nada infantil",sem_o_dado,,,2026-11-12,108,Camisa,4
+outros,CN,CN-RICO,https://www.maigoo.com/brand/product_17091.html,zh,"UNIQLO: só camisa adulta (199), nada infantil",sem_o_dado,,,2026-11-12,108,Camisa,4
+outros,CN,CN-POBRE,https://www.maigoo.com/brand/product_17091.html,zh,"UNIQLO: só camisa adulta (199), nada infantil",sem_o_dado,,,2026-11-12,108,Camisa,4
+outros,CN,CN-RURAL,https://www.maigoo.com/brand/product_17091.html,zh,"UNIQLO: só camisa adulta (199), nada infantil",sem_o_dado,,,2026-11-12,108,Camisa,4
+outros,CN,CN-SH,https://www.maigoo.com/search/?q=梳子,zh,HTTP 403,recusou_acesso,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-MED,https://www.maigoo.com/search/?q=梳子,zh,HTTP 403,recusou_acesso,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-RICO,https://www.maigoo.com/search/?q=梳子,zh,HTTP 403,recusou_acesso,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-POBRE,https://www.maigoo.com/search/?q=梳子,zh,HTTP 403,recusou_acesso,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-RURAL,https://www.maigoo.com/search/?q=梳子,zh,HTTP 403,recusou_acesso,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-SH,https://www.miniso.cn/,zh,Sem escova nem preço na página,sem_o_dado,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-MED,https://www.miniso.cn/,zh,Sem escova nem preço na página,sem_o_dado,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-RICO,https://www.miniso.cn/,zh,Sem escova nem preço na página,sem_o_dado,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-POBRE,https://www.miniso.cn/,zh,Sem escova nem preço na página,sem_o_dado,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-RURAL,https://www.miniso.cn/,zh,Sem escova nem preço na página,sem_o_dado,,,2026-11-12,150,Escova de cabelo,4
+outros,CN,CN-SH,https://www.watsons.com.cn/,zh,Site sem lista de produtos nem preços (só app),sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-MED,https://www.watsons.com.cn/,zh,Site sem lista de produtos nem preços (só app),sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-RICO,https://www.watsons.com.cn/,zh,Site sem lista de produtos nem preços (só app),sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-POBRE,https://www.watsons.com.cn/,zh,Site sem lista de produtos nem preços (só app),sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-RURAL,https://www.watsons.com.cn/,zh,Site sem lista de produtos nem preços (só app),sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-SH,https://www.maigoo.com/product/specs_19273.html,zh,Lista infantil sem nomes nem preços,sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-MED,https://www.maigoo.com/product/specs_19273.html,zh,Lista infantil sem nomes nem preços,sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-RICO,https://www.maigoo.com/product/specs_19273.html,zh,Lista infantil sem nomes nem preços,sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-POBRE,https://www.maigoo.com/product/specs_19273.html,zh,Lista infantil sem nomes nem preços,sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-RURAL,https://www.maigoo.com/product/specs_19273.html,zh,Lista infantil sem nomes nem preços,sem_o_dado,,,2026-11-12,151,Elástico de cabelo,4
+outros,CN,CN-SH,https://www.maigoo.com/maigoo/632qz_index.html,zh,Sem navegação para 镊子,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-MED,https://www.maigoo.com/maigoo/632qz_index.html,zh,Sem navegação para 镊子,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-RICO,https://www.maigoo.com/maigoo/632qz_index.html,zh,Sem navegação para 镊子,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-POBRE,https://www.maigoo.com/maigoo/632qz_index.html,zh,Sem navegação para 镊子,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-RURAL,https://www.maigoo.com/maigoo/632qz_index.html,zh,Sem navegação para 镊子,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-SH,https://you.163.com/,zh,Página inicial sem produtos nem preços,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-MED,https://you.163.com/,zh,Página inicial sem produtos nem preços,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-RICO,https://you.163.com/,zh,Página inicial sem produtos nem preços,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-POBRE,https://you.163.com/,zh,Página inicial sem produtos nem preços,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-RURAL,https://you.163.com/,zh,Página inicial sem produtos nem preços,sem_o_dado,,,2026-11-12,155,Tesoura de unha e pinça,4
+outros,CN,CN-SH,https://www.maigoo.com/product/list_12324.html,zh,"Só calamina, sem 灭虱",sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-MED,https://www.maigoo.com/product/list_12324.html,zh,"Só calamina, sem 灭虱",sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-RICO,https://www.maigoo.com/product/list_12324.html,zh,"Só calamina, sem 灭虱",sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-POBRE,https://www.maigoo.com/product/list_12324.html,zh,"Só calamina, sem 灭虱",sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-RURAL,https://www.maigoo.com/product/list_12324.html,zh,"Só calamina, sem 灭虱",sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-SH,https://www.maigoo.com/product/list_2409.html,zh,Sem 灭虱/百部酊,sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-MED,https://www.maigoo.com/product/list_2409.html,zh,Sem 灭虱/百部酊,sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-RICO,https://www.maigoo.com/product/list_2409.html,zh,Sem 灭虱/百部酊,sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-POBRE,https://www.maigoo.com/product/list_2409.html,zh,Sem 灭虱/百部酊,sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-RURAL,https://www.maigoo.com/product/list_2409.html,zh,Sem 灭虱/百部酊,sem_o_dado,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-SH,https://www.111.com.cn/search/search.action?keyWord=灭虱,zh,HTTP 403,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-MED,https://www.111.com.cn/search/search.action?keyWord=灭虱,zh,HTTP 403,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-RICO,https://www.111.com.cn/search/search.action?keyWord=灭虱,zh,HTTP 403,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-POBRE,https://www.111.com.cn/search/search.action?keyWord=灭虱,zh,HTTP 403,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-RURAL,https://www.111.com.cn/search/search.action?keyWord=灭虱,zh,HTTP 403,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-SH,https://m.111.com.cn/item/51736139.html,zh,HTTP 403; preço 11.1 só no resumo da busca,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-MED,https://m.111.com.cn/item/51736139.html,zh,HTTP 403; preço 11.1 só no resumo da busca,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-RICO,https://m.111.com.cn/item/51736139.html,zh,HTTP 403; preço 11.1 só no resumo da busca,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-POBRE,https://m.111.com.cn/item/51736139.html,zh,HTTP 403; preço 11.1 só no resumo da busca,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+outros,CN,CN-RURAL,https://m.111.com.cn/item/51736139.html,zh,HTTP 403; preço 11.1 só no resumo da busca,recusou_acesso,,,2026-11-12,162,Pente e repelente de piolho,4
+lazer,CN,CN-SH,https://www.ikea.cn/cn/zh/search/products/?q=气球,zh,Busca de balões sem resultado,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-MED,https://www.ikea.cn/cn/zh/search/products/?q=气球,zh,Busca de balões sem resultado,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-RICO,https://www.ikea.cn/cn/zh/search/products/?q=气球,zh,Busca de balões sem resultado,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-POBRE,https://www.ikea.cn/cn/zh/search/products/?q=气球,zh,Busca de balões sem resultado,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-RURAL,https://www.ikea.cn/cn/zh/search/products/?q=气球,zh,Busca de balões sem resultado,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-SH,https://www.ikea.cn/cn/zh/cat/party-supplies-and-decorations/,zh,Página em manutenção,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-MED,https://www.ikea.cn/cn/zh/cat/party-supplies-and-decorations/,zh,Página em manutenção,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-RICO,https://www.ikea.cn/cn/zh/cat/party-supplies-and-decorations/,zh,Página em manutenção,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-POBRE,https://www.ikea.cn/cn/zh/cat/party-supplies-and-decorations/,zh,Página em manutenção,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-RURAL,https://www.ikea.cn/cn/zh/cat/party-supplies-and-decorations/,zh,Página em manutenção,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-SH,http://www.miniso.cn/product/index.html,zh,Sem artigos de festa nem preços,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-MED,http://www.miniso.cn/product/index.html,zh,Sem artigos de festa nem preços,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-RICO,http://www.miniso.cn/product/index.html,zh,Sem artigos de festa nem preços,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-POBRE,http://www.miniso.cn/product/index.html,zh,Sem artigos de festa nem preços,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-RURAL,http://www.miniso.cn/product/index.html,zh,Sem artigos de festa nem preços,sem_o_dado,,,2026-11-12,195,"Aniversário da própria criança (presentes, bolo e festa simples)",4
+lazer,CN,CN-SH,https://apps.apple.com/cn/app/id1011475836,zh,404,sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-MED,https://apps.apple.com/cn/app/id1011475836,zh,404,sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-RICO,https://apps.apple.com/cn/app/id1011475836,zh,404,sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-POBRE,https://apps.apple.com/cn/app/id1011475836,zh,404,sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-RURAL,https://apps.apple.com/cn/app/id1011475836,zh,404,sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-SH,https://apps.apple.com/cn/app/%E6%B4%AA%E6%81%A9%E6%8B%BC%E9%9F%B3-%E5%84%BF%E7%AB%A5%E8%B6%A3%E5%91%B3%E6%8B%BC%E9%9F%B3%E6%8B%BC%E8%AF%BB/id1460344926,zh,"洪恩拼音: só trimestral 98/anual 198, sem mensal",sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-MED,https://apps.apple.com/cn/app/%E6%B4%AA%E6%81%A9%E6%8B%BC%E9%9F%B3-%E5%84%BF%E7%AB%A5%E8%B6%A3%E5%91%B3%E6%8B%BC%E9%9F%B3%E6%8B%BC%E8%AF%BB/id1460344926,zh,"洪恩拼音: só trimestral 98/anual 198, sem mensal",sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-RICO,https://apps.apple.com/cn/app/%E6%B4%AA%E6%81%A9%E6%8B%BC%E9%9F%B3-%E5%84%BF%E7%AB%A5%E8%B6%A3%E5%91%B3%E6%8B%BC%E9%9F%B3%E6%8B%BC%E8%AF%BB/id1460344926,zh,"洪恩拼音: só trimestral 98/anual 198, sem mensal",sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-POBRE,https://apps.apple.com/cn/app/%E6%B4%AA%E6%81%A9%E6%8B%BC%E9%9F%B3-%E5%84%BF%E7%AB%A5%E8%B6%A3%E5%91%B3%E6%8B%BC%E9%9F%B3%E6%8B%BC%E8%AF%BB/id1460344926,zh,"洪恩拼音: só trimestral 98/anual 198, sem mensal",sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-RURAL,https://apps.apple.com/cn/app/%E6%B4%AA%E6%81%A9%E6%8B%BC%E9%9F%B3-%E5%84%BF%E7%AB%A5%E8%B6%A3%E5%91%B3%E6%8B%BC%E9%9F%B3%E6%8B%BC%E8%AF%BB/id1460344926,zh,"洪恩拼音: só trimestral 98/anual 198, sem mensal",sem_o_dado,,,2026-11-12,202,Assinatura de jogo online,4
+lazer,CN,CN-SH,https://www.baidu.com/s?wd=上海+婴儿游泳+单次+价格+游泳馆+儿童票,zh,百度 redireciona para CAPTCHA; parei,recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-SH,https://sh.bendibao.com/tour/,zh,本地宝 Xangai: sem preço de piscina nem de parque infantil,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-SH,https://www.yzwb.net/news/sh/202507/t20250724_240813.html,zh,"Imprensa local: só ingresso de Joypolis (criança 98), nada de piscina nem de 2 anos",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-SH,https://tyj.sh.gov.cn/,zh,Bureau de Esportes de Xangai: sem tabela de preço de piscina na página inicial,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-SH,https://gs.ctrip.com/html5/you/sight/shanghai2/5051344.html,zh,"携程 redireciona para m.ctrip.com, que devolveu HTTP 432 em páginas irmãs; parei",recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-MED,https://zz.bendibao.com/,zh,"本地宝 Zhengzhou: sem preço de piscina, 婴儿游泳 ou 儿童乐园",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-MED,https://www.dahepiao.com/lvyounews1/20251017534147.html,zh,"Fonte alternativa (大河票务网): 韩汤汇 spa com piscina, adulto 39, <90 cm grátis; não é piscina pública",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-MED,https://www.zhengzhou.gov.cn/,zh,Prefeitura de Zhengzhou: sem tabela de preço de piscina ou parque,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-MED,https://m.bendibao.com/show869244.html,zh,"Tabela de piscinas é de Shenzhen, não de Zhengzhou",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RICO,https://www.sogou.com/web?query=杭州+游泳馆+儿童票+价格+体育中心,zh,搜狗 pede CAPTCHA; parei,recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RICO,https://hz.bendibao.com/,zh,本地宝 Hangzhou: sem preço de piscina nem de 儿童乐园,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RICO,https://www.hangzhou.gov.cn/,zh,Governo de Hangzhou: sem tabela de preço de piscina ou parque,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RICO,https://www.sina.cn/gc/article/nitwrav6862841.html,zh,"Fonte alternativa (Sina): só 宋城 (adulto 320, <1,2 m grátis); não é atividade infantil semanal",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RICO,https://travel.sina.cn/2026-09-08/detail-iniqzxcn9927055.d.html,zh,HTTP 404; era o artigo sobre 烂苹果乐园,nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-POBRE,https://hs.bendibao.com/,zh,本地宝 Hengshui: sem preço de piscina nem de parque infantil,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-POBRE,https://www.hengshui.gov.cn/,zh,Prefeitura de Hengshui: fetch falhou sem resposta,nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-POBRE,https://hs.hebccw.cn/,zh,"Fonte alternativa (imprensa de Hebei, Hengshui): só obras de quadras; sem preços",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-POBRE,https://www.bing.com/search?q=衡水+游泳馆,zh,Mecanismo de busca devolveu anúncios sem relação; sem resultado utilizável,nao_resolve,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RURAL,https://www.bing.com/search?q=郯城+游泳馆+收费+儿童,zh,Busca devolveu anúncios sem relação com Tancheng,sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RURAL,https://linyi.bendibao.com/,zh,"本地宝 Linyi (prefeitura de nível superior): só景区 e温泉, sem piscina pública",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RURAL,https://www.dahepiao.com/lvyounews1/20241113495033.html,zh,"小黄鸭主题乐园: adulto 19,9; 1 adulto+1 criança 49,9; preço de criança não listado",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RURAL,https://www.dahepiao.com/lvyounews1/20241009491219.html,zh,"凤凰欢乐大世界: 水世界adulto 25,8, criança 19,9 'a partir de'; mais caro como conjunto",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-RURAL,https://gs.ctrip.com/html5/you/sight/tancheng2908/133550048.html,zh,携程 redireciona para m.ctrip.com; HTTP 432 em página irmã; parei,recusou_acesso,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,CN,CN-SH,https://tyj.sh.gov.cn/,zh,"Portal do 体育局 de Xangai: só notícias, sem preço de 少儿游泳/足球",sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-SH,https://shpt.gov.cn/xlxxcx-tyxxcx-tyj/20171102/271602.html,zh,Escola de natação juvenil do distrito Putuo (fonte alternativa): 404,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-SH,https://www.shsyc.com/,zh,Centro de atividades juvenis de Xangai: certificado expirado,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-SH,https://m.bendibao.com/show865875.html,zh,"Preços de natação infantil são de Shenzhen 2021, não de Xangai",sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-MED,https://www.zhengzhou.gov.cn/,zh,Portal municipal de Zhengzhou sem preço de cursos infantis,sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-MED,https://m.bendibao.com/show865875.html,zh,"Resultado é de Shenzhen, não de Zhengzhou",sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-POBRE,https://www.hengshui.gov.cn/,zh,Portal de Hengshui não abriu,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-POBRE,http://tyj.hengshui.gov.cn/,zh,体育局 de Hengshui não abriu,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-POBRE,http://www.hengshui.gov.cn/col/col1/index.html,zh,Página municipal não abriu,nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-RURAL,https://www.linyi.gov.cn/,zh,"Portal de Linyi (cidade de nível de prefeitura, fonte alternativa): sem preço de 少儿培训",sem_o_dado,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,CN,CN-RURAL,http://www.tancheng.gov.cn/,zh,"Site de Tancheng com certificado de outro domínio, não abre",nao_resolve,,,2026-11-12,199,"Duas atividades na semana (por exemplo natação e um esporte coletivo), com o material",4
+lazer,BR,BR-POBRE,https://www.itacoatiara.am.gov.br/,pt,"Site da prefeitura: sem preço de parque, brinquedoteca ou natação de bebê",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4
+lazer,BR,BR-POBRE,https://www.sesc-am.com.br/,pt,"Sesc AM (Manaus, alternativa): sem natação infantil nem preço",sem_o_dado,,,2026-11-12,193,"Atividade paga (natação, brinquedoteca, parque pago)",4

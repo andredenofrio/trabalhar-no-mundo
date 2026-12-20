@@ -1,0 +1,43 @@
+lugar,versao,peso,componente,tipo,de,ate,preco,unidade,periodo,fator_2025,fonte_id,nota
+BR-SP,1,1,agua,minimo,0,10,40.42,m3,2026-01,0.942413,br-sabesp-comunicado-0126,"Tabela 1 do Comunicado 01/26, Residencial; a de 2025 é esta dividida pelo reajuste uniforme de 6,1106% da Deliberação Arsesp nº 1.749/2025 (fator 1 ÷ 1,061106)"
+BR-SP,1,1,esgoto,minimo,0,10,40.42,m3,2026-01,0.942413,br-sabesp-comunicado-0126,
+BR-SP,1,1,agua,faixa,10,20,6.40,m3,2026-01,0.942413,br-sabesp-comunicado-0126,"De 11 a 20 m³, inventário (por_que)"
+BR-SP,1,1,esgoto,faixa,10,20,6.40,m3,2026-01,0.942413,br-sabesp-comunicado-0126,
+BR-MED,1,1,agua,minimo,0,10,31.00,m3,2025-04,1,br-arespcj-611,"Anexo I da Resolução ARES-PCJ nº 611/2025, em vigor desde abril de 2025"
+BR-MED,1,1,esgoto,minimo,0,10,27.90,m3,2025-04,1,br-arespcj-611,
+BR-MED,1,1,agua_esgoto,faixa,10,20,9.48,m3,2025-04,1,br-arespcj-611,"De 11 a 20 m³, água e esgoto juntos (inventário, por_que)"
+BR-RICO,1,1,agua,fixo,,,22.60,m3,2025-01,1,br-arsae-197-2024,"Tabela Residencial da Resolução Arsae-MG nº 197/2024, vigente em 2025"
+BR-RICO,1,1,agua,faixa,0,5,2.34,m3,2025-01,1,br-arsae-197-2024,
+BR-RICO,1,1,agua,faixa,5,10,4.987,m3,2025-01,1,br-arsae-197-2024,
+BR-RICO,1,1,agua,faixa,10,15,7.727,m3,2025-01,1,br-arsae-197-2024,
+BR-RICO,1,1,esgoto,fixo,,,16.71,m3,2025-01,1,br-arsae-197-2024,
+BR-RICO,1,1,esgoto,faixa,0,5,1.73,m3,2025-01,1,br-arsae-197-2024,
+BR-RICO,1,1,esgoto,faixa,5,10,3.690,m3,2025-01,1,br-arsae-197-2024,
+BR-RICO,1,1,esgoto,faixa,10,15,5.718,m3,2025-01,1,br-arsae-197-2024,
+BR-POBRE,1,1,agua,faixa,0,,6.28,m3,2020,,cesta-snis-itacoatiara,"Tarifa média de água do SAAE de Itacoatiara no SNIS 2020 (receita ÷ volume faturado, todas as categorias e faixas), corrigida pelo IPCA; a tabela do SAAE não abriu; só água: a coleta de esgoto é 0%"
+BR-RURAL,1,1,agua,minimo,0,10,61.77,m3,2025-04,1,br-arpe-compesa-2025,"Resolução ARPE nº 289/2025; só água: 16,9% das casas de Bom Jardim estão na rede de esgoto (Censo 2022)"
+BR-RURAL,1,1,agua,faixa,10,20,7.09,m3,2025-04,1,br-arpe-compesa-2025,
+US-NY,1,0.5,agua_esgoto,faixa,0,,12.61,ccf,2025-01,1,us-nyc-tarifa-agua,"Ano fiscal 2025 (até 30/06/2025): água US$ 4,87 mais esgoto US$ 7,74 por 100 pés cúbicos; vale de janeiro a junho"
+US-NY,2,0.5,agua_esgoto,faixa,0,,13.07,ccf,2025-07,1,us-nyc-tarifa-agua,"Desde 1/7/2025 (inventário, por_que); vale de julho a dezembro"
+US-NY,1,0.5,agua_esgoto,piso,,,38.66,ccf,2025-01,1,cesta-nyc-311-agua,"Cobrança mínima de US$ 1,27 por dia (água US$ 0,49 mais esgoto de 159%), igual desde 2013-14: US$ 38,66 num mês médio"
+US-NY,2,0.5,agua_esgoto,piso,,,38.66,ccf,2025-07,1,cesta-nyc-311-agua,
+US-MED,1,1,agua,fixo,,,13.75,ccf,2026-01,,us-fw-tarifa-agua,"Fort Worth, tarifas de 2026 (as de 2025 não abriram); hidrômetro de 5/8 de polegada"
+US-MED,1,1,esgoto,fixo,,,7.90,ccf,2026-01,,us-fw-tarifa-agua,
+US-MED,1,1,agua,faixa,0,6,2.28,ccf,2026-01,,us-fw-tarifa-agua,
+US-MED,1,1,agua,faixa,6,,3.19,ccf,2026-01,,us-fw-tarifa-agua,
+US-MED,1,1,esgoto,faixa,0,,4.30,ccf,2026-01,,us-fw-tarifa-agua,"O esgoto é cobrado pela média do inverno; aqui, pelo mesmo volume"
+US-RICO,1,1,agua,fixo,,,10.50,ccf,2025-01,1,us-mpls-tarifa-agua,"Minneapolis, 2025; hidrômetro de 5/8 de polegada"
+US-RICO,1,1,esgoto,fixo,,,8.80,ccf,2025-01,1,us-mpls-tarifa-agua,
+US-RICO,1,1,agua,faixa,0,,3.82,ccf,2025-01,1,us-mpls-tarifa-agua,
+US-RICO,1,1,esgoto,faixa,0,,5.63,ccf,2025-01,1,us-mpls-tarifa-agua,
+US-RICO,1,1,agua,percentual,,,9.025,ccf,2025-01,1,us-mpls-tarifa-agua,"Imposto sobre a água, só sobre o volume de água (a página não diz se vale para a taxa fixa)"
+US-POBRE,1,1,agua,minimo,0,1,16.79,kgal,2025,1,us-iheart-beaumont-agua,Beaumont: igual de outubro de 2024 a setembro de 2026 (nota da prefeitura); só água; o esgoto vem na versão 2
+US-POBRE,1,1,agua,faixa,1,,5.68,kgal,2025,1,us-iheart-beaumont-agua,
+US-RURAL,1,1,agua,fixo,,,58.61,kgal,2025-01,1,us-iurc-water-2025,"Conta média de 4.000 galões (15,1 m³) das prestadoras reguladas de Indiana em 1º de janeiro de 2025 (IURC), usada nas duas famílias: as tarifas de Attica e Covington, municipais, não foram achadas; sem esgoto"
+CN-SH,1,1,agua_esgoto,faixa,0,,4.05,m3,2025,1,cn-sh-fgw-water-2021,"1ª faixa (até 220 m³ por ano), em vigor desde 01/11/2021: 2,25 de água mais 2,00 de esgoto sobre 90% do volume"
+CN-MED,1,1,agua_esgoto,faixa,0,,4.40,m3,2025,1,cn-zz-water-2016,"1ª faixa, em vigor desde 01/01/2017"
+CN-RICO,1,1,agua_esgoto,faixa,0,,2.90,m3,2025,1,cn-hz-water-2014,"1ª faixa (até 216 m³ por ano), em vigor desde 01/01/2015, com 1,00 de esgoto"
+CN-POBRE,1,1,agua,faixa,0,10,4.46,m3,2019,,cn-hs-water-2018,"1ª faixa, com a taxa de recurso hídrico; preço de 2019, o último do plano oficial; sem esgoto, que falta"
+CN-POBRE,1,1,agua,faixa,10,,6.69,m3,2019,,cn-hs-water-2018,"2ª faixa a 1,5 vez a 1ª (inventário, limites); conta própria"
+CN-RURAL,1,1,agua,faixa,0,,1.65,m3,2025,1,cn-tc-water-rural-2023,"Preço rural de 郯城县, sem faixas nem esgoto; texto publicado como proposta em 2023"
+US-POBRE,2,1,esgoto,fixo,,,36.99,kgal,2026-11,,cesta-us-beaumont-esgoto,"Esgoto residencial de Beaumont, fixo por mês, de agregador que cita o orçamento da cidade; não conferido na prefeitura"

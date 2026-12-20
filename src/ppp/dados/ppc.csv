@@ -1,0 +1,7 @@
+pais,ano,ppc,cambio,fonte_id
+BR,2021,2.379,5.3958,ppp-imf-weo-2026-10;ppp-fred-dexbzus
+BR,2025,2.555,5.5891,ppp-imf-weo-2026-10;ppp-fred-dexbzus
+CN,2021,3.987,6.4508,ppp-imf-weo-2026-10;ppp-fred-dexchus
+CN,2025,3.398,7.1875,ppp-imf-weo-2026-10;ppp-fred-dexchus
+US,2021,1,1,ppp-imf-weo-2026-10
+US,2025,1,1,ppp-imf-weo-2026-10

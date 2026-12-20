@@ -1,0 +1,13 @@
+# O estado de execução do unlazy fica fora do git. O plano, os critérios e o log
+# entram, porque o contêiner da sessão na nuvem é apagado depois do uso.
+.unlazy/*
+!.unlazy/dwwf-f1/
+.unlazy/dwwf-f1/*
+!.unlazy/dwwf-f1/PLAN.md
+!.unlazy/dwwf-f1/GATES.md
+!.unlazy/dwwf-f1/gates/
+!.unlazy/dwwf-f1/status.log
+.unlazy-hook-state.json
+.claude/settings.local.json
+node_modules/
+

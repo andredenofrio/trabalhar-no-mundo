@@ -1,0 +1,256 @@
+arquivo,coluna,definicao,unidade,tipo_dado
+data/basket.csv,recorte,Lugar da linha (código de contract/lugares.csv),não se aplica,codigo
+data/basket.csv,familia,ref4: 2 adultos e crianças de 2 e 8 anos; adulto1: um adulto sozinho,não se aplica,codigo
+data/basket.csv,item,"Item da cesta: comida, moradia, saude, educacao, creche, transporte, energia, agua, comunicacao, outros, lazer ou reserva",não se aplica,codigo
+data/basket.csv,requisito,"O requisito material da linha e a regra que o fixa, com a emenda que a decidiu",não se aplica,texto
+data/basket.csv,quantidade,"Quantidade por mês do requisito, na unidade da coluna unidade",a da coluna unidade,numero
+data/basket.csv,unidade,Unidade da quantidade,não se aplica,texto
+data/basket.csv,preco_unit,"Preço por unidade, já levado a 2025",moeda local de 2025 por unidade,numero
+data/basket.csv,custo_mensal,Custo da linha por mês: quantidade vezes preço,"moeda local por mês, em dinheiro de 2025",numero
+data/basket.csv,fonte_id,Fonte do preço (tabelas fontes),não se aplica,codigo
+data/basket.csv,variante,Vazio no resultado principal; aluguel ou lazer_completo quando a linha substitui o item do principal nesse cenário,não se aplica,codigo
+data/basket.csv,trabalhadores,Vazio quando a linha vale para a família com 1 e com 2 trabalhadores; 1 ou 2 quando depende disso,pessoas,numero
+data/basket.csv,periodo,Período do preço original,AAAA ou AAAA-MM,data
+data/basket.csv,fator_2025,"Fator que leva o preço do período a 2025, pelo índice de preços do país (IPCA, CPI do NBS, CPI-U)",razão,numero
+data/basket.csv,tipo_dado,"observado, estimativa_oficial, estimativa_terceiros, conta_propria ou hipotese",não se aplica,codigo
+data/basket.csv,limites,Limites conhecidos da linha e o efeito provável,não se aplica,texto
+data/buscas.csv,indicador,"Indicador procurado, da ficha contract/indicadores.csv",não se aplica,codigo
+data/buscas.csv,pais,"País procurado: BR, CN ou US",não se aplica,codigo
+data/buscas.csv,lugar,Lugar procurado (contract/lugares.csv) ou nacional,não se aplica,codigo
+data/buscas.csv,link,Onde se procurou,não se aplica,texto
+data/buscas.csv,idioma,Idioma da busca,não se aplica,codigo
+data/buscas.csv,por_que,"Por que procurar aqui: fonte primária, busca no idioma local ou alternativa compatível (regra da busca esgotada)",não se aplica,texto
+data/buscas.csv,resultado,"achou, sem_o_dado, recusou_acesso ou nao_resolve",não se aplica,codigo
+data/buscas.csv,formato,"O que se achou: pagina, tabela, pdf ou api; vazio quando nada foi achado",não se aplica,codigo
+data/buscas.csv,fonte_id,"Fonte registrada em fontes, quando a tentativa achou o dado",não se aplica,codigo
+data/buscas.csv,data,Data da tentativa,data (AAAA-MM-DD),data
+data/buscas_cesta.csv,indicador,"Indicador procurado (outros ou lazer, nas listas da cesta)",não se aplica,codigo
+data/buscas_cesta.csv,pais,"País procurado: BR, CN ou US",não se aplica,codigo
+data/buscas_cesta.csv,lugar,Lugar procurado (contract/lugares.csv) ou nacional,não se aplica,codigo
+data/buscas_cesta.csv,link,Onde se procurou,não se aplica,texto
+data/buscas_cesta.csv,idioma,Idioma da busca,não se aplica,codigo
+data/buscas_cesta.csv,por_que,"Por que procurar aqui: fonte primária, busca no idioma local ou alternativa compatível (regra da busca esgotada)",não se aplica,texto
+data/buscas_cesta.csv,resultado,"achou, sem_o_dado, recusou_acesso ou nao_resolve",não se aplica,codigo
+data/buscas_cesta.csv,formato,"O que se achou: pagina, tabela, pdf ou api; vazio quando nada foi achado",não se aplica,codigo
+data/buscas_cesta.csv,fonte_id,"Fonte registrada em fontes, quando a tentativa achou o dado",não se aplica,codigo
+data/buscas_cesta.csv,data,Data da tentativa,data (AAAA-MM-DD),data
+data/buscas_cesta.csv,linha,Número da linha da lista em contract/listas.csv,não se aplica,codigo
+data/buscas_cesta.csv,item,Item da lista procurado,não se aplica,texto
+data/buscas_cesta.csv,rodada,"Rodada da busca, de 1 a 4, na ordem em que as tentativas foram feitas",não se aplica,numero
+data/buscas_salarios.csv,indicador,"Indicador procurado, da ficha contract/indicadores.csv",não se aplica,codigo
+data/buscas_salarios.csv,pais,"País procurado: BR, CN ou US",não se aplica,codigo
+data/buscas_salarios.csv,lugar,Lugar procurado (contract/lugares.csv) ou nacional,não se aplica,codigo
+data/buscas_salarios.csv,link,Onde se procurou,não se aplica,texto
+data/buscas_salarios.csv,idioma,Idioma da busca,não se aplica,codigo
+data/buscas_salarios.csv,por_que,"Por que procurar aqui: fonte primária, busca no idioma local ou alternativa compatível (regra da busca esgotada)",não se aplica,texto
+data/buscas_salarios.csv,resultado,"achou, sem_o_dado, recusou_acesso ou nao_resolve",não se aplica,codigo
+data/buscas_salarios.csv,formato,"O que se achou: pagina, tabela, pdf ou api; vazio quando nada foi achado",não se aplica,codigo
+data/buscas_salarios.csv,fonte_id,"Fonte registrada em fontes, quando a tentativa achou o dado",não se aplica,codigo
+data/buscas_salarios.csv,data,Data da tentativa,data (AAAA-MM-DD),data
+data/dwi.csv,dimensao,"Dimensão do painel: acesso_material, distribuicao, protecao_social, resultados, servicos_publicos ou tempo",não se aplica,codigo
+data/dwi.csv,indicador,Indicador do painel,não se aplica,codigo
+data/dwi.csv,pais,"BR, CN ou US",não se aplica,codigo
+data/dwi.csv,valor,"Valor do indicador, na unidade da coluna unidade",a da coluna unidade,numero
+data/dwi.csv,unidade,Unidade do valor,não se aplica,texto
+data/dwi.csv,ano,Ano do dado,AAAA,data
+data/dwi.csv,fonte_id,Fonte do valor (tabelas fontes),não se aplica,codigo
+data/dwi.csv,comparabilidade,m: mesma medida nos três países; p: parecida; d: diferente,não se aplica,codigo
+data/dwi.csv,situacao,encontrado ou lacuna,não se aplica,codigo
+data/dwi.csv,nota,O que a medida cobre e o que difere entre os países,não se aplica,texto
+data/fontes.csv,fonte_id,"Código curto da fonte, citado nas outras tabelas",não se aplica,codigo
+data/fontes.csv,instituicao,Quem produz o dado,não se aplica,texto
+data/fontes.csv,titulo,"Título da página, tabela ou arquivo consultado",não se aplica,texto
+data/fontes.csv,link,Endereço aberto da fonte,não se aplica,texto
+data/fontes.csv,pais,"País da fonte: BR, CN, US ou INT (internacional)",não se aplica,codigo
+data/fontes.csv,idioma,"Idioma da fonte (pt, zh, en)",não se aplica,codigo
+data/fontes.csv,tipo_fonte,"oficial, terceiros ou imprensa; imprensa só como caminho até um dado oficial",não se aplica,codigo
+data/fontes.csv,por_que,"Por que esta fonte: oficial do país, primária, a única com o recorte ou alternativa a uma fonte bloqueada",não se aplica,texto
+data/fontes.csv,alternativas,"Outras fontes que poderiam dar o mesmo dado, separadas por ponto e vírgula",não se aplica,lista
+data/fontes.csv,por_que_nao_alternativas,Por que as alternativas não foram usadas,não se aplica,texto
+data/fontes.csv,acesso,"Caminho de leitura: terminal, navegador (Chrome do André) ou arquivo (baixado pelo André)",não se aplica,codigo
+data/fontes.csv,consultado_em,Data da consulta,data (AAAA-MM-DD),data
+data/fontes.csv,arquivo_local,"Caminho do arquivo guardado no repositório, quando a tabela foi baixada",não se aplica,texto
+data/fontes.csv,licenca,"Termos de uso, quando restringem o uso",não se aplica,texto
+data/lugar_das_fontes.csv,fonte_id,"A fonte, como em data/fontes*.csv",não se aplica,codigo
+data/lugar_das_fontes.csv,lugar_da_fonte,"Área que o dado da fonte cobre: nacional, internacional, os lugares do projeto que ela cobre e outro:<lugar> para a que não cobre nenhum, separados por ;",não se aplica,codigo
+data/lugar_das_fontes.csv,como_se_sabe,"Evidência do lugar, tirada da própria fonte (instituição, título, link ou loja)",não se aplica,texto
+data/fontes_cesta.csv,fonte_id,"Código curto da fonte, citado nas outras tabelas",não se aplica,codigo
+data/fontes_cesta.csv,instituicao,Quem produz o dado,não se aplica,texto
+data/fontes_cesta.csv,titulo,"Título da página, tabela ou arquivo consultado",não se aplica,texto
+data/fontes_cesta.csv,link,Endereço aberto da fonte,não se aplica,texto
+data/fontes_cesta.csv,pais,"País da fonte: BR, CN, US ou INT (internacional)",não se aplica,codigo
+data/fontes_cesta.csv,idioma,"Idioma da fonte (pt, zh, en)",não se aplica,codigo
+data/fontes_cesta.csv,tipo_fonte,"oficial, terceiros ou imprensa; imprensa só como caminho até um dado oficial",não se aplica,codigo
+data/fontes_cesta.csv,por_que,"Por que esta fonte: oficial do país, primária, a única com o recorte ou alternativa a uma fonte bloqueada",não se aplica,texto
+data/fontes_cesta.csv,alternativas,"Outras fontes que poderiam dar o mesmo dado, separadas por ponto e vírgula",não se aplica,lista
+data/fontes_cesta.csv,por_que_nao_alternativas,Por que as alternativas não foram usadas,não se aplica,texto
+data/fontes_cesta.csv,acesso,"Caminho de leitura: terminal, navegador (Chrome do André) ou arquivo (baixado pelo André)",não se aplica,codigo
+data/fontes_cesta.csv,consultado_em,Data da consulta,data (AAAA-MM-DD),data
+data/fontes_cesta.csv,arquivo_local,"Caminho do arquivo guardado no repositório, quando a tabela foi baixada",não se aplica,texto
+data/fontes_cesta.csv,licenca,"Termos de uso, quando restringem o uso",não se aplica,texto
+data/fontes_dwi.csv,fonte_id,"Código curto da fonte, citado nas outras tabelas",não se aplica,codigo
+data/fontes_dwi.csv,instituicao,Quem produz o dado,não se aplica,texto
+data/fontes_dwi.csv,titulo,"Título da página, tabela ou arquivo consultado",não se aplica,texto
+data/fontes_dwi.csv,link,Endereço aberto da fonte,não se aplica,texto
+data/fontes_dwi.csv,pais,"País da fonte: BR, CN, US ou INT (internacional)",não se aplica,codigo
+data/fontes_dwi.csv,idioma,"Idioma da fonte (pt, zh, en)",não se aplica,codigo
+data/fontes_dwi.csv,tipo_fonte,"oficial, terceiros ou imprensa; imprensa só como caminho até um dado oficial",não se aplica,codigo
+data/fontes_dwi.csv,por_que,"Por que esta fonte: oficial do país, primária, a única com o recorte ou alternativa a uma fonte bloqueada",não se aplica,texto
+data/fontes_dwi.csv,alternativas,"Outras fontes que poderiam dar o mesmo dado, separadas por ponto e vírgula",não se aplica,lista
+data/fontes_dwi.csv,por_que_nao_alternativas,Por que as alternativas não foram usadas,não se aplica,texto
+data/fontes_dwi.csv,acesso,"Caminho de leitura: terminal, navegador (Chrome do André) ou arquivo (baixado pelo André)",não se aplica,codigo
+data/fontes_dwi.csv,consultado_em,Data da consulta,data (AAAA-MM-DD),data
+data/fontes_dwi.csv,arquivo_local,"Caminho do arquivo guardado no repositório, quando a tabela foi baixada",não se aplica,texto
+data/fontes_dwi.csv,licenca,"Termos de uso, quando restringem o uso",não se aplica,texto
+data/fontes_ppp.csv,fonte_id,"Código curto da fonte, citado nas outras tabelas",não se aplica,codigo
+data/fontes_ppp.csv,instituicao,Quem produz o dado,não se aplica,texto
+data/fontes_ppp.csv,titulo,"Título da página, tabela ou arquivo consultado",não se aplica,texto
+data/fontes_ppp.csv,link,Endereço aberto da fonte,não se aplica,texto
+data/fontes_ppp.csv,pais,"País da fonte: BR, CN, US ou INT (internacional)",não se aplica,codigo
+data/fontes_ppp.csv,idioma,"Idioma da fonte (pt, zh, en)",não se aplica,codigo
+data/fontes_ppp.csv,tipo_fonte,"oficial, terceiros ou imprensa; imprensa só como caminho até um dado oficial",não se aplica,codigo
+data/fontes_ppp.csv,por_que,"Por que esta fonte: oficial do país, primária, a única com o recorte ou alternativa a uma fonte bloqueada",não se aplica,texto
+data/fontes_ppp.csv,alternativas,"Outras fontes que poderiam dar o mesmo dado, separadas por ponto e vírgula",não se aplica,lista
+data/fontes_ppp.csv,por_que_nao_alternativas,Por que as alternativas não foram usadas,não se aplica,texto
+data/fontes_ppp.csv,acesso,"Caminho de leitura: terminal, navegador (Chrome do André) ou arquivo (baixado pelo André)",não se aplica,codigo
+data/fontes_ppp.csv,consultado_em,Data da consulta,data (AAAA-MM-DD),data
+data/fontes_ppp.csv,arquivo_local,"Caminho do arquivo guardado no repositório, quando a tabela foi baixada",não se aplica,texto
+data/fontes_ppp.csv,licenca,"Termos de uso, quando restringem o uso",não se aplica,texto
+data/fontes_salarios.csv,fonte_id,"Código curto da fonte, citado nas outras tabelas",não se aplica,codigo
+data/fontes_salarios.csv,instituicao,Quem produz o dado,não se aplica,texto
+data/fontes_salarios.csv,titulo,"Título da página, tabela ou arquivo consultado",não se aplica,texto
+data/fontes_salarios.csv,link,Endereço aberto da fonte,não se aplica,texto
+data/fontes_salarios.csv,pais,"País da fonte: BR, CN, US ou INT (internacional)",não se aplica,codigo
+data/fontes_salarios.csv,idioma,"Idioma da fonte (pt, zh, en)",não se aplica,codigo
+data/fontes_salarios.csv,tipo_fonte,"oficial, terceiros ou imprensa; imprensa só como caminho até um dado oficial",não se aplica,codigo
+data/fontes_salarios.csv,por_que,"Por que esta fonte: oficial do país, primária, a única com o recorte ou alternativa a uma fonte bloqueada",não se aplica,texto
+data/fontes_salarios.csv,alternativas,"Outras fontes que poderiam dar o mesmo dado, separadas por ponto e vírgula",não se aplica,lista
+data/fontes_salarios.csv,por_que_nao_alternativas,Por que as alternativas não foram usadas,não se aplica,texto
+data/fontes_salarios.csv,acesso,"Caminho de leitura: terminal, navegador (Chrome do André) ou arquivo (baixado pelo André)",não se aplica,codigo
+data/fontes_salarios.csv,consultado_em,Data da consulta,data (AAAA-MM-DD),data
+data/fontes_salarios.csv,arquivo_local,"Caminho do arquivo guardado no repositório, quando a tabela foi baixada",não se aplica,texto
+data/fontes_salarios.csv,licenca,"Termos de uso, quando restringem o uso",não se aplica,texto
+data/indicador_pais.csv,indicador,Indicador da ficha contract/indicadores.csv,não se aplica,codigo
+data/indicador_pais.csv,pais,"BR, CN ou US",não se aplica,codigo
+data/indicador_pais.csv,fonte_preferida,fonte_id da fonte primária preferida,não se aplica,codigo
+data/indicador_pais.csv,alternativas,"Outros fonte_id, separados por ponto e vírgula",não se aplica,lista
+data/indicador_pais.csv,tipo_dado,"observado, estimativa_oficial, estimativa_terceiros, conta_propria ou hipotese",não se aplica,codigo
+data/indicador_pais.csv,comparabilidade,"mesma, parecida ou diferente",não se aplica,codigo
+data/indicador_pais.csv,o_que_muda,A diferença de medida em relação aos outros países,não se aplica,texto
+data/indicador_pais.csv,por_que,Por que esta fonte e esta forma de medir neste país,não se aplica,texto
+data/indicador_pais.csv,calendario,Quando sai o próximo dado,não se aplica,texto
+data/indicador_pais.csv,situacao,"a_buscar, encontrado, nao_localizado ou indisponivel",não se aplica,codigo
+data/observacoes.csv,indicador,Indicador da ficha contract/indicadores.csv,não se aplica,codigo
+data/observacoes.csv,pais,"BR, CN ou US",não se aplica,codigo
+data/observacoes.csv,lugar,Lugar (contract/lugares.csv) ou nacional,não se aplica,codigo
+data/observacoes.csv,periodo,Período do valor,AAAA ou AAAA-MM,data
+data/observacoes.csv,familia,ref4 ou adulto1; vazio quando o indicador não se desagrega por família,não se aplica,codigo
+data/observacoes.csv,cenario,sem_creche ou com_creche; vazio quando não se aplica,não se aplica,codigo
+data/observacoes.csv,valor,O número observado ou estimado,a da coluna unidade,numero
+data/observacoes.csv,unidade,Unidade do valor,não se aplica,texto
+data/observacoes.csv,tipo_dado,"observado, estimativa_oficial, estimativa_terceiros, conta_propria ou hipotese",não se aplica,codigo
+data/observacoes.csv,situacao,"encontrado, nao_localizado ou indisponivel",não se aplica,codigo
+data/observacoes.csv,fonte_id,Fonte do valor (tabelas fontes),não se aplica,codigo
+data/observacoes.csv,populacao,Quem o dado cobre,não se aplica,texto
+data/observacoes.csv,limites,Limites do valor e o efeito provável,não se aplica,texto
+data/observacoes.csv,obtencao,"lido_na_pagina, tabela_baixada, api ou transformado",não se aplica,codigo
+data/observacoes.csv,transformacao,Regra ou script da transformação e os valores de que ela parte,não se aplica,texto
+data/observacoes.csv,por_que,"Por que este valor e não outro: o período, a fonte ou o ajuste escolhido",não se aplica,texto
+data/precos_cesta.csv,fonte_id,"Código do preço, citado em basket",não se aplica,codigo
+data/precos_cesta.csv,linha,Número da linha da lista em contract/listas.csv,não se aplica,codigo
+data/precos_cesta.csv,item,Item da lista,não se aplica,texto
+data/precos_cesta.csv,para_quem,"Para quem é o item na família (cada adulto, cada criança, casa)",não se aplica,texto
+data/precos_cesta.csv,pais,"BR, CN ou US",não se aplica,codigo
+data/precos_cesta.csv,lugar,Lugar do preço (contract/lugares.csv) ou nacional,não se aplica,codigo
+data/precos_cesta.csv,produto,"O produto ou serviço precificado, com marca e tamanho",não se aplica,texto
+data/precos_cesta.csv,preco,Preço anunciado,a da coluna moeda,numero
+data/precos_cesta.csv,moeda,"BRL, CNY ou USD",não se aplica,codigo
+data/precos_cesta.csv,unidade_preco,"O que o preço compra (1 corte, 2 bermudas, 1 mensalidade)",não se aplica,texto
+data/precos_cesta.csv,pecas_por_preco,Número de peças que o preço compra,peças,numero
+data/precos_cesta.csv,loja,Loja ou prestador,não se aplica,texto
+data/precos_cesta.csv,link,Endereço da oferta,não se aplica,texto
+data/precos_cesta.csv,consultado_em,Data da consulta,data (AAAA-MM-DD),data
+data/precos_cesta.csv,tipo_dado,"observado, estimativa_terceiros ou hipotese",não se aplica,codigo
+data/precos_cesta.csv,situacao,"encontrado, nao_localizado ou indisponivel",não se aplica,codigo
+data/precos_cesta.csv,por_que,Por que este produto e esta loja,não se aplica,texto
+data/precos_cesta.csv,observacao,"Notas da coleta: promoção, troca de produto, emenda que mudou a linha",não se aplica,texto
+data/wages.csv,recorte,Lugar da linha (código de contract/lugares.csv),não se aplica,codigo
+data/wages.csv,grupo,referencia: salário de tempo integral com as horas efetivas da pesquisa; horas_lei: o mesmo salário com a jornada da lei,não se aplica,codigo
+data/wages.csv,familia,"ref4 ou adulto1, como em basket",não se aplica,codigo
+data/wages.csv,trabalhadores,Número de trabalhadores da família (1 ou 2): muda o imposto e os créditos,pessoas,numero
+data/wages.csv,variante,Vazio no caminho do financiamento; aluguel quando as deduções seguem o caminho do aluguel (E60),não se aplica,codigo
+data/wages.csv,salario_mensal_bruto,"Salário bruto mensal de cada trabalhador (no Brasil, com 13º e terço de férias)","moeda local por mês, em dinheiro de 2025",numero
+data/wages.csv,descontos_pct,"Impostos e contribuições do trabalhador menos os créditos pagos em dinheiro, em parte do bruto",% do bruto,numero
+data/wages.csv,salario_mensal_liquido,Salário líquido mensal de cada trabalhador,"moeda local por mês, em dinheiro de 2025",numero
+data/wages.csv,horas_mes,Horas efetivas de trabalho por mês de cada trabalhador,horas por mês,numero
+data/wages.csv,salario_hora_liquido,Salário líquido dividido pelas horas efetivas,moeda local de 2025 por hora,numero
+data/wages.csv,fonte_ids,"Fontes do salário, das horas e dos impostos, separadas por ponto e vírgula",não se aplica,lista
+out/dlh.csv,recorte,Lugar (contract/lugares.csv),não se aplica,codigo
+out/dlh.csv,familia,ref4 ou adulto1,não se aplica,codigo
+out/dlh.csv,cenario,sem_creche ou com_creche,não se aplica,codigo
+out/dlh.csv,variante,"Vazio no resultado principal; aluguel, lazer_completo ou horas_lei nos cenários",não se aplica,codigo
+out/dlh.csv,custo_mensal,"Custo privado mensal da cesta da família, antes do abatimento do fundo de habitação","moeda local por mês, em dinheiro de 2025",numero
+out/dlh.csv,abatimento_fundo,"Parte da prestação da casa paga pelo FGTS ou pelo fundo de habitação chinês (E55); as horas, o comprometimento e a renda residual usam o custo menos este abatimento (C)","moeda local por mês, em dinheiro de 2025",numero
+out/dlh.csv,salario_hora_liquido,Salário líquido por hora de cada trabalhador (W),moeda local de 2025 por hora,numero
+out/dlh.csv,horas_mes,Horas efetivas de trabalho por mês de cada trabalhador (h),horas por mês,numero
+out/dlh.csv,trabalhadores,Trabalhadores da família,pessoas,numero
+out/dlh.csv,renda_familia,Renda líquida da família: trabalhadores vezes W vezes h,"moeda local por mês, em dinheiro de 2025",numero
+out/dlh.csv,dlh_horas,Horas de trabalho por mês que a família precisa somar para pagar a cesta: C (custo menos abatimento) dividido por W,"horas por mês, somadas entre os trabalhadores",numero
+out/dlh.csv,comprometimento_pct,Custo da cesta sobre a renda líquida da família,% da renda,numero
+out/dlh.csv,renda_residual,Renda líquida da família menos o custo da cesta,"moeda local por mês, em dinheiro de 2025",numero
+out/familias_cesta.csv,lugar,Lugar da linha (código de contract/lugares.csv),não se aplica,codigo
+out/familias_cesta.csv,familia,"Tipo de casa do monte sua família (E98): a<adultos>t<quantos trabalham>b<crianças de 0 a 2 anos>e<crianças de 6 a 11 anos>; a2t2b1e1 e a2t1b1e1 são a família de referência (ref4) com 2 e com 1 trabalhador, e a1t1b0e0 é o adulto sozinho (adulto1)",não se aplica,codigo
+out/familias_cesta.csv,adultos,Adultos da casa (1 ou 2),pessoas,numero
+out/familias_cesta.csv,trabalhadores,Adultos da casa que trabalham (1 ou 2),pessoas,numero
+out/familias_cesta.csv,criancas_0_2,Crianças de 0 a 2 anos,pessoas,numero
+out/familias_cesta.csv,criancas_6_11,Crianças de 6 a 11 anos,pessoas,numero
+out/familias_cesta.csv,cenario,sem_creche ou com_creche; com creche só quando há criança de 0 a 2 anos,não se aplica,codigo
+out/familias_cesta.csv,variante,Vazio no caminho do financiamento (compra da casa); aluguel nos lugares onde a cesta tem aluguel,não se aplica,codigo
+out/familias_cesta.csv,item,"Item da cesta: moradia, comida, saude, educacao, creche, transporte, energia, agua, comunicacao, outros, lazer ou reserva (a reserva de 5% fica neste item)",não se aplica,codigo
+out/familias_cesta.csv,custo_mensal,"Custo mensal do item para a casa: a soma das linhas da cesta que valem no cenário, na variante e no número de trabalhadores","moeda local por mês, em dinheiro de 2025",numero
+out/familias_cesta.csv,quartos,"Quartos da moradia do tipo de casa: 1, mais 1 para cada 2 crianças (arredondado para cima)",quartos,numero
+out/familias_horas.csv,lugar,Lugar da linha (código de contract/lugares.csv),não se aplica,codigo
+out/familias_horas.csv,familia,"Tipo de casa do monte sua família (E98): a<adultos>t<quantos trabalham>b<crianças de 0 a 2 anos>e<crianças de 6 a 11 anos>; a2t2b1e1 e a2t1b1e1 são a família de referência (ref4) com 2 e com 1 trabalhador, e a1t1b0e0 é o adulto sozinho (adulto1)",não se aplica,codigo
+out/familias_horas.csv,adultos,Adultos da casa (1 ou 2),pessoas,numero
+out/familias_horas.csv,trabalhadores,Adultos da casa que trabalham (1 ou 2),pessoas,numero
+out/familias_horas.csv,criancas_0_2,Crianças de 0 a 2 anos,pessoas,numero
+out/familias_horas.csv,criancas_6_11,Crianças de 6 a 11 anos,pessoas,numero
+out/familias_horas.csv,cenario,sem_creche ou com_creche; com creche só quando há criança de 0 a 2 anos,não se aplica,codigo
+out/familias_horas.csv,variante,Vazio no caminho do financiamento (compra da casa); aluguel nos lugares onde a cesta tem aluguel,não se aplica,codigo
+out/familias_horas.csv,custo_mensal,"Custo privado mensal da cesta do tipo de casa, antes do abatimento do fundo de habitação","moeda local por mês, em dinheiro de 2025",numero
+out/familias_horas.csv,abatimento_fundo,"Parte da prestação da casa paga pelo FGTS ou pelo fundo de habitação chinês (E55), com o depósito de cada trabalhador da casa; zero nos EUA e no aluguel","moeda local por mês, em dinheiro de 2025",numero
+out/familias_horas.csv,salario_hora_liquido,"Salário líquido por hora de cada trabalhador do tipo de casa (W), de out/familias_salarios.csv",moeda local de 2025 por hora,numero
+out/familias_horas.csv,horas_mes,Horas efetivas de trabalho por mês de cada trabalhador (h),horas por mês,numero
+out/familias_horas.csv,renda_familia,Renda líquida da casa: trabalhadores vezes W vezes h,"moeda local por mês, em dinheiro de 2025",numero
+out/familias_horas.csv,dlh_horas,"Horas de trabalho por mês que a casa precisa somar para pagar a cesta: o custo menos o abatimento, dividido por W","horas por mês, somadas entre os trabalhadores",numero
+out/familias_horas.csv,comprometimento_pct,"Custo da cesta, menos o abatimento, sobre a renda líquida da casa",% da renda,numero
+out/familias_horas.csv,renda_residual,Renda líquida da casa menos o custo da cesta já sem o abatimento,"moeda local por mês, em dinheiro de 2025",numero
+out/familias_salarios.csv,lugar,Lugar da linha (código de contract/lugares.csv),não se aplica,codigo
+out/familias_salarios.csv,familia,"Tipo de casa do monte sua família (E98): a<adultos>t<quantos trabalham>b<crianças de 0 a 2 anos>e<crianças de 6 a 11 anos>; a2t2b1e1 e a2t1b1e1 são a família de referência (ref4) com 2 e com 1 trabalhador, e a1t1b0e0 é o adulto sozinho (adulto1)",não se aplica,codigo
+out/familias_salarios.csv,adultos,Adultos da casa (1 ou 2),pessoas,numero
+out/familias_salarios.csv,trabalhadores,Adultos da casa que trabalham (1 ou 2),pessoas,numero
+out/familias_salarios.csv,criancas_0_2,Crianças de 0 a 2 anos,pessoas,numero
+out/familias_salarios.csv,criancas_6_11,Crianças de 6 a 11 anos,pessoas,numero
+out/familias_salarios.csv,variante,Vazio no caminho do financiamento (compra da casa); aluguel nos lugares onde a cesta tem aluguel,não se aplica,codigo
+out/familias_salarios.csv,salario_mensal_bruto,"Salário bruto mensal de cada trabalhador, igual para todos os tipos de casa do lugar (no Brasil, com 13º e terço de férias)","moeda local por mês, em dinheiro de 2025",numero
+out/familias_salarios.csv,descontos_pct,"Impostos e contribuições do trabalhador menos os créditos pagos em dinheiro, com os dependentes do tipo de casa, em parte do bruto",% do bruto,numero
+out/familias_salarios.csv,salario_mensal_liquido,Salário líquido mensal de cada trabalhador,"moeda local por mês, em dinheiro de 2025",numero
+out/familias_salarios.csv,horas_mes,Horas efetivas de trabalho por mês de cada trabalhador,horas por mês,numero
+out/familias_salarios.csv,salario_hora_liquido,Salário líquido dividido pelas horas efetivas,moeda local de 2025 por hora,numero
+out/ppp_audit.csv,hipotese,"Hipótese da auditoria da PPC, H1 a H7 (E88)",não se aplica,codigo
+out/ppp_audit.csv,cenario,"O caso calculado: lugar, família e parte da cesta",não se aplica,texto
+out/ppp_audit.csv,br,Valor do Brasil (o que mede está em motivo),"razão, dólares ou horas por mês, conforme a hipótese",numero
+out/ppp_audit.csv,cn,Valor da China (o que mede está em motivo),"razão, dólares ou horas por mês, conforme a hipótese",numero
+out/ppp_audit.csv,us,"Valor dos EUA, a base das razões","razão, dólares ou horas por mês, conforme a hipótese",numero
+out/ppp_audit.csv,direcao,"Direção do efeito, lida dos números",não se aplica,texto
+out/ppp_audit.csv,tamanho,"Tamanho do efeito, em porcentagem ou razão",não se aplica,texto
+out/ppp_audit.csv,motivo,O que os valores medem e o limite do teste,não se aplica,texto
+out/validation.csv,recorte,Lugar comparado (contract/lugares.csv),não se aplica,codigo
+out/validation.csv,estimativa,Estimativa publicada comparada (fonte_id do salário digno publicado),não se aplica,codigo
+out/validation.csv,familia,Família da comparação: ref4 ou adulto1,não se aplica,codigo
+out/validation.csv,cenario,Cenário da comparação: sem_creche ou com_creche,não se aplica,codigo
+out/validation.csv,unidade,Unidade da estimativa publicada,não se aplica,texto
+out/validation.csv,valor_publicado,"Valor da estimativa publicada em dinheiro de 2025: o de outro período chega a 2025 pela inflação do país, e o original fica na explicação",a da coluna unidade,numero
+out/validation.csv,valor_dwwf,"Valor do WWF na mesma unidade da estimativa, com o custo das horas (sem a parte da prestação que o fundo de habitação paga), levado a bruto",a da coluna unidade,numero
+out/validation.csv,diferenca_pct,Diferença do WWF sobre o publicado,%,numero
+out/validation.csv,explicacao,O que difere entre os métodos e explica a diferença,não se aplica,texto
