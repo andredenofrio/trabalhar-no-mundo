@@ -41,3 +41,18 @@ CN-POBRE,1,1,agua,faixa,0,10,4.46,m3,2019,,cn-hs-water-2018,"1ª faixa, com a ta
 CN-POBRE,1,1,agua,faixa,10,,6.69,m3,2019,,cn-hs-water-2018,"2ª faixa a 1,5 vez a 1ª (inventário, limites); conta própria"
 CN-RURAL,1,1,agua,faixa,0,,1.65,m3,2025,1,cn-tc-water-rural-2023,"Preço rural de 郯城县, sem faixas nem esgoto; texto publicado como proposta em 2023"
 US-POBRE,2,1,esgoto,fixo,,,36.99,kgal,2026-11,,cesta-us-beaumont-esgoto,"Esgoto residencial de Beaumont, fixo por mês, de agregador que cita o orçamento da cidade; não conferido na prefeitura"
+BR-MEDALTA,1,1,agua,fixo,,,45.72,m3,2025-03,1,br-palhoca-casan-2025,"Tabela geral da CASAN de 2025 (Resolução ARESC nº 321/2025, reajuste de 5,56% desde março de 2025), categoria Residencial: tarifa fixa de disponibilidade de infraestrutura (TFDI) por mês"
+BR-MEDALTA,1,1,agua,faixa,0,10,3.04,m3,2025-03,1,br-palhoca-casan-2025,
+BR-MEDALTA,1,1,agua,faixa,10,25,14.12,m3,2025-03,1,br-palhoca-casan-2025,De 11 a 25 m³
+BR-MEDALTA,1,1,agua,faixa,25,50,18.88,m3,2025-03,1,br-palhoca-casan-2025,De 26 a 50 m³
+BR-MEDALTA,1,1,agua,faixa,50,,23.76,m3,2025-03,1,br-palhoca-casan-2025,Acima de 50 m³
+BR-MEDALTA,1,1,esgoto,fixo,,,45.72,m3,2025-03,1,br-palhoca-casan-2025,"Tarifa de esgoto = 100% da de água, na TFDI e nas faixas; 55% dos domicílios de Palhoça estão ligados à rede (geral, pluvial ou fossa ligada à rede, Censo 2022, tabela 6805)"
+BR-MEDALTA,1,1,esgoto,faixa,0,10,3.04,m3,2025-03,1,br-palhoca-casan-2025,
+BR-MEDALTA,1,1,esgoto,faixa,10,25,14.12,m3,2025-03,1,br-palhoca-casan-2025,
+BR-MEDALTA,1,1,esgoto,faixa,25,50,18.88,m3,2025-03,1,br-palhoca-casan-2025,
+BR-MEDALTA,1,1,esgoto,faixa,50,,23.76,m3,2025-03,1,br-palhoca-casan-2025,
+US-MEDALTA,1,1,agua,fixo,,,18.80,kgal,2025,1,us-butler-pawc-agua,"Pennsylvania American Water, Rate Zone 1, residencial, hidrômetro de 5/8 de polegada; em vigor de 7/8/2024 a 12/8/2026 (depois US$ 20,00); lido no resumo da busca"
+US-MEDALTA,1,1,agua,faixa,0,16,18.772,kgal,2025,1,us-butler-pawc-agua,"US$ 1,8772 por 100 galões nos primeiros 16.000 galões por mês"
+US-MEDALTA,1,1,agua,faixa,16,,18.772,kgal,2025,1,us-butler-pawc-agua,"Acima de 16.000 galões, o mesmo valor por 100 galões"
+US-MEDALTA,1,1,esgoto,fixo,,,45.50,kgal,2025,1,us-butler-basa-esgoto,"Hipótese: esgoto da BASA, taxa fixa por residência (1 EDU) de US$ 43,00 desde 7/2022 mais US$ 2,50 da condição da venda à Pennsylvania American Water; o aviso de reajuste de 2025 fala em US$ 46 por mês; sem parte por volume, por isso não há linha de faixa do esgoto como no modelo; não conferido na tarifa"
+CN-MEDALTA,1,1,agua_esgoto,faixa,0,,2.75,m3,2025,1,cn-lishui-water-2016,"1ª faixa (até 240 m³ por ano por casa; mais 60 m³ por pessoa acima de 4), em vigor desde 31/12/2016: 1,80 de água mais 0,95 de esgoto; o ato segue marcado como vigente (有效) no portal; 2ª faixa (241 a 420 m³) 3,65 e 3ª (421 m³ ou mais) 4,55, na tabela do mesmo ato"

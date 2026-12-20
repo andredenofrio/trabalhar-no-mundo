@@ -1,0 +1,5 @@
+lugar,versao,peso,componente,tipo,de,ate,preco,unidade,periodo,fator_2025,fonte_id,nota
+US-MEDALTA,1,1,agua,fixo,,,18.80,kgal,2025,1,us-butler-pawc-agua,"Pennsylvania American Water, Rate Zone 1, residencial, hidrômetro de 5/8 de polegada; em vigor de 7/8/2024 a 12/8/2026 (depois US$ 20,00); lido no resumo da busca"
+US-MEDALTA,1,1,agua,faixa,0,16,18.772,kgal,2025,1,us-butler-pawc-agua,"US$ 1,8772 por 100 galões nos primeiros 16.000 galões por mês"
+US-MEDALTA,1,1,agua,faixa,16,,18.772,kgal,2025,1,us-butler-pawc-agua,"Acima de 16.000 galões, o mesmo valor por 100 galões"
+US-MEDALTA,1,1,esgoto,fixo,,,45.50,kgal,2025,1,us-butler-basa-esgoto,"Hipótese: esgoto da BASA, taxa fixa por residência (1 EDU) de US$ 43,00 desde 7/2022 mais US$ 2,50 da condição da venda à Pennsylvania American Water; o aviso de reajuste de 2025 fala em US$ 46 por mês; sem parte por volume, por isso não há linha de faixa do esgoto como no modelo; não conferido na tarifa"

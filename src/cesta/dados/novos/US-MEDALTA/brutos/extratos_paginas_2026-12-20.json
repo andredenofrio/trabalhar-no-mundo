@@ -1,0 +1,72 @@
+{
+ "aldi_onion": {
+  "url": "https://www.aldi.us/store/aldi/products/16507392-yellow-onion-bag-3-lbs?current_zip_code=16001",
+  "trecho": "formation when available. When available, product details, ingredients, or nutritional information will be provided in screen reader compatible form below. | Fresh Yellow Onions | 3 lb | • $0.06/oz | Current price: $2.65 | $2.65 | About Us | About ALDI | ALDI ",
+  "loja": "locationDisplayNameString\":\"ALDI - SXB 95 - Butler\",\"__typen",
+  "endereco": "lineOneString\":\"196 Bon Aire Plaza\",\"lineTwoString\":\"Butler, PA 16001\",\"__typename\":\"Retai",
+  "tem_preco_original": false
+ },
+ "aldi_cabbage": {
+  "url": "https://www.aldi.us/store/aldi/products/25939587-cabbage-per-lb?current_zip_code=16001",
+  "trecho": "ilable, product details, ingredients, or nutritional information will be provided in screen reader compatible form below. | Cabbage, per lb | About 3.0 lb each | • $0.79 / lb | Final cost by weight | Current price: $2.37 each (est.) | $2.37 each (est.) | About",
+  "loja": "locationDisplayNameString\":\"ALDI - SXB 95 - Butler\",\"__typen",
+  "endereco": "lineOneString\":\"196 Bon Aire Plaza\",\"lineTwoString\":\"Butler, PA 16001\",\"__typename\":\"Retai",
+  "tem_preco_original": false
+ },
+ "aldi_carrot": {
+  "url": "https://www.aldi.us/store/aldi/products/17837662-carrot-2-lbs?current_zip_code=16001&zip=16001",
+  "trecho": "uct information when available. When available, product details, ingredients, or nutritional information will be provided in screen reader compatible form below. | Carrots, Package | 2 lb container | Current price: $2.15 | $2.15 | About Us | About ALDI | ALDI ",
+  "loja": "locationDisplayNameString\":\"ALDI - SXB 95 - Butler\",\"__typen",
+  "endereco": "lineOneString\":\"196 Bon Aire Plaza\",\"lineTwoString\":\"Butler, PA 16001\",\"__typename\":\"Retai",
+  "tem_preco_original": false
+ },
+ "aldi_oil": {
+  "url": "https://www.aldi.us/store/aldi/products/20027984-carlini-vegetable-oil-48-fl-oz?current_zip_code=16001",
+  "trecho": "ils, ingredients, or nutritional information will be provided in screen reader compatible form below. | Carlini Pure Vegetable Oil | 48 fl oz | • $0.09/fl oz | • Zero cholesterol | • Trans fat-free | Current price: $4.15 | $4.15 | About Us | About ALDI | ALDI ",
+  "loja": "locationDisplayNameString\":\"ALDI - SXB 95 - Butler\",\"__typen",
+  "endereco": "lineOneString\":\"196 Bon Aire Plaza\",\"lineTwoString\":\"Butler, PA 16001\",\"__typename\":\"Retai",
+  "tem_preco_original": false
+ },
+ "gc_us_pa_butler_540-butler-crossing_salon-services.html": [
+  "\"c_childHaircut\":\"Child Haircut (10 & Under)\"",
+  "\"c_childHaircutPrice\":\"17\"",
+  "\"c_haircut\":\"Haircut\"",
+  "\"c_haircutPrice\":\"19\"",
+  "\"c_seniorHaircut\":\"Senior Haircut (65 & Over)\"",
+  "\"c_seniorHaircutPrice\":\"17\""
+ ],
+ "gc_us_pa_cranberry-township_20111-route-19_salon-services.html": [
+  "\"c_childHaircut\":\"Child Haircut (10 & Under)\"",
+  "\"c_childHaircutPrice\":\"16\"",
+  "\"c_haircut\":\"Haircut\"",
+  "\"c_haircutPrice\":\"18\"",
+  "\"c_seniorHaircut\":\"Senior Haircut (65 & Over)\"",
+  "\"c_seniorHaircutPrice\":\"16\""
+ ],
+ "cinemaclock_moraine": {
+  "url": "https://www.cinemaclock.com/movie-theaters/moraine-pointe-cinemas",
+  "trecho": "d=\"priceslong\" class=\"prices\" style=\"padding: 10px 0 0;text-align:left;display: inline-block;\"> | General Admission | 9.50 | Child (0-12) | 7.00 | Senior (60+) | 7.00 | Before 5pm | 7.25 | * Prices were recorded on 2021-09-18 and are | .priceline:last-child{border:none;padding-top: 7px;} | subject to change without notice. | <div style=\"text-align: center; padding: 2rem 1rem; max-width: 800px; margin:"
+ },
+ "airbnb_ocean_city_md": {
+  "url": "https://www.airbnb.com/ocean-city-md/stays/condos?currency=USD",
+  "meses": [
+   "Jan $142 USD",
+   "Feb $134 USD",
+   "Mar $142 USD",
+   "Apr $159 USD",
+   "May $190 USD",
+   "Jun $265 USD",
+   "Jul $323 USD",
+   "Aug $305 USD",
+   "Sep $244 USD",
+   "Oct $186 USD",
+   "Nov $150 USD",
+   "Dec $149 USD"
+  ]
+ },
+ "broadbandnow_butler": {
+  "url": "https://broadbandnow.com/Pennsylvania/Butler",
+  "mais_baratos": "Cheapest Internet Plans | Brightspeed is the cheapest internet provider in Butler with plans starting at $29.99 per month. For this low rate, Brightspeed offers symmetrical speeds reaching up to 940 Mbps. Mint Mobile provides an alternative 5G service starting at $30 per month, though Brightspeed maintains a better price-to-performance ratio for most households. | Provider | Plan name | Price | Speeds up to | Brightspeed | Fiber Internet 200 Mbps | $19.99/mo | Prices may vary depending on the plan. | 200 Mbps | Not all internet speeds available in all areas. | T-Mobile | Home Internet Backup | $20/mo | with AutoPay and any postpaid voice line, plus taxes & fees. | 318 Mbps | Rely, All-In, an",
+  "armstrong": "Armstrong | User Ratings (38) | * | Price Range | $34.95 - $50 | Prices may vary depending on the plan. | Speeds Up To | 1 Gbps | Not all internet speeds available in all areas. | Prices may vary depending on the plan. | Not all internet speeds available in all areas. | Connection: | Cable | Availab"
+ }
+}

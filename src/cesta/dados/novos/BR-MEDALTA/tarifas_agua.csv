@@ -1,0 +1,11 @@
+lugar,versao,peso,componente,tipo,de,ate,preco,unidade,periodo,fator_2025,fonte_id,nota
+BR-MEDALTA,1,1,agua,fixo,,,45.72,m3,2025-03,1,br-palhoca-casan-2025,"Tabela geral da CASAN de 2025 (Resolução ARESC nº 321/2025, reajuste de 5,56% desde março de 2025), categoria Residencial: tarifa fixa de disponibilidade de infraestrutura (TFDI) por mês"
+BR-MEDALTA,1,1,agua,faixa,0,10,3.04,m3,2025-03,1,br-palhoca-casan-2025,
+BR-MEDALTA,1,1,agua,faixa,10,25,14.12,m3,2025-03,1,br-palhoca-casan-2025,De 11 a 25 m³
+BR-MEDALTA,1,1,agua,faixa,25,50,18.88,m3,2025-03,1,br-palhoca-casan-2025,De 26 a 50 m³
+BR-MEDALTA,1,1,agua,faixa,50,,23.76,m3,2025-03,1,br-palhoca-casan-2025,Acima de 50 m³
+BR-MEDALTA,1,1,esgoto,fixo,,,45.72,m3,2025-03,1,br-palhoca-casan-2025,"Tarifa de esgoto = 100% da de água, na TFDI e nas faixas; 55% dos domicílios de Palhoça estão ligados à rede (geral, pluvial ou fossa ligada à rede, Censo 2022, tabela 6805)"
+BR-MEDALTA,1,1,esgoto,faixa,0,10,3.04,m3,2025-03,1,br-palhoca-casan-2025,
+BR-MEDALTA,1,1,esgoto,faixa,10,25,14.12,m3,2025-03,1,br-palhoca-casan-2025,
+BR-MEDALTA,1,1,esgoto,faixa,25,50,18.88,m3,2025-03,1,br-palhoca-casan-2025,
+BR-MEDALTA,1,1,esgoto,faixa,50,,23.76,m3,2025-03,1,br-palhoca-casan-2025,
