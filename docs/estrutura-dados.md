@@ -121,7 +121,7 @@ Uma linha por fonte de `data/fontes*.csv`, em `data/lugar_das_fontes.csv` (resto
 
 ### `data/regioes/`: as filas completas dos lugares
 
-As tabelas que montaram a fila de cada país (tarefas 1.1.4 e 1.1.6), guardadas no repositório pela emenda E95. `node tools/check.mjs percentis` refaz a fila e confere, para cada um dos 15 lugares, o valor, a população, a faixa do acumulado e a regra que o escolheu.
+As tabelas que montaram a fila de cada país (tarefas 1.1.4 e 1.1.6), guardadas no repositório pela emenda E95. `node tools/check.mjs percentis` refaz a fila e confere, para cada um dos 18 lugares, o valor, a população, a faixa do acumulado e a regra que o escolheu.
 
 | Arquivo | O que guarda |
 |---|---|

@@ -249,3 +249,23 @@ emenda E109: o motivo de Palhoça (o André é militante do PCdoB em Palhoça; o
 1.5.2 VERIFIED: reverificada inteira (4 de 4): propósito aprovado pelo André com o ajuste de Palhoça, duas releituras independentes, a tela final sem o título do país que mais combina; 1.6.1 READY
 1.5.2: reserva liberada
 Backlog salvo no plano a pedido do André: 10 itens nesta rodada e 4 para o futuro, cada um com gatilho
+emenda E110: regra de porte parecido para os lugares de renda média-alta (Butler County nos EUA e Lishui na China, no lugar de Nantong e Baltimore County, que não saíam da regra); dados de Palhoça por pesquisa direta na internet; pesquisa de campo no Backlog, decidido pelo André
+1.6.1 em andamento: reserva e IN-FLIGHT
+1.6.1 VERIFIED: reverificada inteira (4 de 4): Palhoça, Butler County e Lishui no contrato e nas conferências, com a regra de porte parecido; releitura independente refez as três filas e conferiu as fontes
+1.6.1: reserva liberada
+1.6.2 em andamento: reserva e IN-FLIGHT
+emenda E111: a 1.6.2 passa a ser dona de data/lugar_das_fontes.csv para as fontes dos lugares novos; buscas sem endereço ficam nas notas da coleta; reserva refeita
+emenda E112: a 1.6.3 (salário e horas dos lugares novos) corre junto com a 1.6.2, porque um depende do outro; RAIS 2025 do Sul autorizada pelo André
+1.6.3 em andamento: reserva e IN-FLIGHT
+emenda E113: regra do MIT de Butler County em src/dlh/validacao.mjs (OWNS da 1.6.3), fontes que os geradores apagavam passam aos arquivos de origem, salário de Lishui levado a 2025 pela E79, privadas de Lishui provisórias pelas de Zhejiang
+1.6.2 e 1.6.3: gate-check com tudo cumprido menos a releitura independente (1.6.2 G3, 1.6.3 G5); releitura dos salários aberta; casas de 3 quartos de Palhoça (ZAP) e de Butler County no inventário das famílias
+1.6.3 VERIFIED: reverificada inteira (6 de 6)
+1.6.3: reserva liberada; 1.6.4 READY
+emenda E114: critério do site da 1.6.4 com Lishui e Butler County; 1.6.4 em andamento: reserva e IN-FLIGHT
+emenda E115: achados da releitura da cesta dos lugares novos aplicados (E66 em Butler, internet do provedor principal, carne de Palhoça, só apartamentos em Palhoça, corte de Lishui pelo 快剪, ACS de Butler); anúncios de Palhoça sendo relidos e guardados
+1.6.2 VERIFIED: reverificada inteira (4 de 4)
+1.6.2: reserva liberada
+emenda E116: auditoria da PPC com 6 lugares por país (OWNS da 1.6.4); releitura das páginas registrada, achados corrigidos
+1.6.4 VERIFIED: reverificada inteira (5 de 5); site publicado e teste no banco feito e apagado
+1.6.4: reserva liberada
+frente 1.6 Renda média-alta: N1 reverificado (1.6.1 a 1.6.4)

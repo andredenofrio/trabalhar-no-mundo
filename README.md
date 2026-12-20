@@ -3,7 +3,7 @@
 Horas de trabalho para uma vida digna no Brasil, na China e nos EUA.
 
 - `PRD.md`: escopo da fase 1, pendências e backlog. A versão viva é o Claude Doc citado no topo.
-- `contract/`: os 15 lugares, 5 por país (`lugares.csv`, emendas E32, E33 e E48), as listas de Outros e de Lazer (`listas.csv`) e a ficha dos 27 indicadores obrigatórios (`indicadores.csv`, emendas E29 e E40). Só o driver muda, por emenda no plano. A estrutura dos dados está em `docs/estrutura-dados.md`; `node tools/check.mjs estrutura` confere os arquivos e `node tools/teste-estrutura.mjs` testa as regras.
+- `contract/`: os 18 lugares, 6 por país (`lugares.csv`, emendas E32, E33, E48, E108 e E110: desde 20/12/2026, a cidade de renda média-alta, com Palhoça, Lishui e Butler County), as listas de Outros e de Lazer (`listas.csv`) e a ficha dos 27 indicadores obrigatórios (`indicadores.csv`, emendas E29 e E40). Só o driver muda, por emenda no plano. A estrutura dos dados está em `docs/estrutura-dados.md`; `node tools/check.mjs estrutura` confere os arquivos e `node tools/teste-estrutura.mjs` testa as regras.
 - `tools/check.mjs`: verificações automáticas (`node tools/check.mjs inventory|inputs|basket|wages|dlh|validation|dwi|ppp|dictionary|repro|site|faq|layout|familias-cesta|familias-salarios|familias-horas`).
 - `tools/unlazy/`: skill unlazy (MIT, github.com/Leonxlnx/unlazy) com os scripts usados nos critérios.
 - Painel de progresso: o mod `progresso-unlazy` mora no repositório próprio `D:\Projetos\Pessoal\progresso-unlazy` (histórico de `tools/progresso-unlazy` até 12/11/2026), instalado no usuário como `progresso-unlazy@mods-locais`. Ele lê o pipeline `.unlazy/dwwf-f1` deste repositório e os subagentes da sessão; `/progresso` abre o painel. Ver o README dele.

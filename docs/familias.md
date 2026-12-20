@@ -12,7 +12,7 @@ A emenda E98 abriu a etapa 1 do "monte sua família": a casa tem 1 ou 2 adultos,
 
 ## A tabela
 
-`out/familias_cesta.csv` tem uma linha por lugar, tipo de casa, cenário, variante e item: 15 lugares, 45 tipos, 23.400 linhas.
+`out/familias_cesta.csv` tem uma linha por lugar, tipo de casa, cenário, variante e item: 18 lugares (15 até 20/12/2026, mais os três de renda média-alta da E108), 45 tipos, 27.900 linhas.
 
 - **Tipos de casa:** (adultos, trabalham) em (1, 1), (2, 1) e (2, 2); `b` crianças de 0 a 2 anos e `e` de 6 a 11, de 0 a 4, com `b + e` até 4. Id `a{adultos}t{trabalham}b{b}e{e}`. Os três tipos de hoje: `a2t2b1e1` é a família de referência com 2 trabalhadores, `a2t1b1e1` a mesma com 1, `a1t1b0e0` o adulto sozinho.
 - **Cenários:** `sem_creche` sempre; `com_creche` só quando há criança de 0 a 2 anos.
@@ -105,7 +105,7 @@ Em `src/familias/dados/observacoes.csv` (mesmas colunas de `data/observacoes.csv
 
 ## Salário líquido por composição
 
-Tarefa 1.4.2. `out/familias_salarios.csv` tem uma linha por lugar, tipo de casa e variante (a principal e `aluguel` nos 11 lugares onde `data/basket.csv` tem aluguel): 15 × 45 + 11 × 45 = 1.170 linhas, com as colunas de valor de `data/wages.csv` (grupo `referencia`), por trabalhador.
+Tarefa 1.4.2. `out/familias_salarios.csv` tem uma linha por lugar, tipo de casa e variante (a principal e `aluguel` nos 13 lugares onde `data/basket.csv` tem aluguel; Lishui não tem): 18 × 45 + 13 × 45 = 1.395 linhas, com as colunas de valor de `data/wages.csv` (grupo `referencia`), por trabalhador.
 
 - O salário bruto por trabalhador é o de `data/wages.csv`, igual para todos os tipos do lugar; mudam só os descontos, pelos dependentes de cada país (tabela abaixo).
 - A conta é a de `src/salarios/salarios.mjs`: os módulos `src/salarios/impostos_*.mjs` ganharam a função da casa (`casoBRCasa`, `casoCNCasa`, `federalUSCasa`) e os casos de hoje passam por ela.
@@ -143,7 +143,7 @@ A lei de julho de 2025 (Public Law 119-21) mudou dois valores federais de 2025 q
 
 ## Horas por composição
 
-Tarefa 1.4.3. `out/familias_horas.csv` tem uma linha por lugar, tipo de casa, cenário (sem creche e, quando há criança de 0 a 2 anos, com creche) e variante (a principal e `aluguel` nos 11 lugares que a têm): 15 × 75 + 11 × 75 = 1.950 linhas, com as colunas de `out/dlh.csv`.
+Tarefa 1.4.3. `out/familias_horas.csv` tem uma linha por lugar, tipo de casa, cenário (sem creche e, quando há criança de 0 a 2 anos, com creche) e variante (a principal e `aluguel` nos 13 lugares que a têm): 18 × 75 + 13 × 75 = 2.325 linhas, com as colunas de `out/dlh.csv`.
 
 - A conta é a do motor de horas (`src/dlh/motor.mjs`), com as mesmas funções: o custo do mês da cesta do tipo, menos o que o FGTS (Brasil) ou o 公积金 (China) paga da prestação, dividido pelo salário por hora líquido do tipo (`out/familias_salarios.csv`). O comprometimento divide o mesmo custo pela renda de quem trabalha na casa.
 - O fundo conta cada trabalhador: com os 2 trabalhando, o abatimento é o dobro, até o teto da prestação. Na China, o teto só limita em casais com os 2 trabalhando e no máximo 1 criança, em CN-MED e CN-POBRE; no Brasil, o teto de 80% nunca é alcançado. O aluguel não recebe o fundo.
