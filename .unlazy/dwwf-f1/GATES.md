@@ -3,7 +3,7 @@
 Scope: horas para uma vida digna e painel de bem-estar para Brasil, China e EUA, publicados em duas páginas
 
 - [x] R1: every branch is reverified from its exact ledger
-  CHECK: node tools/unlazy/scripts/gate-check.mjs --root . --cwd . --reverify --jobs 1 .unlazy/dwwf-f1/gates/node-1.1.md .unlazy/dwwf-f1/gates/node-1.2.md .unlazy/dwwf-f1/gates/node-1.3.md .unlazy/dwwf-f1/gates/node-1.4.md .unlazy/dwwf-f1/gates/node-1.5.md
+  CHECK: node tools/unlazy/scripts/gate-check.mjs --root . --cwd . --reverify --jobs 1 .unlazy/dwwf-f1/gates/node-1.1.md .unlazy/dwwf-f1/gates/node-1.2.md .unlazy/dwwf-f1/gates/node-1.3.md .unlazy/dwwf-f1/gates/node-1.4.md .unlazy/dwwf-f1/gates/node-1.5.md .unlazy/dwwf-f1/gates/node-1.6.md
   EXPECT: ALL MET
   EVIDENCE: automatic-evidence=v1; definition-sha256=50e2c024ae5cc798272457859b79d35ef61bf0e0b6284d910e76e2b904c39f35; exit=0; EXPECT=matched; output-sha256=473303a7df126bfee64bd52ba46e04490e730967e28786162b392032e9f1e0d4; output-bytes=10157; shell=C:\WINDOWS\system32\cmd.exe; cwd=D:\Projetos\Pessoal\Trabalho no mundo; path=4ffffec80a36/42 entries
 

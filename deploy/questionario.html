@@ -572,7 +572,7 @@ function f1(x){return x===null||x===undefined?'—':x.toFixed(1).replace('.',','
 var ultimo=null;
 function resultado(){var c=contar(DADOS);ultimo=c;var ord=PS.slice().sort(function(a,b){return c.pct[b]-c.pct[a]});
  if(!c.w){$('r-head').textContent='Sem pesos para comparar';$('r-sub').textContent='Você marcou "nada" ou pulou todas as perguntas.'}
- else{$('r-head').textContent=c.pct[ord[0]]-c.pct[ord[1]]<0.02?'Empate entre '+NOMEA[ord[0]]+' e '+NOMEA[ord[1]]:'O país que mais combina com os seus pesos: '+NOME[ord[0]];
+ else{$('r-head').textContent='O que mais pesa para você';
  $('r-sub').textContent='Pontos de cada país com os seus pesos, de 0 a 100%: Brasil '+pc(c.pct.BR)+', China '+pc(c.pct.CN)+', EUA '+pc(c.pct.US)+'. 100% seria ser o melhor dos três em tudo o que pesa para você; 0%, o pior.'}
  $('r-perfil').textContent='Seu caso: '+perfil()+'.';
  $('r-legend').innerHTML=ord.map(function(p){return '<li><div class="lin"><span>'+NOME[p]+'</span><b>'+pc(c.pct[p])+'</b></div><div class="bar"><span class="'+p.toLowerCase()+'" style="width:'+(c.pct[p]*100).toFixed(1)+'%"></span></div></li>'}).join('');
@@ -583,7 +583,7 @@ function resultado(){var c=contar(DADOS);ultimo=c;var ord=PS.slice().sort(functi
  var linhas=TEMAS.map(function(t,ix){var its=DADOS.filter(function(it){return it.tema===t}),soma=0;its.forEach(function(it){soma+=Number(estado.respostas[it.id]||0)});return {t:t,ix:ix,soma:soma,max:its.length*2,ct:contar(its)}});
  linhas.sort(function(a,b){return b.soma/b.max-a.soma/a.max||a.ix-b.ix});
  $('r-mapa').innerHTML=linhas.map(function(l){return '<li><div class="mh"><b>'+esc(l.t)+'</b><span class="small">peso '+l.soma+' de '+l.max+'</span></div><div class="peso"><i style="width:'+(l.soma/l.max*100).toFixed(1)+'%"></i></div>'+(l.ct.w?tres(l.ct.pct,primeiro(l.ct.pct)):'<span class="small">sem peso: o tema não entra na conta</span>')+'</li>'}).join('');
- var txt='Fiz o questionário "Trabalhar no Brasil, na China ou nos EUA?" do WWF ('+perfil()+'). '+(c.w?(c.pct[ord[0]]-c.pct[ord[1]]<0.02?'Empate entre '+NOMEA[ord[0]]+' e '+NOMEA[ord[1]]:'O país que mais combina com os meus pesos: '+NOME[ord[0]])+'. Pontos de 0 a 100%: Brasil '+pc(c.pct.BR)+', China '+pc(c.pct.CN)+', EUA '+pc(c.pct.US)+'. Vitórias nas perguntas que pesam para mim: '+PS.map(function(p){return NOME[p]+' '+vt.v[p].length}).join(', ')+'.':'Marquei "nada" ou pulei todas as perguntas.');$('r-copy').textContent=txt;
+ var txt='Fiz o questionário "Trabalhar no Brasil, na China ou nos EUA?" do WWF ('+perfil()+'). '+(c.w?'Pontos de 0 a 100%: Brasil '+pc(c.pct.BR)+', China '+pc(c.pct.CN)+', EUA '+pc(c.pct.US)+'. Vitórias nas perguntas que pesam para mim: '+PS.map(function(p){return NOME[p]+' '+vt.v[p].length}).join(', ')+'.':'Marquei "nada" ou pulei todas as perguntas.');$('r-copy').textContent=txt;
  $('r-rev').innerHTML=DADOS.map(function(it,i){var r=estado.respostas[it.id];return '<li><div>'+esc(it.titulo)+'<span>'+(r?PESO[r]:'sem resposta')+'</span></div><button type="button" data-ir="'+i+'">Mudar</button></li>'}).join('');
  $('f-fam-r').textContent=INFO.casos[estado.caso].toLowerCase();$('f-tipo-r').textContent=INFO.tipos[estado.tipo].rotulo.toLowerCase();$('cmp-dados').hidden=!verMedias;$('ver-medias').hidden=verMedias;
  prepararEnvio();comparar();
