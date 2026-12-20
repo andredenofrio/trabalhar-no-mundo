@@ -13,13 +13,15 @@ export const PAISES = ["BR", "CN", "US"];
 export const NOME_PAIS = { BR: "Brasil", CN: "China", US: "EUA" };
 export const MOEDA = { BR: "R$", CN: "CN¥", US: "US$" };
 export const MOEDA_NOME = { BR: "reais", CN: "yuan", US: "dólares" };
-export const TIPO_LUGAR = { maior_metropole: "maior metrópole", rico: "rico", mediana: "mediano", pobre: "pobre", rural: "rural" };
-export const ORDEM_TIPO = ["maior_metropole", "rico", "mediana", "pobre", "rural"];
+export const TIPO_LUGAR = { maior_metropole: "maior metrópole", rico: "rico", media_alta: "renda média-alta", mediana: "mediano", pobre: "pobre", rural: "rural" };
+export const ORDEM_TIPO = ["maior_metropole", "rico", "media_alta", "mediana", "pobre", "rural"];
 // Tipos de lugar que a pessoa escolhe no questionário (E94): valor, rótulo e o nome do trecho na página do método
 // (só letras, números e hífen, para o link funcionar na página publicada).
 export const TIPOS_PERGUNTA = [
   ["maior_metropole", "A maior cidade do país", "maior-metropole"],
   ["rico", "Uma cidade rica", "rico"],
+  // E108, E110 (tarefa 1.6.4): o sexto tipo, a cidade de renda média-alta (Palhoça, Butler County e Lishui).
+  ["media_alta", "Uma cidade de renda média-alta", "media-alta"],
   ["mediana", "Uma cidade do meio pela renda", "mediana"],
   ["pobre", "Uma cidade pobre", "pobre"],
   ["rural", "Um lugar no campo", "rural"],
@@ -79,8 +81,10 @@ export function curto(inst) {
 // Nome curto de um lugar: a cidade, quando o nome oficial é o do condado (Tarrant County, Texas (Fort Worth)).
 export function nomeLugar(nome, id) {
   const s = String(nome || id);
-  const condado = s.match(/^.+? County, [^(]+\((.+?)\)/);
-  if (condado) return condado[1];
+  // Condado com a cidade entre parênteses: a cidade. Com a região entre parênteses (Butler County, "região de
+  // Pittsburgh"), o próprio condado, porque o lugar não é a cidade grande da região.
+  const condado = s.match(/^(.+? County), [^(]+\((.+?)\)/);
+  if (condado) return /^região\b/.test(condado[2]) ? condado[1] : condado[2];
   return s.split(/ \(|,/)[0];
 }
 // Até n links distintos para uma lista de fonte_id.
@@ -211,7 +215,7 @@ ${script ? `<script>${script}</script>` : ""}
 // O aluguel é o do mesmo lugar; na China só há aluguel medido em Xangai, e nos outros tipos o número de Xangai fica
 // como referência (proprio = false). Horas = custo ÷ salário líquido por hora do caso (out/dlh.csv).
 // Nomes chineses de cidades em letras latinas, para o texto corrido das páginas.
-const LATIM = { "衡水": "Hengshui", "德州": "Dezhou", "绍兴": "Shaoxing", "临沂": "Linyi", "郯城县": "Tancheng", "郯城": "Tancheng", "上海": "Xangai", "杭州": "Hangzhou", "郑州": "Zhengzhou", "新郑": "Xinzheng", "许昌": "Xuchang", "巩义": "Gongyi" };
+const LATIM = { "衡水": "Hengshui", "德州": "Dezhou", "绍兴": "Shaoxing", "临沂": "Linyi", "郯城县": "Tancheng", "郯城": "Tancheng", "上海": "Xangai", "杭州": "Hangzhou", "郑州": "Zhengzhou", "新郑": "Xinzheng", "许昌": "Xuchang", "巩义": "Gongyi", "温州": "Wenzhou" };
 export const latim = (s) => String(s ?? "").replace(/[一-鿿]+/g, (m) => LATIM[m] || m);
 // De onde veio um número que a cesta tomou de outro lugar (o que ela marca nos limites ou na nota da linha).
 export function outroLugar(txt) {

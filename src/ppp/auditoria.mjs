@@ -90,7 +90,7 @@ export function calcularAuditoria({ basket, dlh, ppc, indices, lugares = [] }) {
     return { menor: cs[0], maior: cs[cs.length - 1] };
   });
   const h4 = porPais((p) => extremos[p].maior[1] / extremos[p].menor[1]);
-  linha("H4", "os 5 lugares de cada país, família com 2 trabalhadores, sem creche", h4,
+  linha("H4", "os 6 lugares de cada país, família com 2 trabalhadores, sem creche", h4,
     "a PPC, uma só por país, esconde a diferença de custo entre os lugares do mesmo país",
     PAISES.map((p) => `${NOME[p]} ${dec(h4[p], 2)} (${nome(extremos[p].maior[0])} sobre ${nome(extremos[p].menor[0])})`).join("; "),
     "Custo do lugar mais caro sobre o do mais barato de cada país (1 seria preço igual em todo o país)");

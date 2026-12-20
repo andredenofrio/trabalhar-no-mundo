@@ -1,0 +1,85 @@
+-- Sexto tipo de cidade no questionário do WWF (tarefa 1.6.4, emendas E108 e E110): a cidade de renda média-alta
+-- (Palhoça, Butler County e Lishui), com o valor 'media_alta'. As respostas já gravadas não mudam.
+
+alter table public.respostas drop constraint if exists respostas_tipo_check;
+alter table public.respostas add constraint respostas_tipo_check check (
+  tipo in ('maior_metropole', 'rico', 'media_alta', 'mediana', 'pobre', 'rural')
+);
+
+-- Grava uma resposta. Confere cada campo e guarda só o que a página manda de propósito.
+create or replace function public.enviar_resposta(p jsonb)
+returns void
+language plpgsql
+security definer
+set search_path = ''
+as $$
+declare
+  k text;
+  v jsonb;
+  n integer := 0;
+  pais text;
+  x numeric;
+  casa text;
+begin
+  if jsonb_typeof(p) is distinct from 'object' then
+    raise exception 'resposta inválida';
+  end if;
+  casa := coalesce(p ->> 'familia', '');
+  if casa !~ '^a(1t1|2t[12])b[0-4]e[0-4]$' then
+    raise exception 'tipo de casa inválido';
+  end if;
+  if substr(casa, 6, 1)::integer + substr(casa, 8, 1)::integer > 4 then
+    raise exception 'tipo de casa inválido';
+  end if;
+  if coalesce(p ->> 'tipo', '') not in ('maior_metropole', 'rico', 'media_alta', 'mediana', 'pobre', 'rural') then
+    raise exception 'tipo de cidade inválido';
+  end if;
+  if jsonb_typeof(p -> 'creche') is not null and jsonb_typeof(p -> 'creche') <> 'boolean' then
+    raise exception 'creche inválida';
+  end if;
+  if jsonb_typeof(p -> 'pesos') is distinct from 'object' then
+    raise exception 'pesos inválidos';
+  end if;
+  for k, v in select e.key, e.value from jsonb_each(p -> 'pesos') e loop
+    n := n + 1;
+    if k !~ '^[a-z0-9_-]{1,60}$' or v not in ('0'::jsonb, '1'::jsonb, '2'::jsonb) then
+      raise exception 'peso inválido';
+    end if;
+  end loop;
+  if n = 0 or n > 60 then
+    raise exception 'pesos inválidos';
+  end if;
+  if jsonb_typeof(p -> 'resultado') is distinct from 'object' then
+    raise exception 'resultado inválido';
+  end if;
+  foreach pais in array array['BR', 'CN', 'US'] loop
+    if jsonb_typeof(p -> 'resultado' -> pais) is distinct from 'number' then
+      raise exception 'resultado inválido';
+    end if;
+    x := (p -> 'resultado' ->> pais)::numeric;
+    if x < 0 or x > 1 then
+      raise exception 'resultado inválido';
+    end if;
+  end loop;
+  -- Teto por dia, para um envio em massa não encher o banco gratuito.
+  if (select count(*) from public.respostas r where r.criado_em = current_date) >= 5000 then
+    raise exception 'limite de envios do dia atingido';
+  end if;
+  insert into public.respostas (versao, familia, creche, tipo, pesos, resultado)
+  values (
+    left(coalesce(nullif(p ->> 'versao', ''), '?'), 20),
+    casa,
+    coalesce((p ->> 'creche')::boolean, false) and substr(casa, 6, 1) <> '0',
+    p ->> 'tipo',
+    p -> 'pesos',
+    jsonb_build_object(
+      'BR', round((p -> 'resultado' ->> 'BR')::numeric, 4),
+      'CN', round((p -> 'resultado' ->> 'CN')::numeric, 4),
+      'US', round((p -> 'resultado' ->> 'US')::numeric, 4)
+    )
+  );
+end;
+$$;
+
+revoke all on function public.enviar_resposta(jsonb) from public, anon, authenticated;
+grant execute on function public.enviar_resposta(jsonb) to anon, authenticated;
