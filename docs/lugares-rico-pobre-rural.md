@@ -60,6 +60,19 @@ Confirmados pelo André em 12/11/2026 (emenda E39): **Bom Jardim (PE)** e **Foun
 - **Brasil:** a situação do domicílio vem do Censo 2022 ([SIDRA, tabela 9923](https://apisidra.ibge.gov.br/desctabapi.aspx?c=9923)), lida em 12/11/2026 pela API do IBGE no Chrome do André, com o OK dele. A conta foi feita na própria aba, com a renda (tabela 10295) e a população (tabela 4709) da mesma API. Os totais batem: 203.080.756 pessoas, 25.572.339 no rural, e a mediana geral repete Capivari. Vizinhos na fila: Palmácia (CE), de 49,75% a 49,84%, e Farias Brito (CE), de 50,15% a 50,30%. A renda do rural do meio fica abaixo do p10 do país inteiro (Belo Campo, R$ 746,56).
 - **EUA:** os códigos vêm do arquivo `2023-rural-urban-continuum-codes.csv` do [USDA ERS](https://www.ers.usda.gov/data-products/rural-urban-continuum-codes), com 629.322 bytes, baixado pelo terminal em 12/11/2026 com o OK do André. Todos os 3.144 condados da tabela de renda têm código. Vizinhos na fila: McPherson County, Nebraska (475 pessoas), e Page County, Virginia (23.727 pessoas). Com todos os não metropolitanos (códigos 4 a 9), a variante descartada na E34, o meio seria Jackson County, Texas (US$ 33.242).
 
+## Renda média-alta: Palhoça e dois lugares do mesmo porte (E108 a E110)
+
+Palhoça (SC) entrou como sexto tipo de lugar por escolha do André, militante do PCdoB na cidade, para o material servir à prática do partido ali. Na fila dos 5.570 municípios pela renda média por pessoa do Censo 2022, com a população como peso, Palhoça (R$ 2.029,43 por mês, 222.598 habitantes) fica entre 72,618% e 72,727% da população: o alvo dos outros países é o meio dessa faixa, 72,67%.
+
+A regra do lugar do meio (a unidade cuja faixa contém o alvo) daria Cook County, Illinois (Chicago, 5,2 milhões de habitantes) e Wuhan (武汉, 11,8 milhões urbanos): metrópoles, que comparariam Palhoça com a vida de cidade grande. Por isso a regra é a do porte parecido, como o piso de população que o lugar pobre já usa:
+
+| País | Regra | Lugar | Renda | População | Faixa do acumulado |
+|---|---|---|---|---|---|
+| EUA | o condado mais perto do alvo entre os de 100 mil a 500 mil habitantes numa região metropolitana (códigos rurais-urbanos 1 a 3 do USDA, 2023) | Butler County, Pennsylvania, na região de Pittsburgh | US$ 49.125 por ano (ACS 2020-2024, B19301) | 197.254 | 72,562% a 72,621% |
+| China | a cidade mais perto do alvo entre as 95 das 156 cidades com dado que têm até 3 milhões de habitantes urbanos (a menor da tabela tem 375 mil) | Lishui (丽水), Zhejiang | 64.895 yuan por ano de renda disponível urbana (boletim de 2025 da cidade) | 1,70 milhão urbanos | 70,96% a 71,25% |
+
+Como Palhoça na região de Florianópolis, Butler County fica na região metropolitana de Pittsburgh. Na China, as cidades de nível de prefeitura são grandes: Lishui é das menores da fila perto do alvo e fica 1,4 ponto abaixo dele. Nos EUA, Washington County (Wisconsin) fica a 0,11 ponto do alvo, quase empatado com Butler County (0,05), e a renda dos dois difere em US$ 19 por ano, dentro da margem de erro da pesquisa. `node tools/check.mjs percentis` refaz as três escolhas a partir das tabelas de `data/regioes/`.
+
 ## Limites
 
 - O p90 do Brasil cai dentro de São Paulo, então o rico brasileiro sai da vizinhança da metrópole na fila, e não do p90 exato.

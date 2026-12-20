@@ -113,7 +113,7 @@ function indicadoresCheck() {
 // Lugares (contract/lugares.csv; emendas E23, E24, E26, E31, E32 e E33): cada país tem uma maior metrópole e
 // uma região mediana, com o critério em por_que e os links que sustentam a escolha em referencias.
 // Pela E33 são 5 lugares por país; `lugares-completos` exige os 5, enquanto a tarefa 1.1.6 escolhe os 3 novos.
-const TIPOS_LUGAR = ["maior_metropole", "rico", "mediana", "pobre", "rural"];
+const TIPOS_LUGAR = ["maior_metropole", "rico", "mediana", "pobre", "rural", "media_alta"];
 function recortesCheck(exigidos = ["maior_metropole", "mediana"]) {
   const rs = load("contract/lugares.csv", COLS.lugares);
   for (const p of PAISES) for (const t of TIPOS_LUGAR) {
@@ -527,6 +527,7 @@ const UNIDADE = {
   "BR-SP": "3550308", "BR-MED": "3510401", "BR-RICO": "3106200", "BR-POBRE": "1301902", "BR-RURAL": "2602209",
   "US-MED": "48439", "US-RICO": "27053", "US-POBRE": "48245", "US-RURAL": "18045",
   "CN-SH": "上海", "CN-MED": "郑州", "CN-RICO": "杭州", "CN-POBRE": "衡水",
+  "BR-MEDALTA": "4211900", "US-MEDALTA": "42019", "CN-MEDALTA": "丽水",
 };
 const CBSA_NY = "35620", PISO_POBRE = { BR: 100000, US: 100000, CN: 10 }; // CN em 万 pessoas
 function fila(us) {
@@ -568,6 +569,10 @@ function percentisCheck() {
   const sBR = fila(br);
   confere("BR-SP", sBR, UNIDADE["BR-SP"]);
   regra("BR-MED", "a unidade no p50", confere("BR-MED", sBR, UNIDADE["BR-MED"]), noAlvo(sBR, 50));
+  // E108 a E110: Palhoça é escolha do André; os lugares de renda média-alta dos outros países ficam no percentil dela,
+  // entre lugares de porte parecido.
+  const uMA = confere("BR-MEDALTA", sBR, UNIDADE["BR-MEDALTA"]);
+  const alvoMA = uMA ? (uMA.de + uMA.ate) / 2 : NaN;
   const iSP = sBR.findIndex((u) => u.id === UNIDADE["BR-SP"]);
   // E35: o p90 cai dentro de São Paulo; o rico é a primeira cidade grande (100 mil habitantes ou mais) acima dela na fila.
   regra("BR-RICO", "a primeira cidade de 100 mil habitantes ou mais acima de São Paulo na fila, E35", confere("BR-RICO", sBR, UNIDADE["BR-RICO"]), sBR.slice(iSP + 1).find((u) => u.pop >= PISO_POBRE.BR));
@@ -583,6 +588,7 @@ function percentisCheck() {
   if (us.length !== 3144) fail(`percentis: us_condados.csv tem ${us.length} condados; a ACS tem 3.144`);
   const sUS = fila(us);
   regra("US-MED", "a unidade no p50", confere("US-MED", sUS, UNIDADE["US-MED"]), noAlvo(sUS, 50));
+  regra("US-MEDALTA", "a mais perto do percentil de Palhoça entre os condados de 100 mil a 500 mil habitantes numa região metropolitana, E110", confere("US-MEDALTA", sUS, UNIDADE["US-MEDALTA"]), maisPerto(sUS.filter((u) => u.pop >= 100000 && u.pop <= 500000 && ["1", "2", "3"].includes(u.rucc)), alvoMA));
   regra("US-RICO", "a mais perto do p90 fora da região de Nova York, E38", confere("US-RICO", sUS, UNIDADE["US-RICO"]), maisPerto(sUS.filter((u) => !u.metro), 90));
   regra("US-POBRE", "a mais perto do p10 com 100 mil habitantes ou mais, E37", confere("US-POBRE", sUS, UNIDADE["US-POBRE"]), maisPerto(sUS.filter((u) => u.pop >= PISO_POBRE.US), 10));
   const usRural = fila(us.filter((u) => ["8", "9"].includes(u.rucc)).map((u) => ({ ...u })));
@@ -609,6 +615,7 @@ function percentisCheck() {
   const sCN = fila(cn);
   confere("CN-SH", sCN, UNIDADE["CN-SH"]);
   regra("CN-MED", "a unidade no p50", confere("CN-MED", sCN, UNIDADE["CN-MED"]), noAlvo(sCN, 50));
+  regra("CN-MEDALTA", "a mais perto do percentil de Palhoça entre as cidades com até 300 万 habitantes urbanos, E110", confere("CN-MEDALTA", sCN, UNIDADE["CN-MEDALTA"]), maisPerto(sCN.filter((u) => u.pop <= 300), alvoMA));
   regra("CN-RICO", "a mais perto do p90 fora de Xangai, E38", confere("CN-RICO", sCN, UNIDADE["CN-RICO"]), maisPerto(sCN.filter((u) => u.id !== UNIDADE["CN-SH"]), 90));
   regra("CN-POBRE", "a mais perto do p10 com 100 mil urbanos ou mais, E37", confere("CN-POBRE", sCN, UNIDADE["CN-POBRE"]), maisPerto(sCN.filter((u) => u.pop >= PISO_POBRE.CN), 10));
   // Rural em duas etapas (E43): a cidade do meio pela renda rural, peso a população rural; depois o condado do meio dela.
@@ -640,6 +647,7 @@ const NOMES_LUGAR = {
   "BR-SP": ["São Paulo"], "BR-MED": ["Capivari"], "BR-RICO": ["Belo Horizonte", "BH", "Minas Gerais"], "BR-POBRE": ["Itacoatiara", "Amazonas"], "BR-RURAL": ["Bom Jardim", "Pernambuco"],
   "CN-SH": ["Xangai", "上海", "Shanghai"], "CN-MED": ["Zhengzhou", "郑州", "河南", "Henan"], "CN-RICO": ["Hangzhou", "杭州", "浙江", "Zhejiang"], "CN-POBRE": ["Hengshui", "衡水", "河北", "Hebei"], "CN-RURAL": ["Tancheng", "郯城", "临沂", "Linyi", "山东", "Shandong"],
   "US-NY": ["Nova York", "New York"], "US-MED": ["Tarrant", "Fort Worth", "Texas"], "US-RICO": ["Hennepin", "Minneapolis", "Minnesota"], "US-POBRE": ["Jefferson", "Beaumont", "Texas"], "US-RURAL": ["Fountain", "Indiana"],
+  "BR-MEDALTA": ["Palhoça", "Santa Catarina"], "US-MEDALTA": ["Butler County", "Butler", "Pennsylvania"], "CN-MEDALTA": ["Lishui", "丽水"],
 };
 const palavras = (s) => String(s).split(/[^\p{L}\p{N}]+/u).filter((w) => (/\p{Script=Han}/u.test(w) ? w.length >= 2 : w.length >= 3) && !/^(de|da|do|dos|das|and|the|county|city|cidade|região|estado|area|área)$/i.test(w));
 function fontesLugarCheck() {
