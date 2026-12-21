@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { readObjects } from "../dlh/csv.mjs";
 import { fatorInflacao } from "../cesta/contas.mjs";
-import { montarCesta } from "../cesta/montar.mjs";
+import { montarCesta, ENCARGOS_INQUILINO } from "../cesta/montar.mjs";
 import { lerEntrada, composicoes, tiposDeCasa } from "../familias/cesta.mjs";
 
 export const PAISES = ["BR", "CN", "US"];
@@ -195,16 +195,31 @@ summary{cursor:pointer;padding:10px 0;font-weight:600}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 `;
 
+// O menu do site, igual em todas as páginas (E126, E127).
+const PAGINAS = [["cidades.html", "As horas"], ["questionario.html", "Questionário"], ["metodo.html", "Método"]];
+export const menu = (atual) => `<nav class="menu" aria-label="Páginas do site"><ul>${PAGINAS.map(([href, nome]) => `<li><a href="${href}"${href === `${atual}.html` ? ' aria-current="page"' : ""}>${nome}</a></li>`).join("")}</ul></nav>`;
+export const MENU_CSS = `
+.menu{background:#13212c}
+.menu ul{list-style:none;display:flex;gap:2px;max-width:78rem;margin:0 auto;padding:0 max(8px,env(safe-area-inset-left,0px));overflow-x:auto;scrollbar-width:none}
+.menu ul::-webkit-scrollbar{display:none}
+.menu a{display:block;padding:13px 9px;color:#eef3f4;font:600 .88rem/1.2 var(--body);text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
+.menu a:hover{text-decoration:underline;text-underline-offset:4px}
+.menu a[aria-current="page"]{border-bottom-color:#eef3f4}
+.menu a:focus-visible{outline:2px solid #eef3f4;outline-offset:-4px}
+@media (max-width:430px){.menu ul{gap:0;padding-inline:4px}.menu a{padding:14px 6px;font-size:.82rem}}
+`;
+
 export const FONTES_CSS = `<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;600;700&display=swap">`;
 
 // A página vai sem doctype, html, head e body: quem publica embrulha o arquivo (contrato da página publicada).
-export function pagina({ titulo, css = "", corpo, script = "" }) {
+export function pagina({ titulo, css = "", corpo, script = "", atual = "" }) {
   return `<title>${esc(titulo)}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 ${FONTES_CSS}
-<style>${CSS}${css}</style>
+<style>${CSS}${MENU_CSS}${css}</style>
+${menu(atual)}
 ${corpo}
 ${script ? `<script>${script}</script>` : ""}
 `;
@@ -294,9 +309,12 @@ export function detalheCesta({ lugares, dlh, wages, basket, comida, indices = nu
     const met = temAlug ? rec : lugarDo(pais, "maior_metropole"), doCaso = (r) => r.recorte === met && r.familia === caso.familia && r.cenario === caso.cenario && String(r.trabalhadores) === String(caso.trabalhadores);
     const dm = dlh.find((r) => doCaso(r) && r.variante === "aluguel") || dlh.find((r) => doCaso(r) && !r.variante);
     const alug = basket.filter((r) => r.recorte === met && r.familia === caso.familia && r.item === "moradia" && r.variante === "aluguel");
+    const encAlug = alug.filter((r) => r.requisito.startsWith(ENCARGOS_INQUILINO));
     // As fontes do aluguel mostradas ficam sem as normas de área do imóvel (a inglesa e a chinesa), que são do tamanho.
     out[pais].aluguel = { lugar: met, proprio: temAlug, custo: soma(alug), horas: dm ? soma(alug) / Number(dm.salario_hora_liquido) : NaN, fontes: alug.flatMap((r) => r.fonte_id.split(";")).filter((id) => !/ndss|derfanglv/.test(id)),
-      outro: outroLugar(alug.map((r) => r.limites).join("; ")), bruto: alug.some((r) => /^Aluguel bruto/.test(r.limites || "")) };
+      outro: outroLugar(alug.map((r) => r.limites).join("; ")), bruto: alug.some((r) => /^Aluguel bruto/.test(r.limites || "")),
+      // E123: no Brasil, o condomínio e o IPTU de quem aluga; null onde a conta não os soma (China e EUA).
+      encargos: encAlug.length ? { custo: soma(encAlug), nome: encAlug.some((r) => /condomínio 0\.00/.test(r.limites)) ? "IPTU" : "condomínio e IPTU" } : null };
   }
   return out;
 }

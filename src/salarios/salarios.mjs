@@ -1,26 +1,27 @@
 // Monta data/wages.csv (tarefa 1.1.3): salário bruto e líquido de referência por lugar e caso (E52, E59).
 // Uso, da raiz do repositório: node src/salarios/salarios.mjs
 //
-// Bruto de tempo integral: Brasil pela mediana da RAIS 2025 (E58), com 13º e terço de férias (E57); EUA pela
+// Bruto de tempo integral: Brasil pela mediana da RAIS 2025 (E58), que já traz o terço de férias (E141), com o 13º (E57); EUA pela
 // mediana de quem trabalhou em tempo integral o ano todo (ACS), levada a 2025 pelo CPI-U quando é de outro ano.
 // Descontos: contribuições e impostos do trabalhador no ano, para o caso (src/salarios/impostos_*.mjs). Nos EUA, os
-// créditos pagos em dinheiro pelo imposto (crédito por filho e EITC) entram no líquido (E78). Horas: horas efetivas semanais da pesquisa do país (E53, Q16 e Q17),
-// vezes as semanas de um mês médio (365,25 / 7 / 12). Valores por trabalhador (E59).
+// créditos pagos em dinheiro pelo imposto (crédito por filho e EITC) entram no líquido (E78); no Brasil, o salário-família e
+// o abono do PIS (E139). Horas: horas efetivas semanais da pesquisa do país (E53, Q16 e Q17),
+// vezes as semanas de trabalho de um mês médio (365,25 / 7 / 12, menos as férias pagas, E135). Valores por trabalhador (E59).
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { readObjects, toCSV } from "../dlh/csv.mjs";
 import { fatorInflacao } from "../cesta/contas.mjs";
-import { casoBR, FONTES_BR } from "./impostos_br.mjs";
+import { casoBR, salarioDoMes, FONTES_BR } from "./impostos_br.mjs";
 import { federalUS, FONTES_US_FEDERAL } from "./impostos_us.mjs";
 import { novaYork, minnesota, indiana, texas, pennsylvania } from "./impostos_us_estados.mjs";
 import { casoCN, LUGARES_CN, FONTES_CN, PRIVADAS_CN, PESO_PRIVADAS, salarioPonderado } from "./impostos_cn.mjs";
+import { semanasDeTrabalhoMes, FONTES_FERIAS } from "./ferias.mjs";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const ler = (rel) => readObjects(fs.readFileSync(path.join(RAIZ, rel), "utf8"));
 const CASOS = [["adulto1", 1], ["ref4", 1], ["ref4", 2]];
-const SEMANAS_MES = 365.25 / 7 / 12;
-const COLS = ["recorte", "grupo", "familia", "trabalhadores", "variante", "salario_mensal_bruto", "descontos_pct", "salario_mensal_liquido", "horas_mes", "salario_hora_liquido", "fonte_ids"];
+const COLS = ["recorte", "grupo", "familia", "trabalhadores", "variante", "salario_mensal_bruto", "descontos_pct", "beneficios_mensal", "salario_mensal_liquido", "horas_mes", "salario_hora_liquido", "fonte_ids"];
 
 // Impostos estaduais e locais de cada lugar dos EUA e as fontes deles. `variantes`: caminhos da casa cuja dedução
 // muda o imposto (E60); a linha sem variante é o caminho do financiamento (E5).
@@ -58,19 +59,21 @@ function predialDaCesta(cesta, recorte, familia) {
   return v ? { predial: Number(v[1]), fontes: m.fonte_id.split(";").map((s) => s.trim()) } : { predial: 0, fontes: [] };
 }
 
-function linha(recorte, familia, n, brutoAnualCasa, descontosAnuaisCasa, horasSemana, fontes, variante = "", grupo = "referencia") {
+function linha(recorte, familia, n, brutoAnualCasa, descontosAnuaisCasa, horasSemana, fontes, variante = "", grupo = "referencia", beneficiosAnuaisCasa = 0) {
   const bruto = brutoAnualCasa / n / 12;
   const pct = (100 * descontosAnuaisCasa) / brutoAnualCasa;
   const liquido = bruto * (1 - pct / 100);
-  const horasMes = horasSemana * SEMANAS_MES;
+  const pais = recorte.slice(0, 2), horasMes = horasSemana * semanasDeTrabalhoMes(pais);
   return {
     recorte, grupo, familia, trabalhadores: n, variante,
-    salario_mensal_bruto: bruto.toFixed(2), descontos_pct: pct.toFixed(4), salario_mensal_liquido: liquido.toFixed(2),
-    horas_mes: horasMes.toFixed(2), salario_hora_liquido: (liquido / horasMes).toFixed(4), fonte_ids: [...new Set(fontes)].join(";"),
+    salario_mensal_bruto: bruto.toFixed(2), descontos_pct: pct.toFixed(4), beneficios_mensal: (beneficiosAnuaisCasa / n / 12).toFixed(2), salario_mensal_liquido: liquido.toFixed(2),
+    horas_mes: horasMes.toFixed(2), salario_hora_liquido: (liquido / horasMes).toFixed(4), fonte_ids: [...new Set([...fontes, ...FONTES_FERIAS[pais]])].join(";"),
   };
 }
 
-export function montar() {
+// `quitada`: só as linhas da casa sem prestação (E128), para a página das horas: sem a dedução dos juros, com o imposto predial
+// na dedução detalhada dos EUA. Elas não entram em data/wages.csv.
+export function montar({ quitada = false } = {}) {
   const lugares = ler("contract/lugares.csv");
   const obs = ler("data/observacoes.csv");
   const inflacao = ler("src/cesta/dados/inflacao.csv");
@@ -80,12 +83,12 @@ export function montar() {
   const linhas = [], faltas = [];
   for (const l of lugares) {
     if (l.pais === "BR") {
-      const m = Number(rais.get(l.lugar)?.mediana_rem_media_mensal);
+      const m = salarioDoMes(Number(rais.get(l.lugar)?.mediana_rem_media_mensal));
       if (!m) { faltas.push(`${l.lugar}: sem mediana da RAIS`); continue; }
       const h = horas("BR");
       for (const [f, n] of CASOS) {
         const r = casoBR(m, f, n);
-        linhas.push(linha(l.lugar, f, n, r.bruto, r.contribuicoes + r.imposto, Number(h.valor), ["br-mte-rais-2025-vinculos", ...FONTES_BR, h.fonte_id]));
+        linhas.push(linha(l.lugar, f, n, r.bruto, r.contribuicoes + r.imposto - r.beneficios, Number(h.valor), ["br-mte-rais-2025-vinculos", ...FONTES_BR, h.fonte_id], quitada ? "quitada" : "", "referencia", r.beneficios));
       }
     } else if (l.pais === "US") {
       const o = obs.find((x) => x.indicador === "salario_hora" && x.lugar === l.lugar);
@@ -97,10 +100,10 @@ export function montar() {
       const estado = ESTADO_US[l.lugar];
       // Linha sem variante: caminho do financiamento (E5). A linha `aluguel` existe em todos os lugares dos EUA,
       // sem os juros da casa, para o caminho do aluguel não herdar a dedução do financiamento (revisão 1.1.7, S6).
-      for (const variante of ["", "aluguel"]) for (const [f, n] of CASOS) {
+      for (const variante of quitada ? ["quitada"] : ["", "aluguel"]) for (const [f, n] of CASOS) {
         // Caminho do financiamento: juros da casa na dedução detalhada (E61). No aluguel, sem juros.
         const casa = variante ? { juros: 0, fontes: [] } : jurosDaCesta(cesta, l.lugar, f);
-        const predial = variante ? { predial: 0, fontes: [] } : predialDaCesta(cesta, l.lugar, f);
+        const predial = variante === "aluguel" ? { predial: 0, fontes: [] } : predialDaCesta(cesta, l.lugar, f);
         const plano = premioDaCesta(cesta, l.lugar, f);
         const sit = f === "adulto1" ? "solteiro" : "casal";
         const est = estado.conta(w * n - plano.premio, sit, f === "ref4" ? 2 : 0, Array(n).fill(w), variante, casa.juros);
@@ -134,7 +137,7 @@ export function montar() {
         if (pv.provisorio) faltas.push(`${l.lugar}: salário das privadas provisório (${pv.fonte}), sem o número da cidade`);
       }
       const h = horas("CN");
-      const variantes = ["", ...(LUGARES_CN[l.lugar].aluguelMes != null ? ["aluguel"] : [])];
+      const variantes = quitada ? ["quitada"] : ["", ...(LUGARES_CN[l.lugar].aluguelMes != null ? ["aluguel"] : [])];
       for (const variante of variantes) for (const [f, n] of CASOS) {
         const r = casoCN(l.lugar, w, f, n, variante);
         const fontes = [o.fonte_id, ...fontesPrivadas, ...(fator !== 1 ? ["cesta-nbs-cpi"] : []), ...LUGARES_CN[l.lugar].fontes, ...FONTES_CN];

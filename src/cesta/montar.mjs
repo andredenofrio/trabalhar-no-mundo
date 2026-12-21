@@ -3,6 +3,7 @@
 // cada item está em docs/cesta.md. O que não tem insumo vai para `faltas`, nunca como zero.
 // E98/E99 (tarefa 1.4.1): o montador recebe a composição da casa (adultos, crianças de 0 a 2 e de 6 a 11 anos) em vez
 // das duas famílias fixas; ref4 e adulto1 são duas composições, e as regras por pessoa estão em docs/familias.md.
+import { parteDeFerias, viagensDeTrabalhoMes } from "../salarios/ferias.mjs";
 import { DIAS_MES, DIAS_UTEIS_MES, fatorInflacao, contaTarifa, taxaMensal, prestacaoPrice, prestacaoSac, prestacaoCombinada, deflatoresMensais, fluxoPrice, fluxoSac, somaFluxos, mediaReal, seguroHipotecaUS, segurosSFH, comSeguros, fluxoSacTR, trMensal, linhasReserva, custoCarroMes, KM_POR_TRECHO, valeTransporte, salarioBasicoBR, VT_TETO, FAMILIAS_REF, areaNDSS, areaConstruidaCN } from "./contas.mjs";
 import { linhasCesta } from "./listas.mjs";
 import { cestaDoLugar, fatorEnergia, GRUPOS } from "./comida.mjs";
@@ -143,7 +144,8 @@ function listasDoLugar(ctx, L) {
     const p = porFonte.get(r.fonte_id.split(";")[0]);
     const f = ctx.fator(L.pais, p?.consultado_em || "");
     if (!Number.isFinite(f.fator)) { ctx.falta(L, r.familia, r.item, `${r.requisito}: ${f.aviso}`); continue; }
-    const promo = /black friday|promo/i.test(p?.observacao || "") && L.pais === "BR" ? "preço de promoção, provisório (E49)" : "";
+    // E49: na coleta nacional da semana de Black Friday, o preço de promoção traz o de tabela na observação.
+    const promo = r.fonte_id.split(";").some((id) => id.startsWith("cesta-br-nacional-") && /(?:^|[;.] )(?:Tabela|Preço de tabela exibido) R\$/.test(porFonte.get(id)?.observacao || "")) ? "preço de promoção, provisório (E49)" : "";
     out.push(linha(L, r.familia, r.item, {
       requisito: r.requisito, quantidade: Number(r.quantidade), unidade: r.unidade,
       custo: Number(r.quantidade) * Number(r.preco_unit) * f.fator, fonte_id: r.fonte_id,
@@ -294,6 +296,7 @@ function carro(ctx, L, fam, reserva) {
     preco: Number(preco.valor) * f(preco), entradaPct: entrada.valor, jurosAnualPct: juros.valor, convencao: CONVENCAO[L.pais],
     prazoMeses: prazo.valor, impostoCompraPct: imposto ? imposto.valor : 0, consumoKmPorLitro: consumo.valor, precoLitro,
     seguroAno: Number(seguro.valor) * f(seguro), taxasAno, manutencaoPorKm: Number(manut.valor) * f(manut), trabalhadores: n,
+    parteDoAno: 1 - parteDeFerias(L.pais),
   });
   const lim = [`regra de reserva da E9: ${reserva.nota || "nenhum transporte público serve para ir ao trabalho"}`, "um carro por casa (escolha do Claude, sujeita à revisão do André)"];
   const fixo = conta(1);
@@ -308,13 +311,13 @@ function carro(ctx, L, fam, reserva) {
       requisito: `Carro: combustível e manutenção de ida e volta, ${KM_POR_TRECHO} km por trecho nos dias úteis, ${t === 2 ? "2 trabalhadores" : "1 trabalhador"} (E9)`,
       quantidade: c.kmMes, unidade: "km por mês", custo: c.combustivel + c.manutencao, fonte_id: fontes(comb.fonte_id, consumo.fonte_id, manut.fonte_id),
       periodo: comb.periodo, fator: f(comb), tipo_dado: "conta_propria", trabalhadores: t ? String(t) : "",
-      limites: [`consumo de ${consumo.valor} km por litro`, `combustível a ${precoLitro.toFixed(3)} por litro`, comb.limites, consumo.nota, manut.nota].filter(Boolean).join("; "),
+      limites: [`consumo de ${consumo.valor} km por litro`, `combustível a ${precoLitro.toFixed(3)} por litro`, comb.limites, consumo.nota, manut.nota, "sem as viagens das férias (E135)"].filter(Boolean).join("; "),
     }));
   }
   return out;
 }
 
-// Transporte (E9): transporte público para cada adulto que trabalha, ida e volta nos dias úteis.
+// Transporte (E9): transporte público para cada adulto que trabalha, ida e volta nos dias úteis, fora das férias (E135).
 // Na família, uma linha para o caso com 1 trabalhador e outra para o caso com 2 (E52). Onde nenhum
 // transporte público serve (insumo `reserva_carro`), o carro (regra de reserva da E9).
 function transporte(ctx, L, fam) {
@@ -327,7 +330,7 @@ function transporte(ctx, L, fam) {
   if (!fonte) return ctx.falta(L, familia, "transporte", o ? "sem transporte público: regra de reserva da E9 (carro), conta do carro ainda não feita" : "sem tarifa de transporte público"), [];
   const tarifa = Number(fonte.valor), periodo = fonte.periodo;
   const f = ctx.fator(L.pais, periodo, fonte.fonte_id);
-  const viagens = 2 * DIAS_UTEIS_MES;
+  const viagens = 2 * DIAS_UTEIS_MES, noAno = viagensDeTrabalhoMes(L.pais) / viagens; // noAno: a parte do ano trabalhada
   const casos = fam.casos;
   const out = [];
   for (const n of casos) {
@@ -344,14 +347,16 @@ function transporte(ctx, L, fam) {
       custo = valeTransporte(porTrabalhador, basico);
       fonteW = fontes("br-planalto-lei7418", w.fonte_ids.split(";")[0]);
       limVT = custo < porTrabalhador
-        ? `vale-transporte: o trabalhador paga ${Math.round(VT_TETO * 100)}% do salário básico (R$ ${n2(basico)}), e o patrão paga o resto da passagem (R$ ${n2(porTrabalhador)} por mês)`
-        : `vale-transporte: a passagem do mês fica abaixo de ${Math.round(VT_TETO * 100)}% do salário básico (R$ ${n2(basico)}), então o trabalhador paga tudo`;
+        ? `vale-transporte, num mês de trabalho: o trabalhador paga ${Math.round(VT_TETO * 100)}% do salário básico (R$ ${n2(basico)}), e o patrão paga o resto da passagem (R$ ${n2(porTrabalhador)} por mês)`
+        : `vale-transporte, num mês de trabalho: a passagem fica abaixo de ${Math.round(VT_TETO * 100)}% do salário básico (R$ ${n2(basico)}), então o trabalhador paga tudo`;
     }
+    // O teto do vale-transporte é de cada mês trabalhado; a média do ano desconta as férias.
+    custo *= noAno;
     out.push(linha(L, familia, "transporte", {
       requisito: `Transporte público de ida e volta nos dias úteis, ${n === 2 ? "2 trabalhadores" : "1 trabalhador"} (E9)`,
-      quantidade: viagens * trab, unidade: "viagens por mês", custo: custo * trab,
+      quantidade: viagens * noAno * trab, unidade: "viagens por mês", custo: custo * trab,
       fonte_id: fontes(fonte.fonte_id, fonteW), periodo, fator: f.fator, tipo_dado: fonte.tipo_dado,
-      limites: [fonte.limites || fonte.nota, limVT].filter(Boolean).join("; "), trabalhadores: n ? String(n) : "",
+      limites: [fonte.limites || fonte.nota, limVT, "sem as viagens das férias (E135)"].filter(Boolean).join("; "), trabalhadores: n ? String(n) : "",
     }));
   }
   return out;
@@ -472,6 +477,16 @@ function custosFixosDoDono(ctx, L, fam, valor25) {
   });
 }
 
+// E122 e E123: no Brasil, o anúncio de aluguel vem sem condomínio e IPTU, e quem aluga paga os dois à parte: o condomínio
+// do mês pela lei (Lei 8.245/1991, art. 23, XII) e o IPTU pelo contrato, que costuma repassá-lo (art. 22, VIII). São os
+// mesmos da casa comprada. Na China e nos EUA não muda: o aluguel bruto dos EUA já traz as contas da casa.
+export const ENCARGOS_INQUILINO = "Condomínio e IPTU de quem aluga";
+const FONTES_INQUILINO = ["cesta-br-lei-8245", "cesta-br-quintoandar-iptu-2026"];
+const encargosDoInquilino = (dono) => ({
+  ...dono, variante: "aluguel", requisito: `${ENCARGOS_INQUILINO}, por mês: os mesmos da casa comprada (E72, E122, E123)`,
+  fonte_id: fontes(dono.fonte_id, ...FONTES_INQUILINO),
+});
+
 // Moradia (E4, E5, E6, E40, E45): prestação do financiamento do apartamento de 2 quartos (família)
 // ou de 1 quarto (adulto sozinho); aluguel do mesmo imóvel como variante. E98: o imóvel tem os quartos da composição;
 // o preço por quartos (EUA) ou por m² de imóveis com aquele número de quartos (Brasil, onde o índice separa) vem da
@@ -541,6 +556,10 @@ function moradia(ctx, L, fam) {
         custo: Number(al.valor) * (porM2 ? Number(area.valor) : 1) * fa.fator, fonte_id: fontes(al.fonte_id, area?.fonte_id), periodo: al.periodo,
         fator: fa.fator, tipo_dado: al.tipo_dado, limites: al.limites, variante: "aluguel",
       }));
+      if (L.pais === "BR") {
+        if (dono) out.push(encargosDoInquilino(dono));
+        else ctx.falta(L, familia, "moradia", "E123: aluguel sem o condomínio e o IPTU");
+      }
       if (/aluguel bruto/i.test(al.limites || "")) for (const [item, oque] of [["energia", "luz, gás e combustível"], ["agua", "água e esgoto"]]) {
         out.push(linha(L, familia, item, { requisito: `${oque[0].toUpperCase() + oque.slice(1)} já pagos no aluguel bruto (variante aluguel)`, quantidade: 0, custo: 0, fonte_id: al.fonte_id, periodo: al.periodo, tipo_dado: al.tipo_dado, variante: "aluguel", limites: "o aluguel bruto do Census inclui as contas da casa; sem esta linha, a variante contaria as contas duas vezes" }));
       }

@@ -83,16 +83,16 @@ export function gerarQuestionario(root, envio = { url: process.env.WWF_ENVIO_URL
     valores: porCaso((d) => d.prestH, (v) => horas(v), { nota: (p, d) => (d.abat > 0 ? `${dinheiro(p, d.prest)}, e o fundo paga ${dinheiro(p, d.abat)}` : `${dinheiro(p, d.prest)}, sem fundo de habitação`) }),
     fontes: () => "" });
   add({ id: "moradia-dono", tema: "Moradia", titulo: "Custos de quem é dono da casa", cmp: "p", melhor: "menor", leia: "moradia-dono",
-    contexto: "O que quem compra paga todo mês além da prestação, conforme o país: no Brasil, o imposto predial (IPTU) e o condomínio, onde a moradia típica é apartamento; na China, a taxa de condomínio; nos EUA, o imposto predial e o seguro da casa. Quando o lugar não tem dado do condomínio, entra o de outra cidade, como diz a nota. Em horas de trabalho por mês.",
+    contexto: "O que quem compra paga todo mês além da prestação, conforme o país: no Brasil, o imposto predial (IPTU) e o condomínio de um apartamento, menos em Capivari, Itacoatiara e Bom Jardim, onde quase não há apartamento e o condomínio entra como zero; na China, a taxa de condomínio, menos em Tancheng, no campo, onde quase toda família construiu a própria casa; nos EUA, o imposto predial e o seguro da casa. Quando o lugar não tem dado do condomínio, entra o de outra cidade, como diz a nota. Em horas de trabalho por mês.",
     valores: porCaso((d) => d.donoH, (v) => horas(v), { nota: (p, d) => `${dinheiro(p, d.dono)}${d.donoOutro ? `; condomínio pela taxa de ${d.donoOutro}` : ""}` }), fontes: (p, d) => linksFontes(fontes, d.donoFontes, 2) });
   add({ id: "moradia-aluguel", tema: "Moradia", titulo: "Alugar em vez de comprar", cmp: "p", melhor: "menor", leia: "moradia-aluguel",
-    contexto: "Aluguel de um imóvel do mesmo tamanho. Quando o lugar não tem aluguel medido, entra o de uma cidade maior da região, em geral mais cara, como diz a nota. Na China, só há aluguel medido em Xangai: nos outros tipos de lugar, a China fica sem número nesta pergunta (e ganha meio ponto na conta do resultado), e o número de Xangai aparece só como referência. No Brasil e em Xangai, é o preço de anúncio; nos EUA, a mediana do que todos os inquilinos pagam, inclusive quem mora há muito tempo no mesmo lugar, com as contas da casa (luz, gás e água) dentro. Em horas de trabalho por mês, com o salário de cada lugar.",
+    contexto: "Aluguel de um imóvel do mesmo tamanho. Quando o lugar não tem aluguel medido, entra o de uma cidade maior da região, em geral mais cara, como diz a nota. Na China, só há aluguel medido em Xangai: nos outros tipos de lugar, a China fica sem número nesta pergunta (e ganha meio ponto na conta do resultado), e o número de Xangai aparece só como referência. No Brasil, é o preço de anúncio mais o condomínio e o IPTU, que costumam vir no boleto de quem aluga; em Xangai, o preço de anúncio; nos EUA, a mediana do que todos os inquilinos pagam, inclusive quem mora há muito tempo no mesmo lugar, com as contas da casa (luz, gás e água) dentro. Em horas de trabalho por mês, com o salário de cada lugar.",
     valores: porCaso((d) => (d.aluguel.proprio ? d.aluguel.horas : NaN), (v) => horas(v), {
       sem: () => "sem aluguel medido",
       nota: (p, d) => (d.aluguel.proprio
-        ? [dinheiro(p, d.aluguel.custo), d.aluguel.outro ? `dado de ${d.aluguel.outro.de}, usado no lugar de ${d.aluguel.outro.no}, em geral mais caro` : "", d.aluguel.bruto ? "com as contas da casa dentro" : ""].filter(Boolean).join("; ")
+        ? [dinheiro(p, d.aluguel.custo) + (d.aluguel.encargos ? `, com ${dinheiro(p, d.aluguel.encargos.custo)} de ${d.aluguel.encargos.nome}` : ""), d.aluguel.outro ? `dado de ${d.aluguel.outro.de}, usado no lugar de ${d.aluguel.outro.no}, em geral mais caro` : "", d.aluguel.bruto ? "com as contas da casa dentro" : ""].filter(Boolean).join("; ")
         : `em Xangai: ${fmt(d.aluguel.horas)} h por mês (${dinheiro(p, d.aluguel.custo)})`) }),
-    fontes: (p, d) => linksFontes(fontes, d.aluguel.fontes, 2) });
+    fontes: (p, d) => linksFontes(fontes, d.aluguel.fontes, 3) });
 
   // COMIDA
   add({ id: "comida-familia", tema: "Comida", titulo: "Comida saudável por mês", cmp: "p", melhor: "menor", leia: "cesta-comida",
@@ -168,7 +168,7 @@ export function gerarQuestionario(root, envio = { url: process.env.WWF_ENVIO_URL
   painel("Tempo", "jornada_efetiva_semanal", "Jornada de verdade por semana", "menor", "Horas que quem trabalha em tempo integral de fato trabalha numa semana.");
   painel("Tempo", "horas_anuais_por_trabalhador", "Horas trabalhadas no ano", "menor", "Média de horas trabalhadas por ano por quem trabalha, já com férias e feriados.");
   add({ id: "folga", tema: "Tempo", titulo: "Horas que sobram depois de pagar o básico", cmp: "p", melhor: "maior", leia: "folga",
-    contexto: "As horas que os adultos da casa trabalham no mês menos as horas que o básico pede: casa, comida, transporte, saúde, escola, roupa, contas, lazer, a reserva de 5% para imprevistos e, se você marcou, a creche. Quando o salário não fecha o mês, aparece quanto falta.",
+    contexto: "As horas que os adultos da casa trabalham no mês, na média do ano e já sem as férias pagas, menos as horas que o básico pede: casa, comida, transporte, saúde, escola, roupa, contas, lazer, a reserva de 5% para imprevistos e, se você marcou, a creche. Quando o salário não fecha o mês, aparece quanto falta.",
     valores: porCaso((d) => d.folga, (v) => `${v < 0 ? "faltam" : "sobram"} ${fmt(Math.abs(v))} h por mês`, { nota: (p, d) => `trabalhando ${fmt(d.horasMes)} h por mês${d.trabalhadores > 1 ? " cada" : ""}` }), fontes: () => "" });
   painel("Tempo", "trabalho_domestico_nao_pago_mulheres", "Trabalho doméstico não pago das mulheres", "menor", "Parte do dia que as mulheres passam em trabalho doméstico e de cuidado sem pagamento.");
 
@@ -250,7 +250,6 @@ ${contador("e", "Crianças de 6 a 11 anos", 1)}
   const tiposHtml = TIPOS.map(([t, rotulo]) => `<label class="caso tipo"><input type="radio" name="tipo" value="${t}"${t === "mediana" ? " checked" : ""}><span><b>${esc(rotulo)}</b><small>${esc(lugaresDoTipo(t))}</small></span></label>`).join("");
   const site = envio.site ? `<a href="${esc(envio.site)}">${esc(envio.site.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>` : "";
   const corpo = `<header class="hero q-hero" id="q-hero"><div class="ribbon" aria-hidden="true"><i></i><i></i><i></i></div><div class="wrap">
-<a class="back" href="metodo.html">← Página do método</a>
 <h1>Trabalhar no <span class="u-br">Brasil</span>, na <span class="u-cn">China</span> ou nos <span class="u-us">EUA</span>?</h1>
 <p class="lead">${itens.length} perguntas curtas, cerca de 8 minutos. Cada uma mostra uma parte da vida de quem trabalha nos três países: a casa, a comida, a saúde, a escola, o tempo, a proteção. Você diz quanto cada uma pesa para você, e no fim vê qual país combina com os seus pesos.</p>
 <p class="qnote">A maior parte dos números é do WWF, de 2025, no tipo de lugar que você escolher em cada país: a maior cidade, uma cidade rica, uma de renda média-alta, uma do meio pela renda, uma pobre ou um lugar no campo; as perguntas sobre o país inteiro mostram dados oficiais de cada país. Quando dá, o custo vem em horas de trabalho, que comparam os países sem converter moeda. Cada pergunta leva ao trecho do método que explica a conta.</p>
@@ -502,7 +501,7 @@ function marcarInicio(){lerCasa(estado.caso);desenharCasa();var rt=document.quer
 ler();marcarInicio();aplicarCaso();
 if(estado.fase==='perguntas'){mostrar('perguntas');irPara(estado.i)}else if(estado.fase==='resultado'&&Object.keys(estado.respostas).length){resultado()}else mostrar('inicio');
 })();`;
-  return pagina({ titulo: "Trabalhar no Brasil, na China ou nos EUA?", css, corpo, script });
+  return pagina({ atual: "questionario", titulo: "Trabalhar no Brasil, na China ou nos EUA?", css, corpo, script });
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

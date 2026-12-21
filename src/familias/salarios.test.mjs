@@ -21,30 +21,30 @@ const perto = (a, b, tol = 0.01) => assert.ok(Math.abs(a - b) <= tol, `${a} não
 const casa = (adultos, trabalhadores, filhos) => ({ adultos, trabalhadores, filhos });
 
 // --- Brasil ---------------------------------------------------------------------------------------------------
-// Imposto de um trabalhador com m = 3.004,76 e k dependentes: 112,63 (0), 98,41 (1), 65,50 (2), 0 (3 ou mais).
+// Imposto de um trabalhador com m = 3.004,76 e k dependentes: 99,53 (0), 85,31 (1), 51,09 (2), 0 (3 ou mais).
 const m = 3004.76;
 
 test("Brasil: o imposto de um trabalhador cai com os dependentes", () => {
-  [112.63, 98.41, 65.5, 0, 0].forEach((v, k) => perto(anoTrabalhadorBR(m, k).imposto, v));
+  [99.53, 85.31, 51.09, 0, 0].forEach((v, k) => perto(anoTrabalhadorBR(m, k).imposto, v));
 });
 
 test("Brasil: adulto sozinho com filhos deduz os filhos; com 3 filhos não paga imposto", () => {
-  perto(casoBRCasa(m, casa(1, 1, 1)).imposto, 98.41);
-  perto(casoBRCasa(m, casa(1, 1, 2)).imposto, 65.5);
+  perto(casoBRCasa(m, casa(1, 1, 1)).imposto, 85.31);
+  perto(casoBRCasa(m, casa(1, 1, 2)).imposto, 51.09);
   perto(casoBRCasa(m, casa(1, 1, 3)).imposto, 0);
 });
 
 test("Brasil: casal sem filhos com 1 salário deduz o cônjuge sem renda; com 2 salários, ninguém é dependente", () => {
-  perto(casoBRCasa(m, casa(2, 1, 0)).imposto, 98.41);
-  perto(casoBRCasa(m, casa(2, 2, 0)).imposto, 2 * 112.63);
+  perto(casoBRCasa(m, casa(2, 1, 0)).imposto, 85.31);
+  perto(casoBRCasa(m, casa(2, 2, 0)).imposto, 2 * 99.53);
   perto(casoBRCasa(m, casa(2, 2, 0)).bruto, 2 * anoTrabalhadorBR(m, 0).bruto);
 });
 
 test("Brasil: com 2 salários e 4 filhos, a divisão de menor imposto é 3 para um e 1 para o outro", () => {
-  // 4 + 0: 0 + 112,63; 3 + 1: 0 + 98,41; 2 + 2: 65,50 + 65,50
-  perto(casoBRCasa(m, casa(2, 2, 4)).imposto, 98.41);
-  perto(casoBRCasa(m, casa(2, 2, 1)).imposto, 98.41 + 112.63);
-  perto(casoBRCasa(m, casa(2, 2, 3)).imposto, 112.63); // 3 + 0: 0 + 112,63; 2 + 1: 65,50 + 98,41
+  // 4 + 0: 0 + 99,53; 3 + 1: 0 + 85,31; 2 + 2: 51,09 + 51,09
+  perto(casoBRCasa(m, casa(2, 2, 4)).imposto, 85.31);
+  perto(casoBRCasa(m, casa(2, 2, 1)).imposto, 85.31 + 99.53);
+  perto(casoBRCasa(m, casa(2, 2, 3)).imposto, 99.53); // 3 + 0: 0 + 99,53; 2 + 1: 51,09 + 85,31
 });
 
 test("Brasil: os casos de hoje continuam iguais", () => {

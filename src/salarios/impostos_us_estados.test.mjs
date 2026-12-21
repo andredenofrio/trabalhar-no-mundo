@@ -34,7 +34,12 @@ test("Nova York com juros acima da dedução padrão: detalhada sem o imposto es
   // tributável 60.148; estado 600 + 5,5% x 46.248 = 3.143,64; cidade 1.813 + 3,876% x 10.148 = 2.206,34,
   // menos 63 e a redução escolar 21 + 0,228% x 48.148 = 130,78
   perto(r.imposto, 3143.64 + 2012.56);
-  assert.throws(() => novaYork(250000, "casal", 1, 1, [125000, 125000], 30000));
+  // AGI de 250.000: a linha 46 tira 25% dos juros, 22.500; tributável 225.500; planilha 2: 8.553 + 6% x 63.950 + 333 + 807 = 13.530;
+  // crédito por filho 1.330 - 16,5 x 140 = 0; cidade 3.264 + 3,876% x 135.500 = 8.515,98, menos 125 e 37 + 0,228% x 203.900 = 501,89
+  perto(novaYork(250000, "casal", 1, 1, [125000, 125000], 30000).imposto, 13530 + 7889.09);
+  // Solteiro com AGI de 120.000: detalhada 14.000 x (1 - 25% x 0,4) = 12.600; tributável 107.400; tabela 4.271 + 6% x 26.750 = 5.876;
+  // planilha 7: 5.876 + (6.444 - 5.876) x 0,247 = 6.016,30; cidade 1.813 + 3,876% x 57.400 = 4.037,82, menos 63 e 21 + 0,228% x 95.400 = 238,51
+  perto(novaYork(120000, "solteiro", 0, 0, [120000], 14000).imposto, 6016.30 + 3736.31);
 });
 
 test("Minnesota: casal com 2 filhos acima de US$ 70.232 não recebe crédito estadual", () => {

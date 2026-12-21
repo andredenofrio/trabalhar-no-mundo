@@ -270,3 +270,37 @@ emenda E116: auditoria da PPC com 6 lugares por país (OWNS da 1.6.4); releitura
 1.6.4: reserva liberada
 frente 1.6 Renda média-alta: N1 reverificado (1.6.1 a 1.6.4)
 emenda E117: PRD e Claude Doc com 18 lugares, 6 por país
+1.5.6 READY (1.5.2 e 1.6.3 VERIFIED)
+emenda E118: pendência 10 do PRD concluída no Doc e em PRD.md
+emenda E119: 1.5.6 em andamento; página de alavancas gerada por script, G1 com conferência automática
+1.5.6 espera o dono, falta 1: aprovar a página de alavancas; releitura independente registrada, achados corrigidos
+emenda E120: página visual das alavancas em docs/alavancas.html, a pedido do André; releitura da página visual aberta
+1.5.6: releitura da página visual registrada, achados corrigidos; espera o dono, falta 1: aprovar a página visual
+emenda E121: aluguel nas páginas de alavancas; releitura independente registrada, achados corrigidos; 1.5.6 espera o dono: condomínio no aluguel do estudo e aprovação da página
+emendas E122, E123 e E124: condomínio e IPTU no aluguel do Brasil (tarefa 1.5.7, em andamento) e o i com a explicação de cada número na página de alavancas; releitura independente aberta
+emenda E125: gráficos com a casa comprada ou alugada; releituras das explicações e dos gráficos registradas, achados corrigidos; 1.5.7 espera o OK para publicar, e 1.5.6 a aprovação da página
+1.5.7 VERIFIED: reverificada inteira (6 de 6); a publicação passou à 1.5.8 (E126)
+emenda E126: tabela, comparação e história numa página só; 1.5.8 em andamento
+1.5.8 espera o dono, falta 1: publicar; 1.5.6 espera o dono, falta 1: aprovar a página das cidades; releitura registrada, 14 achados corrigidos
+emenda E127: página das cidades num caminho só, com aluguel como padrão e horas de cada adulto; releitura do percurso registrada, 10 achados corrigidos; espera o dono: casa já paga, aprovação da página e publicação
+1.5.8: 60,2% de casas próprias testado (manual da PNAD Contínua e Censo 2022, tabela 9929); número vale, rótulo trocado para sem prestação e corte por família na janela da casa; falta releitura independente do parágrafo
+emenda E128: casa sem prestação como terceira opção nas 18 cidades, com o salário refeito sem o desconto dos juros; testes ampliados; releitura independente em andamento
+1.5.8: releitura da casa sem prestação registrada, 414 valores conferidos, 14 de 15 achados corrigidos; espera o dono: condomínio de Itacoatiara e Bom Jardim, aprovação da página e publicação
+emenda E129: condomínio zero em Itacoatiara e Bom Jardim no estudo inteiro; só as linhas das duas cidades mudaram nas tabelas; escala das barras corrigida; releitura em andamento
+emenda E130: taxa de prédio zero em Tancheng, mesma regra da E129; segunda releitura registrada, 9 achados corrigidos; espera o dono: aprovação da página das horas e publicação
+emendas E131 e E132: seletor de cidades com tipo, tamanho e parecidas; saúde e escola separadas; tempo até o trabalho no backlog, com dado achado para Brasil e EUA; espera o dono
+emenda E133: tempo no caminho do trabalho como linha à parte em 15 das 18 cidades; método das faixas validado nos EUA; releitura em andamento
+emenda E134: tabela 10330 no tempo do caminho; terceira releitura registrada, 12 achados corrigidos; arquivos livres para a sessão das proteções trabalhistas (férias, E135)
+emenda E135: férias pagas fora das horas trabalhadas nos três países; 1.5.9 em andamento: reserva e IN-FLIGHT; arquivos das 1.5.6 e 1.5.8 liberados pela sessão das cidades
+1.5.9 VERIFIED: reverificada inteira (6 de 6); releitura independente registrada, 10 achados corrigidos; o PRD espera o sim do dono
+1.5.9: reserva liberada; arquivos devolvidos à sessão das cidades
+emenda E135: PRD e aba Metodologia atualizados com o sim do dono
+emendas E136 e E137: parte das casas na escolha da casa e escola sem virar zero, aplicadas sobre a E135; três textos antigos corrigidos; releitura em andamento
+emenda E138: opção financiada, área de cada porcentagem e foco do teclado; quarta releitura registrada; arquivos livres para a sessão das proteções trabalhistas (salário-família e abono, E139)
+emenda E139: salário-família e abono do PIS no líquido do Brasil; 1.5.10 em andamento: reserva e IN-FLIGHT; arquivos liberados pela sessão das cidades
+emenda E140: troca desigual documentada para quem continuar (docs/troca-desigual.md na 1.5.3; conta do Brasil no Backlog); nenhum número muda
+emenda E141: terço de férias contado uma vez só, sobre achado da releitura da E139; 1.5.10 segue em andamento, segunda releitura aberta
+1.5.10 VERIFIED: reverificada inteira (6 de 6); duas releituras independentes registradas, 19 achados tratados; o PRD espera o sim do dono
+1.5.10: reserva liberada; arquivos devolvidos à sessão das cidades
+emendas E142 a E145: página das horas na tela inteira, abono do PIS dito onde entra, salário que se troca e o que fecha a conta, página das horas na entrada do site; releitura em andamento
+1.5.8 VERIFIED: 8 de 8; emenda E146; página das horas publicada como entrada do site, igual a deploy/; falta o commit, que espera o André

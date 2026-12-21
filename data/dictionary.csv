@@ -179,10 +179,11 @@ data/wages.csv,grupo,referencia: salário de tempo integral com as horas efetiva
 data/wages.csv,familia,"ref4 ou adulto1, como em basket",não se aplica,codigo
 data/wages.csv,trabalhadores,Número de trabalhadores da família (1 ou 2): muda o imposto e os créditos,pessoas,numero
 data/wages.csv,variante,Vazio no caminho do financiamento; aluguel quando as deduções seguem o caminho do aluguel (E60),não se aplica,codigo
-data/wages.csv,salario_mensal_bruto,"Salário bruto mensal de cada trabalhador (no Brasil, com 13º e terço de férias)","moeda local por mês, em dinheiro de 2025",numero
-data/wages.csv,descontos_pct,"Impostos e contribuições do trabalhador menos os créditos pagos em dinheiro, em parte do bruto",% do bruto,numero
+data/wages.csv,salario_mensal_bruto,"Salário bruto mensal de cada trabalhador (no Brasil, com 13º e terço de férias, contado uma vez, E141)","moeda local por mês, em dinheiro de 2025",numero
+data/wages.csv,descontos_pct,"Impostos e contribuições do trabalhador menos os créditos pagos em dinheiro (EUA) e menos o salário-família e o abono do PIS (Brasil, E139), em parte do bruto",% do bruto,numero
+data/wages.csv,beneficios_mensal,"Salário-família e abono do PIS por mês de cada trabalhador, na média do ano, já somados no líquido (E139); zero na China e nos EUA","moeda local por mês, em dinheiro de 2025",numero
 data/wages.csv,salario_mensal_liquido,Salário líquido mensal de cada trabalhador,"moeda local por mês, em dinheiro de 2025",numero
-data/wages.csv,horas_mes,Horas efetivas de trabalho por mês de cada trabalhador,horas por mês,numero
+data/wages.csv,horas_mes,"Horas efetivas de trabalho por mês de cada trabalhador, na média do ano, já sem as férias pagas (E135)",horas por mês,numero
 data/wages.csv,salario_hora_liquido,Salário líquido dividido pelas horas efetivas,moeda local de 2025 por hora,numero
 data/wages.csv,fonte_ids,"Fontes do salário, das horas e dos impostos, separadas por ponto e vírgula",não se aplica,lista
 out/dlh.csv,recorte,Lugar (contract/lugares.csv),não se aplica,codigo
@@ -192,7 +193,7 @@ out/dlh.csv,variante,"Vazio no resultado principal; aluguel, lazer_completo ou h
 out/dlh.csv,custo_mensal,"Custo privado mensal da cesta da família, antes do abatimento do fundo de habitação","moeda local por mês, em dinheiro de 2025",numero
 out/dlh.csv,abatimento_fundo,"Parte da prestação da casa paga pelo FGTS ou pelo fundo de habitação chinês (E55); as horas, o comprometimento e a renda residual usam o custo menos este abatimento (C)","moeda local por mês, em dinheiro de 2025",numero
 out/dlh.csv,salario_hora_liquido,Salário líquido por hora de cada trabalhador (W),moeda local de 2025 por hora,numero
-out/dlh.csv,horas_mes,Horas efetivas de trabalho por mês de cada trabalhador (h),horas por mês,numero
+out/dlh.csv,horas_mes,"Horas efetivas de trabalho por mês de cada trabalhador (h), na média do ano, já sem as férias pagas (E135)",horas por mês,numero
 out/dlh.csv,trabalhadores,Trabalhadores da família,pessoas,numero
 out/dlh.csv,renda_familia,Renda líquida da família: trabalhadores vezes W vezes h,"moeda local por mês, em dinheiro de 2025",numero
 out/dlh.csv,dlh_horas,Horas de trabalho por mês que a família precisa somar para pagar a cesta: C (custo menos abatimento) dividido por W,"horas por mês, somadas entre os trabalhadores",numero
@@ -220,7 +221,7 @@ out/familias_horas.csv,variante,Vazio no caminho do financiamento (compra da cas
 out/familias_horas.csv,custo_mensal,"Custo privado mensal da cesta do tipo de casa, antes do abatimento do fundo de habitação","moeda local por mês, em dinheiro de 2025",numero
 out/familias_horas.csv,abatimento_fundo,"Parte da prestação da casa paga pelo FGTS ou pelo fundo de habitação chinês (E55), com o depósito de cada trabalhador da casa; zero nos EUA e no aluguel","moeda local por mês, em dinheiro de 2025",numero
 out/familias_horas.csv,salario_hora_liquido,"Salário líquido por hora de cada trabalhador do tipo de casa (W), de out/familias_salarios.csv",moeda local de 2025 por hora,numero
-out/familias_horas.csv,horas_mes,Horas efetivas de trabalho por mês de cada trabalhador (h),horas por mês,numero
+out/familias_horas.csv,horas_mes,"Horas efetivas de trabalho por mês de cada trabalhador (h), na média do ano, já sem as férias pagas (E135)",horas por mês,numero
 out/familias_horas.csv,renda_familia,Renda líquida da casa: trabalhadores vezes W vezes h,"moeda local por mês, em dinheiro de 2025",numero
 out/familias_horas.csv,dlh_horas,"Horas de trabalho por mês que a casa precisa somar para pagar a cesta: o custo menos o abatimento, dividido por W","horas por mês, somadas entre os trabalhadores",numero
 out/familias_horas.csv,comprometimento_pct,"Custo da cesta, menos o abatimento, sobre a renda líquida da casa",% da renda,numero
@@ -232,10 +233,10 @@ out/familias_salarios.csv,trabalhadores,Adultos da casa que trabalham (1 ou 2),p
 out/familias_salarios.csv,criancas_0_2,Crianças de 0 a 2 anos,pessoas,numero
 out/familias_salarios.csv,criancas_6_11,Crianças de 6 a 11 anos,pessoas,numero
 out/familias_salarios.csv,variante,Vazio no caminho do financiamento (compra da casa); aluguel nos lugares onde a cesta tem aluguel,não se aplica,codigo
-out/familias_salarios.csv,salario_mensal_bruto,"Salário bruto mensal de cada trabalhador, igual para todos os tipos de casa do lugar (no Brasil, com 13º e terço de férias)","moeda local por mês, em dinheiro de 2025",numero
-out/familias_salarios.csv,descontos_pct,"Impostos e contribuições do trabalhador menos os créditos pagos em dinheiro, com os dependentes do tipo de casa, em parte do bruto",% do bruto,numero
+out/familias_salarios.csv,salario_mensal_bruto,"Salário bruto mensal de cada trabalhador, igual para todos os tipos de casa do lugar (no Brasil, com 13º e terço de férias, contado uma vez, E141)","moeda local por mês, em dinheiro de 2025",numero
+out/familias_salarios.csv,descontos_pct,"Impostos e contribuições do trabalhador menos os créditos pagos em dinheiro (EUA) e menos o salário-família e o abono do PIS (Brasil, E139), com os dependentes do tipo de casa, em parte do bruto",% do bruto,numero
 out/familias_salarios.csv,salario_mensal_liquido,Salário líquido mensal de cada trabalhador,"moeda local por mês, em dinheiro de 2025",numero
-out/familias_salarios.csv,horas_mes,Horas efetivas de trabalho por mês de cada trabalhador,horas por mês,numero
+out/familias_salarios.csv,horas_mes,"Horas efetivas de trabalho por mês de cada trabalhador, na média do ano, já sem as férias pagas (E135)",horas por mês,numero
 out/familias_salarios.csv,salario_hora_liquido,Salário líquido dividido pelas horas efetivas,moeda local de 2025 por hora,numero
 out/ppp_audit.csv,hipotese,"Hipótese da auditoria da PPC, H1 a H7 (E88)",não se aplica,codigo
 out/ppp_audit.csv,cenario,"O caso calculado: lugar, família e parte da cesta",não se aplica,texto

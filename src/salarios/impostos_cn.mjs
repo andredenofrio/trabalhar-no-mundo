@@ -76,28 +76,30 @@ const dentro = (w, faixa, nome, lugar) => {
   if (faixa && (w < faixa[0] || w > faixa[1])) throw new Error(`${lugar}: salário ${w.toFixed(0)} fora da ${nome} (${faixa.join(" a ")}); a conta não trata piso e teto`);
 };
 
-// Um trabalhador: contribuições do ano e base do imposto antes das deduções especiais.
-function trabalhador(lugar, w) {
+// Um trabalhador: contribuições do ano e base do imposto antes das deduções especiais. `livre`: o salário não é o do estudo, e sim o
+// que a pessoa escreve na página das horas (E144); fora da faixa, a contribuição sai do piso ou do teto da base.
+const naBase = (w, faixa) => (faixa ? Math.min(Math.max(w, faixa[0]), faixa[1]) : w);
+function trabalhador(lugar, w, livre) {
   const p = LUGARES_CN[lugar];
-  dentro(w, p.base, "base da seguridade", lugar);
-  dentro(w, p.baseFundo, "base do fundo de habitação", lugar);
-  const contribuicoes = 12 * w * (p.previdencia + p.saude + p.desemprego + GJJ);
+  if (!livre) { dentro(w, p.base, "base da seguridade", lugar); dentro(w, p.baseFundo, "base do fundo de habitação", lugar); }
+  const contribuicoes = 12 * (naBase(w, p.base) * (p.previdencia + p.saude + p.desemprego) + naBase(w, p.baseFundo) * GJJ);
   return { renda: 12 * w, contribuicoes, antes: 12 * w - DEDUCAO_FIXA - contribuicoes };
 }
 
-// Uma casa (E98, tarefa 1.4.2), salário mensal w por trabalhador; `variante`: "" (financiamento) ou "aluguel".
+// Uma casa (E98, tarefa 1.4.2), salário mensal w por trabalhador; `variante`: "" (financiamento), "aluguel" ou "quitada"
+// (casa sem prestação, E128: sem juros nem aluguel para deduzir).
 // `filhos`: crianças de 0 a 2 anos (3岁以下婴幼儿照护) e de 6 a 11 (子女教育), 2.000 元 por mês cada uma
 // [cn-chinatax-guofa-2023-13]; cada dedução vai 100% para um dos pais ou metade para cada [cn-chinatax-guofa-2018-41;
 // cn-jstax-guofa-2022-8]. Com 1 trabalhador, ele fica com tudo (o outro adulto não tem renda); com 2, vale a divisão
 // (das crianças e da moradia) que dá o menor imposto da casa (E56).
-export function casoCNCasa(lugar, w, { adultos, trabalhadores, filhos = 0 }, variante = "") {
+export function casoCNCasa(lugar, w, { adultos, trabalhadores, filhos = 0 }, variante = "", livre = false) {
   const p = LUGARES_CN[lugar];
   if (!p) throw new Error(`lugar sem regras: ${lugar}`);
   if (!(adultos === 1 && trabalhadores === 1) && !(adultos === 2 && (trabalhadores === 1 || trabalhadores === 2))) throw new Error(`casa inválida: ${adultos} adultos, ${trabalhadores} trabalhando`);
   if (!Number.isInteger(filhos) || filhos < 0) throw new Error(`casa inválida: ${filhos} filhos`);
   if (variante === "aluguel" && p.aluguelMes == null) throw new Error(`${lugar}: dedução de aluguel sem o porte da cidade`);
-  const moradia = variante === "aluguel" ? 12 * p.aluguelMes : JUROS_ANO;
-  const t = trabalhador(lugar, w);
+  const moradia = variante === "aluguel" ? 12 * p.aluguelMes : variante === "quitada" ? 0 : JUROS_ANO;
+  const t = trabalhador(lugar, w, livre);
   if (trabalhadores === 1) return { bruto: t.renda, contribuicoes: t.contribuicoes, imposto: tabela(t.antes - moradia - filhos * FILHO_ANO) };
   // Cada filho: 100% para um dos pais ou metade para cada; moradia para um dos dois. Fica a divisão de menor imposto.
   const partes = [[FILHO_ANO, 0], [0, FILHO_ANO], [FILHO_ANO / 2, FILHO_ANO / 2]];

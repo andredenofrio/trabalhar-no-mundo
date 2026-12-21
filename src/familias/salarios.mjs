@@ -14,15 +14,15 @@ import { fileURLToPath } from "node:url";
 import { readObjects, toCSV } from "../dlh/csv.mjs";
 import { fatorInflacao } from "../cesta/contas.mjs";
 import { montarCesta } from "../cesta/montar.mjs";
-import { casoBRCasa } from "../salarios/impostos_br.mjs";
+import { casoBRCasa, salarioDoMes } from "../salarios/impostos_br.mjs";
 import { federalUSCasa, situacaoUS } from "../salarios/impostos_us.mjs";
 import { novaYork, minnesota, indiana, texas, pennsylvania } from "../salarios/impostos_us_estados.mjs";
 import { casoCNCasa, LUGARES_CN, PRIVADAS_CN, PESO_PRIVADAS, salarioPonderado } from "../salarios/impostos_cn.mjs";
+import { semanasDeTrabalhoMes } from "../salarios/ferias.mjs";
 import { tiposDeCasa, composicoes, lerEntrada } from "./cesta.mjs";
 
 export const COLUNAS_FAMILIAS_SALARIOS = ["lugar", "familia", "adultos", "trabalhadores", "criancas_0_2", "criancas_6_11", "variante",
   "salario_mensal_bruto", "descontos_pct", "salario_mensal_liquido", "horas_mes", "salario_hora_liquido"];
-const SEMANAS_MES = 365.25 / 7 / 12;
 
 // A casa de um tipo, como os módulos de imposto a recebem. Todas as crianças do montador (0 a 2 e 6 a 11 anos) são
 // dependentes nos três países; nos EUA, as de 0 a 2 são menores de 4 anos (crédito por filho de Nova York).
@@ -75,7 +75,7 @@ function linha(lugar, t, variante, brutoAnualCasa, descontosAnuaisCasa, horasSem
   const bruto = brutoAnualCasa / n / 12;
   const pct = (100 * descontosAnuaisCasa) / brutoAnualCasa;
   const liquido = bruto * (1 - pct / 100);
-  const horasMes = horasSemana * SEMANAS_MES;
+  const horasMes = horasSemana * semanasDeTrabalhoMes(lugar.slice(0, 2)); // sem as férias pagas (E135)
   return {
     lugar, familia: t.id, adultos: t.adultos, trabalhadores: n, criancas_0_2: t.criancas_0_2, criancas_6_11: t.criancas_6_11, variante,
     salario_mensal_bruto: bruto.toFixed(2), descontos_pct: pct.toFixed(4), salario_mensal_liquido: liquido.toFixed(2),
@@ -90,7 +90,7 @@ export function salarioBruto(L, { obs, inflacao, rais }) {
   if (L.pais === "BR") {
     const m = Number(rais.get(L.lugar)?.mediana_rem_media_mensal);
     if (!m) throw new Error(`${L.lugar}: sem mediana da RAIS`);
-    return m;
+    return salarioDoMes(m); // sem o terço de férias, que a conta do ano põe uma vez só (E141)
   }
   const o = obs.find((x) => x.indicador === "salario_hora" && x.lugar === L.lugar);
   if (L.pais === "US") {
@@ -168,7 +168,7 @@ export function familiasSalarios(root) {
       if (L.pais === "BR") {
         // O imposto do Brasil não depende do caminho da casa: a linha do aluguel repete a principal.
         const r = casoBRCasa(w, casa);
-        rows.push(linha(L.lugar, t, variante, r.bruto, r.contribuicoes + r.imposto, h));
+        rows.push(linha(L.lugar, t, variante, r.bruto, r.contribuicoes + r.imposto - r.beneficios, h));
       } else if (L.pais === "US") {
         const linhas = porCaso.get(`${L.lugar}|${t.composicao}`);
         if (!linhas) throw new Error(`${L.lugar}/${t.id}: sem a cesta da composição ${t.composicao}`);

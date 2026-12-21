@@ -1,6 +1,8 @@
 // Contas da cesta digna (tarefa 1.1.2). Funções puras, sem leitura de arquivo; os testes estão em
 // contas.test.mjs. As normas de cada item estão em docs/cesta.md, com a emenda de cada uma.
 
+import { FERIAS } from "../salarios/ferias.mjs";
+
 export const DIAS_MES = 365.25 / 12;            // dias num mês médio
 export const DIAS_UTEIS_MES = 5 * 365.25 / 7 / 12; // dias de semana num mês médio (21,74)
 export const PESSOAS = { ref4: 4, adulto1: 1 };
@@ -210,9 +212,9 @@ export function mediaReal(fluxo, deflatores) {
 
 // Vale-transporte no Brasil (C26, E9): o trabalhador com carteira paga a passagem até 6% do salário
 // básico, e o patrão paga o resto (Lei 7.418/1985, art. 4º). O bruto de data/wages.csv soma o 13º e o
-// terço de férias (E57: mensal × 13,33 ÷ 12), então o básico é o bruto × 12 ÷ 13,33.
+// terço de férias de quem tem direito (E57, E141: mensal × 13,26 ÷ 12), então o básico é o bruto × 12 ÷ 13,26.
 export const VT_TETO = 0.06;
-export const FATOR_13_FERIAS = (13 + 1 / 3) / 12;
+export const FATOR_13_FERIAS = (13 + FERIAS.BR.comDireito / 3) / 12;
 export const salarioBasicoBR = (brutoComDecimo) => Number(brutoComDecimo) / FATOR_13_FERIAS;
 export const valeTransporte = (custoMes, salarioBasico) => Math.min(Number(custoMes), VT_TETO * Number(salarioBasico));
 
@@ -223,9 +225,9 @@ export const valeTransporte = (custoMes, salarioBasico) => Math.min(Number(custo
 // imposto na compra (sales tax nos EUA) entra no valor financiado quando não está no preço.
 export const KM_POR_TRECHO = 10;
 export function custoCarroMes({ preco, entradaPct, jurosAnualPct, convencao, prazoMeses, impostoCompraPct = 0,
-  consumoKmPorLitro, precoLitro, seguroAno, taxasAno, manutencaoPorKm, trabalhadores }) {
+  consumoKmPorLitro, precoLitro, seguroAno, taxasAno, manutencaoPorKm, trabalhadores, parteDoAno = 1 }) {
   if (!(Number(consumoKmPorLitro) > 0)) throw new Error(`carro: consumo inválido (${consumoKmPorLitro})`);
-  const kmMes = 2 * KM_POR_TRECHO * DIAS_UTEIS_MES * Number(trabalhadores);
+  const kmMes = 2 * KM_POR_TRECHO * DIAS_UTEIS_MES * Number(trabalhadores) * Number(parteDoAno); // parteDoAno: sem as férias (E135)
   const financiado = Number(preco) * (1 + Number(impostoCompraPct) / 100) * (1 - Number(entradaPct) / 100);
   return {
     kmMes,

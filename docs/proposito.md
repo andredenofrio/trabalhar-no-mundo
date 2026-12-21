@@ -22,7 +22,8 @@ Algumas conquistas aparecem nos próprios números do questionário; outras, na 
 
 - **SUS (Constituição de 1988):** em todos os tipos de lugar, a família brasileira é a que menos paga do bolso pela saúde dos três países.
 - **Gasto público com educação:** o Brasil é o que mais gasta com educação, em parte do PIB, dos três.
-- **13º salário (1962) e férias com um terço a mais (1988):** entram no salário de quem trabalha em todas as contas do Brasil.
+- **13º salário (1962) e férias com um terço a mais (1988):** entram no salário de quem trabalha em todas as contas do Brasil, e os 30 dias de férias saem das horas trabalhadas.
+- **Salário-família (1963) e abono do PIS (Constituição de 1988):** quem ganha pouco recebe um valor por filho e, uma vez por ano, até um salário mínimo. Os dois entram na conta das cidades em que o salário do meio não passa do limite de cada um.
 - **Licença-maternidade de 120 dias com salário (Constituição de 1988):** nos EUA, a lei federal garante só 12 semanas sem salário.
 - **Vale-transporte (criado em 1985, obrigatório desde 1987):** quem trabalha paga no máximo 6% do salário, e é essa parte que entra nas horas de transporte.
 
@@ -32,8 +33,8 @@ Um direito com história contraditória: o **FGTS** foi criado em 1966, pela dit
 
 Onde o Brasil sai pior, o questionário mostra que outra forma de organizar a vida já existe:
 
-- **Moradia:** na China, o fundo de habitação, com depósito do trabalhador e do patrão, financia a casa a 2,6% ao ano até o teto do fundo de cada cidade e pode pagar a prestação inteira. Em 4 dos 5 tipos de lugar, a prestação pesa lá bem menos horas que aqui; em Xangai, pesa mais (186 horas por mês contra 173 em São Paulo). No Brasil, a conta do projeto usa como taxa de mercado 12% ao ano mais a TR, o teto de juros do Sistema Financeiro da Habitação (a TR é a Taxa Referencial, que corrige o saldo da dívida). Quem cabe no Minha Casa, Minha Vida paga juros menores, com dinheiro do FGTS: outra conquista daqui que a conta ainda não mostra.
-- **Creche:** na China, a creche tem preço controlado e pesa menos horas que aqui em 4 dos 5 tipos de lugar; no campo, a daqui sai mais barata.
+- **Moradia:** na China, o fundo de habitação, com depósito do trabalhador e do patrão, financia a casa a 2,6% ao ano até o teto do fundo de cada cidade e pode pagar a prestação inteira. Em 5 dos 6 tipos de lugar, a prestação pesa lá bem menos horas que aqui; em Xangai, pesa mais (179 horas por mês contra 167 em São Paulo). No Brasil, a conta do projeto usa como taxa de mercado 12% ao ano mais a TR, o teto de juros do Sistema Financeiro da Habitação (a TR é a Taxa Referencial, que corrige o saldo da dívida). Quem cabe no Minha Casa, Minha Vida paga juros menores, com dinheiro do FGTS: outra conquista daqui que a conta ainda não mostra.
+- **Creche:** na China, a creche tem preço controlado e pesa menos horas que aqui em 5 dos 6 tipos de lugar; no campo, a daqui sai mais barata.
 - **Água:** pesa menos horas na China em todos os tipos de lugar.
 - **Violência, pobreza extrema e desigualdade:** o Brasil tem os piores números dos três: 19 homicídios por 100 mil habitantes por ano (2023), 3% da população com menos de US$ 3 por dia (2024) e o maior índice de Gini.
 
@@ -54,7 +55,7 @@ Regra para todo material do projeto: quando qualquer país tem o melhor número,
 
 Este é o problema mais importante que fica aberto para quem continuar.
 
-**O problema, em números.** Até 20/12/2026, a tela final do questionário anunciava "o país que mais combina com os seus pesos", e com os dados de 2025 a resposta quase sempre era EUA. O título saiu, mas o resto ainda leva à mesma leitura. Para a família de referência (2 adultos que trabalham, uma criança de 2 anos e uma de 8), os EUA têm o melhor número em 19 a 22 das 34 perguntas, conforme o tipo de lugar; a China, em 9 a 12; o Brasil, em 4 ou 5. No total de horas da cesta, os EUA têm o menor número em 374 das 375 combinações de tipo de casa, creche e tipo de lugar, mesmo com a saúde, que lá pesa mais horas que aqui (de 29 a 49 horas por mês para a família de referência, contra 8 a 19 no Brasil, por causa do SUS). E, se a pessoa marca "muito" em todas as perguntas, as barras de pontos da tela final dão aos EUA de 79% a 88%, à China de 49% a 62% e ao Brasil de 18% a 25%, com os EUA na frente em todas as 375 combinações. Do jeito que está, o questionário tende a produzir justamente o sentimento que a gente não quer.
+**O problema, em números.** Até 20/12/2026, a tela final do questionário anunciava "o país que mais combina com os seus pesos", e com os dados de 2025 a resposta quase sempre era EUA. O título saiu, mas o resto ainda leva à mesma leitura. Para a família de referência (2 adultos que trabalham, uma criança de 2 anos e uma de 8), os EUA têm o melhor número em 19 a 22 das 34 perguntas, conforme o tipo de lugar; a China, em 8 a 12; o Brasil, em 4 ou 5. No total de horas da cesta, os EUA têm o menor número em 449 das 450 combinações de tipo de casa, creche e tipo de lugar, mesmo com a saúde, que lá pesa mais horas que aqui (de 28 a 47 horas por mês para a família de referência, contra 8 a 19 no Brasil, por causa do SUS). E, se a pessoa marca "muito" em todas as perguntas, as barras de pontos da tela final dão aos EUA de 77% a 89%, à China de 48% a 62% e ao Brasil de 18% a 29%, com os EUA na frente em todas as 450 combinações. Do jeito que está, o questionário tende a produzir justamente o sentimento que a gente não quer.
 
 **O desafio.** Desenhar o fim do questionário, e o material que vai junto, para que a pessoa saia com reconhecimento do que a classe trabalhadora brasileira conquistou e com revolta pelo que falta aqui, e não com admiração pelos EUA. Sem esconder nem distorcer nenhum número: o projeto só tem força se os números forem honestos e verificáveis.
 
@@ -80,3 +81,4 @@ A resposta não é uma só: passa pelo salário, pela moradia, pelos preços, pe
 - Decidir se a moradia do Brasil passa a ser calculada pelo Minha Casa, Minha Vida para quem cabe nele, em vez da taxa de mercado.
 - Usar os números de Palhoça na ação local do partido, separando o que depende da prefeitura e da Câmara de Vereadores do que depende do governo estadual e do federal.
 - Levar esta intenção ao vídeo de passagem e ao convite aos camaradas.
+- Elaborar e testar a troca desigual (`docs/troca-desigual.md`): como a pesquisa chegou às 826 bilhões de horas de 2021, a melhor crítica, a conta do Brasil que falta e a sugestão de uma série de vídeos curtos.

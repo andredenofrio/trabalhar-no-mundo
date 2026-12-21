@@ -454,13 +454,21 @@ function site() {
   if (!fs.existsSync(m)) fail("site: falta metodo.html");
   if (!fs.existsSync(q)) fail("site: falta questionario.html");
   if (errors.length) return;
-  const mh = fs.readFileSync(m, "utf8"), qh = fs.readFileSync(q, "utf8");
+  const cid = P("site/cidades.html");
+  if (!fs.existsSync(cid)) { fail("site: falta cidades.html (E126)"); return; }
+  const mh = fs.readFileSync(m, "utf8"), qh = fs.readFileSync(q, "utf8"), ch = fs.readFileSync(cid, "utf8");
   // C14 (emenda E21): nomes públicos WWF, LHM e WIM, sem o sobrenome; "científico" só depois da revisão externa.
   const proibidos = [[/Den[oó]frio/i, "Denófrio"], [/\bDWWF\b/, "DWWF"], [/\bDLH\b/, "DLH"], [/\bDWI\b/, "DWI"], [/cient[ií]fic/i, "científico"]];
-  for (const [f, h] of [["metodo.html", mh], ["questionario.html", qh]])
+  for (const [f, h] of [["metodo.html", mh], ["questionario.html", qh], ["cidades.html", ch]])
     for (const [re, termo] of proibidos) if (re.test(h)) fail(`site: ${f} usa "${termo}" (C14: nomes públicos WWF, LHM e WIM, sem o sobrenome; "científico" só depois da revisão externa)`);
   for (const nome of ["WWF", "LHM", "WIM"]) if (!new RegExp(`\\b${nome}\\b`).test(mh)) fail(`site: método não cita ${nome} (C14)`);
   for (const id of ["objetivo", "formulas", "cesta", "regioes", "resultados", "painel", "ppc", "fontes", "limites", "faq"]) if (!mh.includes(`id="${id}"`)) fail(`site: método sem a seção #${id}`);
+  // E126, E127: o mesmo menu nas três páginas, e cada entrada leva a uma página que existe.
+  for (const [f, h] of [["metodo.html", mh], ["questionario.html", qh], ["cidades.html", ch]]) {
+    const links = [...((h.match(/<nav class="menu"[\s\S]*?<\/nav>/) || [""])[0]).matchAll(/href="([^"#]*)(?:#([^"]*))?"/g)].map((x) => [x[1] || "cidades.html", x[2]]);
+    if (links.length !== 3) fail(`site: ${f} com ${links.length} entradas no menu, eram 3`);
+    for (const [pg, aba] of links) { if (!fs.existsSync(P("site", pg))) fail(`site: o menu de ${f} leva a ${pg}, que não existe`); if (aba && !ch.includes(`id="v-${aba}"`)) fail(`site: o menu de ${f} leva à aba ${aba}, que não existe`); }
+  }
   const items = [...qh.matchAll(/data-item="([^"]+)"[\s\S]*?href="metodo\.html#([^"]+)"/g)];
   if (items.length < 10) fail(`site: questionário com ${items.length} itens ligados ao método (mínimo 10)`);
   for (const [, it, anchor] of items) if (!mh.includes(`id="${anchor}"`)) fail(`site: item ${it} aponta para #${anchor}, que não existe`);
@@ -489,11 +497,11 @@ function faq() {
 async function layout() {
   const { chromium } = await import("playwright");
   const b = await chromium.launch();
-  for (const scheme of ["light", "dark"]) for (const f of ["metodo.html", "questionario.html"]) {
+  for (const scheme of ["light", "dark"]) for (const f of ["metodo.html", "questionario.html", "cidades.html", "cidades.html#cidade/BR-MEDALTA", "cidades.html#cidade/BR-MEDALTA/CN-MEDALTA", "cidades.html#historia"]) {
     const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, colorScheme: scheme });
     const pg = await ctx.newPage(); const errs = [];
     pg.on("pageerror", (e) => errs.push(String(e)));
-    await pg.goto(pathToFileURL(P("site", f)).href); await pg.waitForTimeout(300);
+    const [arq, aba] = f.split("#"); await pg.goto(pathToFileURL(P("site", arq)).href + (aba ? `#${aba}` : "")); await pg.waitForTimeout(300);
     const [sw, cw] = await pg.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);
     if (sw > cw) fail(`layout ${f} ${scheme}: rolagem lateral (${sw} > ${cw})`);
     if (errs.length) fail(`layout ${f} ${scheme}: erro de script ${errs[0]}`);
@@ -858,7 +866,10 @@ function repoLimpo() {
 // Propósito e enquadramento (E104, tarefa 1.5.2): a tela final do questionário não anuncia o país que mais combina com as
 // respostas (com os dados de hoje, quase sempre daria EUA), na página local e na publicada; as páginas seguem passando em site.
 function enquadramento() {
-  for (const f of ["site/questionario.html", "deploy/questionario.html", "deploy/index.html"]) {
+  // E145: a entrada do site é a página das horas; o questionário fica no menu dela.
+  const entrada = fs.existsSync(P("deploy/index.html")) ? fs.readFileSync(P("deploy/index.html"), "utf8") : "";
+  if (!/id="v-horas"/.test(entrada) || !/<nav class="menu"[\s\S]*?href="questionario\.html"[\s\S]*?<\/nav>/.test(entrada)) fail("enquadramento: a entrada do site não é a página das horas com o questionário no menu");
+  for (const f of ["site/questionario.html", "deploy/questionario.html"]) {
     if (!fs.existsSync(P(f))) { fail(`enquadramento: falta ${f}`); continue; }
     const h = fs.readFileSync(P(f), "utf8");
     if (/mais combina com os (seus|meus) pesos/i.test(h)) fail(`enquadramento: ${f} ainda anuncia o país que mais combina com os pesos`);

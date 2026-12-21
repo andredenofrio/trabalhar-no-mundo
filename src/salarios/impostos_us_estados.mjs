@@ -49,28 +49,35 @@ function moradiaNY(situacao, agi, pessoas, cidade) {
   return 0;
 }
 
-// Planilha 1 de Nova York para casal com renda acima de US$ 107.650 e renda tributável até US$ 161.550.
+// Renda acima de US$ 107.650: planilhas 1 e 2 (casal) e 7 (solteiro) de [us-nydtf-it201i-2025], que tiram aos poucos o ganho
+// das faixas baixas. Até `ate` de renda tributável, a taxa cheia; acima, no casal, os valores fixos da planilha 2 (E144).
+const PLANILHA_NY = { casal: { taxa: 0.055, ate: 161550, base: 333, acrescimo: 807, fim: 323200 }, solteiro: { taxa: 0.06, ate: 215400 } };
+const quatroCasas = (x) => Math.round(x * 10000) / 10000;
 function impostoEstadualNY(situacao, agi, tributavel) {
-  const tabela = porParcela(NY.estado[situacao], tributavel);
+  const tabela = porParcela(NY.estado[situacao], tributavel), p = PLANILHA_NY[situacao];
   if (agi <= 107650) return tabela;
-  if (situacao !== "casal" || tributavel > 161550) throw new Error("Nova York: planilha de renda alta não implementada para este caso");
-  const linha3 = 0.055 * tributavel;
-  if (agi >= 157650) return linha3;
-  return tabela + (linha3 - tabela) * Math.round(((agi - 107650) / 50000) * 10000) / 10000;
+  if (!p || tributavel > (p.fim || p.ate)) throw new Error("Nova York: planilha de renda alta não implementada para este caso");
+  if (tributavel > p.ate) return tabela + p.base + p.acrescimo * quatroCasas(Math.min(agi - p.ate, 50000) / 50000);
+  const cheia = p.taxa * tributavel;
+  return agi >= 157650 ? cheia : tabela + (cheia - tabela) * quatroCasas((agi - 107650) / 50000);
+}
+// Ajuste da dedução detalhada de renda alta: linha 46 do IT-196, planilha 3 [us-nydtf-it196i-2025]. Tira até 25% dela.
+function detalhadaNY(situacao, agi, juros) {
+  const limite = situacao === "casal" ? 200000 : situacao === "chefe" ? 150000 : 100000;
+  if (agi <= limite) return juros;
+  if (agi > 475000) throw new Error("Nova York: ajuste da dedução detalhada acima de US$ 475.000 não implementado");
+  return juros * (1 - 0.25 * quatroCasas(Math.min(agi - limite, 50000) / 50000));
 }
 
 // `juros`: juros anuais do financiamento. Nova York deixa usar a dedução detalhada (formulário IT-196) quando é maior
 // que a padrão, mas não aceita abater o imposto de renda estadual e local [us-nydtf-it201i-2025; us-nydtf-it196i-2025].
-// Sem imposto predial na cesta, a detalhada é só os juros. O ajuste de renda alta (linha 46 do IT-196) só vale com
-// renda acima de US$ 100.000 (solteiro) ou US$ 200.000 (casal); a conta para se passar disso.
+// A detalhada é só os juros: o imposto predial, que o formulário também aceita, está no backlog do plano; com o ajuste de renda alta de `detalhadaNY`.
 // Filhos: os menores de 4 anos e os de 4 a 16 dão o crédito estadual por filho [us-nydtf-it213i-2025] (todos são
 // dependentes, US$ 1.000 cada na base). Situação: "solteiro", "casal" ou "chefe".
 export function novaYork(agi, situacao, filhosMenor4, filhos4a16, salarios, juros = 0) {
   if (!(situacao in NY.deducao)) throw new Error(`Nova York: situação ${situacao}`);
   const dependentes = filhosMenor4 + filhos4a16;
-  // O ajuste da linha 46 do IT-196 começa em US$ 200.000 no casal; nas outras situações, a conta para em US$ 100.000.
-  if (juros > NY.deducao[situacao] && agi > (situacao === "casal" ? 200000 : 100000)) throw new Error("Nova York: ajuste da dedução detalhada para renda alta não implementado");
-  const tributavel = Math.max(0, agi - Math.max(NY.deducao[situacao], juros) - NY.porDependente * dependentes);
+  const tributavel = Math.max(0, agi - Math.max(NY.deducao[situacao], detalhadaNY(situacao, agi, juros)) - NY.porDependente * dependentes);
   const limiar = NY.limiarFilho[situacao];
   const creditoFilho = Math.max(0, 1000 * filhosMenor4 + 330 * filhos4a16 - 16.5 * Math.floor(Math.max(0, agi - limiar) / 1000));
   const estadoBruto = impostoEstadualNY(situacao, agi, tributavel);

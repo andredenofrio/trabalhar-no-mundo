@@ -119,8 +119,8 @@ test("carro da reserva da E9: prestação, seguro e taxas por casa; combustível
 test("vale-transporte no Brasil: o trabalhador paga a passagem até 6% do salário básico (Lei 7.418/1985)", () => {
   quase(valeTransporte(238.70, 3004.76), 180.29);
   quase(valeTransporte(100, 3004.76), 100);
-  // o bruto de data/wages.csv soma o 13º e o terço de férias (E57): básico = bruto × 12 ÷ 13,33
-  quase(salarioBasicoBR(3338.62), 3004.76, 0.01);
+  // o bruto de data/wages.csv soma o 13º e o terço de férias de 78,2% (E57, E141): básico = bruto × 12 ÷ 13,2607
+  quase(salarioBasicoBR(3320.43), 3004.76, 0.01);
 });
 
 test("E55: empréstimo combinado na China, a parte do fundo até o teto à taxa dele e o resto à comercial", () => {

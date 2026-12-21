@@ -11,6 +11,7 @@ import { fileURLToPath } from "node:url";
 import { readObjects, toCSV } from "./dlh/csv.mjs";
 import { calcularDlh, COLUNAS_DLH } from "./dlh/motor.mjs";
 import { calcularValidacao, COLUNAS_VALIDACAO } from "./dlh/validacao.mjs";
+import { brutoDoLiquidoBR } from "./salarios/impostos_br.mjs";
 import { calcularAuditoria, COLUNAS_PPP } from "./ppp/auditoria.mjs";
 
 const args = process.argv.slice(2);
@@ -33,7 +34,7 @@ try {
   console.log(`dlh.csv: ${dlh.length} linhas em ${out}`);
   const publicados = ler("data/observacoes.csv").filter((r) => r.indicador === "salario_digno_publicado");
   const indices = fs.existsSync(path.join(root, "src/cesta/dados/inflacao.csv")) ? ler("src/cesta/dados/inflacao.csv") : null;
-  const validacao = calcularValidacao({ dlh, wages: ler("data/wages.csv"), publicados, basket, indices });
+  const validacao = calcularValidacao({ dlh, wages: ler("data/wages.csv"), publicados, basket, indices, brutoDoLiquido: { BR: brutoDoLiquidoBR } });
   fs.writeFileSync(path.join(out, "validation.csv"), toCSV(validacao, COLUNAS_VALIDACAO));
   console.log(`validation.csv: ${validacao.length} linhas em ${out}`);
   // A auditoria da PPC só roda com a tabela da PPC; sem ela (como nas cópias de teste do motor), o build avisa e

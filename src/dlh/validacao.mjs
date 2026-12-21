@@ -76,7 +76,7 @@ function maioresItens(basket, { recorte, familia, cenario, trabalhadores }) {
   return `Na cesta do WWF, os itens que mais pesam são ${top.map(([i, v]) => `${NOME_ITEM[i] || i} (${Math.round(100 * v / total)}%)`).join(", ")}`;
 }
 
-export function calcularValidacao({ dlh, wages, publicados, basket = null, indices = null, mapa = MAPA }) {
+export function calcularValidacao({ dlh, wages, publicados, basket = null, indices = null, mapa = MAPA, brutoDoLiquido = {} }) {
   const out = [];
   for (const p of publicados) {
     if (p.indicador !== "salario_digno_publicado" || p.situacao !== "encontrado") continue;
@@ -95,12 +95,15 @@ export function calcularValidacao({ dlh, wages, publicados, basket = null, indic
     const bruto = 1 - Number(ref.descontos_pct) / 100;
     const abat = Number(d.abatimento_fundo || 0);
     const custo = Number(d.custo_mensal) - abat;
-    const valor = regra.tipo === "trabalhador" ? custo / n / bruto : custo / bruto;
+    // No Brasil, o bruto sai da regra do INSS, do imposto e dos benefícios (E139): o desconto médio do salário de hoje não vale
+    // para o salário que pagaria a cesta, que é outro. Nos outros países, valem os descontos do salário de referência.
+    const pelaRegra = brutoDoLiquido[p.pais];
+    const valor = pelaRegra ? pelaRegra(custo / n, familia, n) * (regra.tipo === "trabalhador" ? 1 : n) : regra.tipo === "trabalhador" ? custo / n / bruto : custo / bruto;
     const fator = fatorPara2025(indices, p.pais, p.periodo);
     const publicado = Number(p.valor) * fator;
     const fundo = abat > 0 ? ", menos a parte da prestação que o fundo de habitação paga" : "";
     const forma = regra.tipo === "trabalhador"
-      ? `salário bruto por trabalhador: custo da família sem creche${fundo} ÷ ${n} trabalhadores ÷ (1 − ${ref.descontos_pct}% de descontos)`
+      ? `salário bruto por trabalhador: custo da família sem creche${fundo} ÷ ${n} trabalhadores${pelaRegra ? ", levado a bruto pela regra do INSS, do imposto de renda, do salário-família e do abono do PIS, com o 13º e o terço de férias" : ` ÷ (1 − ${ref.descontos_pct}% de descontos)`}`
       : `renda bruta ${familia === "ref4" ? "da família com creche" : "do adulto sozinho"}: custo${fundo} ÷ (1 − ${ref.descontos_pct}% de descontos)`;
     const corrigido = fator !== 1 ? ` Valor publicado: ${p.valor} (${p.periodo}); em dinheiro de 2025, × ${fator.toFixed(4)} pelo ${SERIE[p.pais] || "índice de preços"} = ${dois(publicado)}.` : "";
     out.push({

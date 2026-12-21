@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Versão pública do site (tarefa 1.3.4, emenda E94): monta deploy/ com o questionário, com o envio para o banco ligado,
-// e a página do método, cada uma como documento HTML completo, prontas para o Vercel pessoal do André.
+// Versão pública do site (tarefa 1.3.4, emendas E94 e E145): monta deploy/ com a página das horas na entrada (index.html), o
+// questionário, com o envio para o banco ligado, e a página do método, cada uma como documento HTML completo, prontas para o Vercel
+// pessoal do André. O endereço antigo cidades.html leva à entrada, com a cidade e as escolhas que vierem nele.
 // O endereço do banco e a chave publicável vêm de supabase/publico.json (valores públicos por natureza: a chave só
 // chama as funções enviar_resposta e medias; a tabela fica fechada). Uso: node src/site/publicar.mjs [--root DIR]
 // Depois: vercel deploy --prod --yes, de dentro de deploy/ (o projeto do Vercel fica em deploy/.vercel).
@@ -9,6 +10,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { gerarQuestionario } from "./questionario.mjs";
 import { gerarMetodo } from "./metodo.mjs";
+import { gerarCidades } from "../cidades/pagina.mjs";
 
 // A página gerada vem sem doctype, html, head e body (contrato da página publicada como Artifact); aqui ela ganha o
 // documento inteiro, com o mesmo reset que o Artifact põe em volta.
@@ -36,7 +38,13 @@ export function publicar(root) {
   fs.mkdirSync(dir, { recursive: true });
   const quiz = documento(gerarQuestionario(root, { url: cfg.url, chave: cfg.chave, site: cfg.site || "" }));
   const metodo = documento(gerarMetodo(root));
-  const arquivos = { "index.html": quiz, "questionario.html": quiz, "metodo.html": metodo };
+  const naEntrada = (h) => h.split('href="cidades.html').join('href="index.html');
+  const antigo = `<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantas horas para uma vida digna?</title>
+<script>location.replace("index.html"+location.hash)</script><noscript><meta http-equiv="refresh" content="0;url=index.html"></noscript></head>
+<body><p><a href="index.html">Quantas horas para uma vida digna?</a></p></body></html>
+`;
+  const arquivos = { "index.html": naEntrada(documento(gerarCidades(root).html)), "questionario.html": naEntrada(quiz), "metodo.html": naEntrada(metodo), "cidades.html": antigo };
   for (const [nome, html] of Object.entries(arquivos)) fs.writeFileSync(path.join(dir, nome), html);
   // O vercel link grava um .env.local com credencial: fica fora do git (e é apagado antes de publicar).
   fs.writeFileSync(path.join(dir, ".gitignore"), ".vercel\n.env*\n");

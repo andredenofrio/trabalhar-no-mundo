@@ -248,6 +248,8 @@ cesta-br-itau-calculoprestacao-2008,nacional,"Itaú, exemplo de cálculo de fina
 cesta-br-vivareal-condominio-iptu,BR-SP;BR-RICO;BR-MED;outro:Manaus;outro:Jaboatão dos Guararapes,"título: anúncios de SP, BH, Manaus, Jaboatão e Capivari"
 cesta-br-siconfi-iptu-2025,BR-MED;BR-POBRE;BR-RURAL,"título: Capivari, Itacoatiara e Bom Jardim"
 cesta-br-ibge-censo2022-domicilios,nacional,"link: SIDRA/IBGE, tabela cobre todo o país (recorte pedido no link)"
+cesta-cn-censo2020-moradia-rural,nacional,"título: tabela com todas as províncias"
+cesta-br-ibge-censo2022-tipo-domicilio,nacional,"link: SIDRA/IBGE, tabela cobre todo o país"
 cesta-bcb-sgs7811,nacional,"instituição: Banco Central, série nacional"
 cesta-nbs-70cidades-2025-12,nacional,"instituição: 国家统计局, tabela de 70 cidades"
 cesta-nbs-70cidades-2024-12,nacional,"instituição: 国家统计局, tabela de 70 cidades"
@@ -1967,3 +1969,18 @@ cn-zj-pjgz-2025,CN-RICO;CN-MEDALTA,"instituição: 浙江省统计局, provínci
 cn-zj-pjgz-2024,CN-RICO;CN-MEDALTA,"instituição: 浙江省统计局, província inteira (Hangzhou e 丽水)"
 us-butler-186-10,US-NY,"loja: Bronx Zoo, Dancing Crane Café, Nova York (preço de outro lugar pela E66)"
 us-butler-199-2,US-NY,"loja: Ridgewood YMCA, Queens, Nova York (preço de outro lugar pela E66)"
+cesta-br-lei-8245,nacional,norma federal (Planalto)
+cesta-br-quintoandar-iptu-2026,nacional,guia da plataforma para todo o país
+br-clt-art130,nacional,norma federal ou nacional
+us-bls-tempo-de-casa-2026,nacional,título: pesquisa do BLS para o país
+us-bls-ferias-dias-2026,nacional,título: pesquisa do BLS para o país
+us-bls-ferias-acesso-2026,nacional,título: pesquisa do BLS para o país
+cn-gov-nianxiujia-2007,nacional,norma federal ou nacional
+cn-mohrss-nianxiujia-2024,nacional,"conteúdo: média do país, notícia de um portal de Hangzhou"
+int-bick-horas-2016,internacional,título: Europa e EUA
+br-decreto-3048-art82,nacional,norma ou programa federal
+br-mte-abono-2027,nacional,norma ou programa federal
+br-lei-7998-art9,nacional,norma ou programa federal
+br-mte-rais-manual-2020,nacional,programa ou norma federal
+br-mte-rais-sumario-2025,nacional,programa ou norma federal
+br-codefat-1032-2025,nacional,programa ou norma federal
