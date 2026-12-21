@@ -16,11 +16,11 @@ A crítica da economia política, em especial a marxista, é o crivo do estudo i
 
 ## Escopo da fase 1
 
-A fase 1 calcula as horas para uma vida digna em 15 lugares, 5 por país: a maior metrópole, um lugar rico, a região mediana, um lugar pobre e um lugar rural (emenda E33).
+A fase 1 calcula as horas para uma vida digna em 18 lugares, 6 por país: a maior metrópole, um lugar rico, uma cidade de renda média-alta, a região mediana, um lugar pobre e um lugar rural (emendas E33, E108 e E110).
 
 - Inventário de fontes de todos os indicadores obrigatórios.
 - Cesta digna para a família de referência, com preços locais.
-- Horas, parte da jornada e renda que sobra nos 15 lugares, comparadas com Anker e MIT.
+- Horas, parte da jornada e renda que sobra nos 18 lugares, comparadas com Anker e MIT.
 - Painel com os indicadores que cobrem os 3 países, sem nota agregada.
 - Auditoria simples da PPC.
 - Página do método e página do questionário.
@@ -109,6 +109,7 @@ Só se comparam lugares do mesmo tipo: maior metrópole com maior metrópole, ri
 
 - **Pareamento:** maior metrópole com maior metrópole e região mediana com região mediana. A região mediana é a cidade do meio entre as mais ricas e as mais pobres, pela renda por pessoa dos moradores, nos três países (emenda E23, 12/11/2026); No Brasil, Capivari (SP) ficou no lugar de Fortaleza; nos EUA, Tarrant County, Texas (Fort Worth) (emenda E26). Na China, Zhengzhou (emenda E31).
 - **Cinco lugares por país (emenda E33, 12/11/2026):** o rico é a cidade mais perto do percentil 90 fora da maior metrópole; o pobre fica entre os percentis 10 e 15; o rural é o do meio entre os lugares que o país classifica como rurais (emenda E34): municípios com maioria rural no Brasil, condados com menos de 5 mil pessoas em área urbana nos EUA e condados (县) na China. Mesma régua da região mediana: renda por pessoa, ponderada pela população. A escolha é a tarefa 1.1.6. Rico do Brasil: Belo Horizonte (MG), logo acima de São Paulo na fila, porque o p90 cai dentro da metrópole (emenda E35). Pobre: o p10 com piso de 100 mil habitantes: Itacoatiara (AM), Hengshui e Jefferson County, Texas (emenda E37). Ricos dos EUA e da China, no p90: Hennepin County (Minneapolis) e Hangzhou (emenda E38). Rurais do Brasil e dos EUA: Bom Jardim (PE) e Fountain County, Indiana (emenda E39). Rural da China em duas etapas: a cidade do meio pela renda rural e, dentro dela, o condado do meio (emenda E43).
+- **Sexto lugar por país (emendas E108 e E110, 20/12/2026):** a cidade de renda média-alta. No Brasil, Palhoça (SC), no percentil 73 da renda por pessoa; nos EUA e na China, o lugar mais perto do mesmo percentil com porte parecido: Butler County, Pensilvânia, e Lishui (丽水), Zhejiang.
 - **Ano de referência:** 2025. Valores de outros anos são corrigidos pela inflação oficial e marcados.
 - **População:** ocupados em tempo integral. O cenário para todos os ocupados saiu em 12/11/2026 (emenda E62): o questionário usa o caso de quem responde (E52). Média de cidades, de trabalhadores e de famílias nunca se misturam.
 - **Horas:** as horas efetivas da pesquisa domiciliar, de quem trabalha em tempo integral. Para a China, dois cenários: 40 h da lei e 48,6 h medidas nas empresas (2025).
@@ -149,7 +150,7 @@ Uma entrega só está pronta quando passa no critério da sua linha. Na execuç�
 | --- | --- | --- |
 | 1 | Inventário | Toda linha tem valor, unidade, ano, instituição, link aberto, data de consulta e situação: encontrado, não localizado ou indisponível |
 | 2 | Método | Cada fórmula tem um exemplo numérico que o código reproduz |
-| 3 | Horas | Os 15 lugares saem do código a partir do inventário, e cada número da página bate com a saída |
+| 3 | Horas | Os 18 lugares saem do código a partir do inventário, e cada número da página bate com a saída |
 | 4 | Comparação | Cada linha diz se é mesma medida, parecida ou diferente, e por quê |
 | 5 | Painel | Cada indicador cobre os 3 países ou declara a lacuna; nenhuma nota agregada |
 | 6 | Auditoria da PPC | Cada efeito testado mostra direção e tamanho, com o cenário |
