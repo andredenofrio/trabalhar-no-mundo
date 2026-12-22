@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Versão pública do site (tarefa 1.3.4, emendas E94 e E145): monta deploy/ com a página das horas na entrada (index.html), o
-// questionário, com o envio para o banco ligado, e a página do método, cada uma como documento HTML completo, prontas para o Vercel
+// questionário, com o envio para o banco quando supabase/publico.json diz "envio": true (E150), e a página do método, cada uma como documento HTML completo, prontas para o Vercel
 // pessoal do André. O endereço antigo cidades.html leva à entrada, com a cidade e as escolhas que vierem nele.
 // O endereço do banco e a chave publicável vêm de supabase/publico.json (valores públicos por natureza: a chave só
 // chama as funções enviar_resposta e medias; a tabela fica fechada). Uso: node src/site/publicar.mjs [--root DIR]
@@ -40,7 +40,7 @@ export function publicar(root) {
   if (!/^https:\/\/[a-z0-9]+\.supabase\.co$/.test(cfg.url) || !/^sb_publishable_/.test(cfg.chave)) throw new Error("supabase/publico.json sem endereço ou chave publicável");
   const dir = path.join(root, "deploy");
   fs.mkdirSync(dir, { recursive: true });
-  const quiz = documento(gerarQuestionario(root, { url: cfg.url, chave: cfg.chave, site: cfg.site || "" }));
+  const quiz = documento(gerarQuestionario(root, cfg.envio === false ? { url: "", chave: "", site: "" } : { url: cfg.url, chave: cfg.chave, site: cfg.site || "" }));
   const metodo = documento(gerarMetodo(root));
   const naEntrada = (h) => h.split('href="cidades.html').join('href="index.html');
   const antigo = `<!doctype html>

@@ -83,4 +83,4 @@ Ninguém de fora do projeto revisou o método ainda. Até isso acontecer, o estu
 - **Testar em celular de verdade, no Firefox e no Safari.** Os testes usaram só o Chromium, a base do Chrome. Falta também testar com leitor de tela.
 - **Aproveitar a tela larga** no questionário e no método, como a página das horas já faz.
 - **O "i" de cada número** também no questionário, no lugar do link para o método.
-- **O banco de respostas.** O plano gratuito desliga sozinho depois de uma semana sem uso, e alguém precisa cuidar disso. A página mostra a média exata das respostas: quem consulta antes e depois de uma resposta nova consegue descobrir os pesos dela, embora sem saber de quem são.
+- **O envio das respostas do questionário.** Está desligado, porque o banco gratuito para depois de uma semana sem uso e ninguém cuida dele. Para religar, siga o [guia](continuar.md). Antes, vale consertar um ponto: a página mostrava a média exata das respostas, e quem consultava antes e depois de uma resposta nova conseguia descobrir os pesos dela, embora sem saber de quem eram.

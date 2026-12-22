@@ -70,7 +70,7 @@ Para ver o site no seu computador, abra `deploy/index.html` no navegador.
 | `site/` e `deploy/` | As páginas. `deploy/` é a versão que vai ao ar |
 | `docs/` | O método, as conclusões e este guia |
 | `tools/` | As conferências automáticas |
-| `supabase/` | O banco de respostas do questionário |
+| `supabase/` | O banco de respostas do questionário, hoje desligado |
 | `.unlazy/dwwf-f1/PLAN.md` | O diário das decisões, numeradas de E1 em diante. Um "E70" no texto é uma linha de lá |
 
 **Não edite à mão o que é gerado.** A próxima rodada apaga a mudança.
@@ -159,14 +159,16 @@ cd deploy
 npx vercel deploy --prod
 ```
 
-O questionário pode guardar respostas num banco do [Supabase](https://supabase.com). Ele recebe só o tipo de casa, o tipo de cidade, os pesos, o resultado e a data, sem nome, e-mail nem endereço do aparelho. Para usar um banco seu:
+O questionário **não envia nada hoje**: as respostas ficam no aparelho de quem responde. O envio foi desligado em 22/12/2026, porque ninguém estava cuidando do banco.
+
+Para religar, use um banco seu no [Supabase](https://supabase.com). Ele recebe só o tipo de casa, o tipo de cidade, os pesos, o resultado e a data, sem nome, e-mail nem endereço do aparelho, e só de quem marcar que concorda. A tela final volta a mostrar a média das outras pessoas:
 
 1. Crie um projeto no Supabase.
 2. Rode os três arquivos de `supabase/migrations/`, em ordem.
-3. Troque o endereço e a chave pública em `supabase/publico.json`.
+3. Em `supabase/publico.json`, troque o endereço e a chave pública e mude `"envio"` para `true`.
 4. Rode `npm run refazer` e publique.
 
-O plano gratuito do Supabase desliga o banco depois de uma semana sem uso. Quando isso acontece, o questionário abre normalmente, mas o envio falha até alguém religar o banco no painel.
+O plano gratuito do Supabase desliga o banco depois de uma semana sem uso. Quando isso acontece, o envio falha até alguém religar o banco no painel. Antes de religar, leia também o cuidado com as médias em [pendencias.md](pendencias.md).
 
 ## Se você usa o Claude Code
 

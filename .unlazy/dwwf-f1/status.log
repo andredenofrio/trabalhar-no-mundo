@@ -311,3 +311,6 @@ emenda E147: guia, pendências, pesquisas e comandos curtos; clone limpo refeito
 emenda E148: licença CC BY-SA 4.0 e GPL 3; duas leituras independentes do guia registradas; clone limpo refeito sem diferença; espera o André: commit, publicação e destino do site e do banco
 emenda E149: o "i" da Saúde diz o que a conta supõe em cada país e quem fica de fora; releitura independente em andamento
 E149 conferida: 6 pontos da releitura independente corrigidos no "i" da Saúde; 1.5.8 reverificada inteira; falta o sim do André para commit e publicação
+1.5.3: commit c8995b1 enviado e site publicado com o OK do André; clone público refeito sem diferença (4 de 5); falta ele decidir o envio das respostas do questionário
+correção da linha anterior: 1.5.3 com 3 de 4 critérios cumpridos
+emenda E150: envio das respostas desligado e publicado; 1.5.3 VERIFIED (4 de 4); 1.5.4 pronta para começar; falta o commit, que espera o André

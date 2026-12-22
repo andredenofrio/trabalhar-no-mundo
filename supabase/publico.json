@@ -1,5 +1,6 @@
 {
-  "nota": "Valores públicos por natureza: o endereço do projeto e a chave publicável vão dentro da página. A chave só chama enviar_resposta e medias; a tabela fica fechada pela segurança por linha (supabase/migrations).",
+  "nota": "Valores públicos por natureza: o endereço do projeto e a chave publicável vão dentro da página. A chave só chama enviar_resposta e medias; a tabela fica fechada pela segurança por linha (supabase/migrations). O envio das respostas está desligado desde 22/12/2026 (E150): para religar, troque \"envio\" para true, com um banco ligado.",
+  "envio": false,
   "projeto": "yywrjquhzaluopnteqar",
   "url": "https://yywrjquhzaluopnteqar.supabase.co",
   "chave": "sb_publishable_c3HFC72pMKpPKYS8negifw_x00gVVsP",

@@ -248,6 +248,8 @@ ${contador("e", "Crianças de 6 a 11 anos", 1)}
 <p class="casa-r" id="casa-r" role="status">${esc(rotuloCasa(casaDe[CASA_PADRAO]))}</p>
 </div>`;
   const tiposHtml = TIPOS.map(([t, rotulo]) => `<label class="caso tipo"><input type="radio" name="tipo" value="${t}"${t === "mediana" ? " checked" : ""}><span><b>${esc(rotulo)}</b><small>${esc(lugaresDoTipo(t))}</small></span></label>`).join("");
+  // Sem banco e sem versão pública que envie (E150), a tela final não oferece o envio nem a média das outras pessoas.
+  const desligado = !envio.url && !envio.site;
   const site = envio.site ? `<a href="${esc(envio.site)}">${esc(envio.site.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>` : "";
   const corpo = `<header class="hero q-hero" id="q-hero"><div class="ribbon" aria-hidden="true"><i></i><i></i><i></i></div><div class="wrap">
 <h1>Trabalhar no <span class="u-br">Brasil</span>, na <span class="u-cn">China</span> ou nos <span class="u-us">EUA</span>?</h1>
@@ -279,7 +281,7 @@ ${itens.map(artigo).join("\n")}
 <h3>Seu mapa de prioridades</h3>
 <p class="small">Os temas na ordem do peso que você deu. Em cada um, os pontos de cada país, de 0 a 100%: 100% é ser o melhor dos três em todas as perguntas do tema que pesam para você; 0%, o pior em todas.</p>
 <ul class="mapa" id="r-mapa"></ul>
-<section class="cmpbox" id="cmp"><h3>Você e as outras pessoas</h3>
+<section class="cmpbox" id="cmp"${desligado ? " hidden" : ""}><h3>Você e as outras pessoas</h3>
 <div id="cmp-on"${envio.url ? "" : " hidden"}>
 <p class="small">Médias de quem enviou as respostas ao estudo. Para mostrá-las, a página pergunta à base de dados do estudo as médias do seu tipo de casa e de lugar; nada é gravado nessa consulta. Qualquer pessoa pode enviar, então as médias são uma referência, não uma amostra controlada. Um grupo só aparece com 5 respostas ou mais.</p>
 <button type="button" class="ghost" id="ver-medias">Ver as médias de outras pessoas</button>
@@ -295,12 +297,13 @@ ${itens.map(artigo).join("\n")}
 <details class="como"><summary>Como a conta funciona</summary><p class="small">Em cada pergunta, o país com o melhor número ganha 1 ponto, o pior ganha 0, e o do meio fica entre os dois, na proporção da distância; "muito" vale 2, "um pouco" vale 1 e "nada" não conta. Os pontos de cada país são a soma dos pontos com os seus pesos, sobre o máximo possível, de 0 a 100%. Quando um país não tem dado, ele ganha meio ponto naquela pergunta e não conta como vitória. Duas coisas para ler o resultado: algumas perguntas se sobrepõem (a prestação também está nas horas que sobram e na parte do salário que o básico leva), e uma diferença pequena entre os países já separa o melhor do pior. O resultado resume os seus pesos; não é uma medida.</p></details>
 <div class="copycard"><p class="copytext" id="r-copy"></p><button type="button" class="solid" id="copiar">Copiar o resumo</button><span class="small" id="copiado" role="status"></span></div>
 <details class="review"><summary>Rever as respostas</summary><ul class="rev" id="r-rev"></ul></details>
-<section class="envio" id="envio"><h3>Enviar suas respostas para o estudo?</h3>
+<section class="envio" id="envio"${desligado ? " hidden" : ""}><h3>Enviar suas respostas para o estudo?</h3>
 <p>O envio é opcional. Se você enviar, a base de dados do estudo guarda só a casa e o lugar que você escolheu, os seus pesos, os pontos de cada país, a data e a versão do questionário, para mostrar as médias a quem responder depois; a tabela não tem nome, e-mail nem endereço de internet (IP). Suas respostas só saem deste aparelho se você enviar.</p>
 <div id="envio-on"${envio.url ? "" : " hidden"}><label class="caso"><input type="checkbox" id="aceito"> Concordo em enviar meus pesos, sem dados que me identifiquem</label><button type="button" class="solid" id="enviar" disabled>Enviar</button><span class="small" id="enviado" role="status"></span></div>
 <p class="small" id="envio-off"${envio.url ? " hidden" : ""}>Nesta versão o envio não está ligado: suas respostas ficam só neste aparelho.${site ? ` Para enviar e ver a média de outras pessoas, use a versão pública: ${site}.` : ""}</p>
 </section>
-<div class="ract"><button type="button" class="ghost" id="refazer">Refazer</button><button type="button" class="ghost" id="apagar">Apagar minhas respostas deste aparelho</button></div>
+${desligado ? `<p class="small" id="so-aqui">Suas respostas ficam só neste aparelho: não são enviadas nem guardadas em outro lugar.</p>
+` : ""}<div class="ract"><button type="button" class="ghost" id="refazer">Refazer</button><button type="button" class="ghost" id="apagar">Apagar minhas respostas deste aparelho</button></div>
 <p class="small"><a href="metodo.html">Ler o método completo</a></p>
 </section>
 </main>`;
@@ -512,7 +515,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     // Nesta versão (a do Artifact) o envio fica desligado; o endereço da versão pública, se já existe, vem de
     // supabase/publico.json, para a página dizer onde enviar e comparar.
     let site = process.env.WWF_SITE_URL || "";
-    try { site = site || JSON.parse(fs.readFileSync(path.join(root, "supabase", "publico.json"), "utf8")).site || ""; } catch { /* sem versão pública ainda */ }
+    try { const cfg = JSON.parse(fs.readFileSync(path.join(root, "supabase", "publico.json"), "utf8")); site = site || (cfg.envio === false ? "" : cfg.site) || ""; } catch { /* sem versão pública ainda */ }
     const html = gerarQuestionario(root, { url: process.env.WWF_ENVIO_URL || "", chave: process.env.WWF_ENVIO_CHAVE || "", site });
     fs.mkdirSync(path.join(root, "site"), { recursive: true });
     fs.writeFileSync(path.join(root, "site", "questionario.html"), html);
