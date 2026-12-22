@@ -391,7 +391,7 @@
     if (dois) {
       if (a.cam !== null && b.cam !== null) out.push("O tempo até o trabalho não é medido igual: " + [["BR", "no Brasil é o que as pessoas disseram ao Censo, em faixas"], ["US", "nos EUA é a média de uma pesquisa"], ["CN", "na China é medido por celular, só na área central"]].filter(function (x) { return tem(d, x[0]); }).map(function (x) { return x[1]; }).join("; ") + ".");
       if (familia) out.push("A creche não é igual: " + [["BR", "no Brasil é a média das escolas particulares"], ["US", "nos EUA é o preço de mercado"], ["CN", "na China é a tarifa controlada pelo governo, e nem sempre há vaga"]].filter(function (x) { return tem(d, x[0]); }).map(function (x) { return x[1]; }).join("; ") + ".");
-      if (tem(d, "BR")) out.push("No Brasil, quase metade dos itens de roupa e coisas da casa tem preço de Black Friday, que deve subir quando a promoção acabar.");
+      if (tem(d, "BR")) out.push("No Brasil, quase metade dos itens de roupa e coisas da casa tem preço de promoção, visto em novembro de 2026. Fora da promoção, eles custam mais.");
       if (tem(d, "US")) out.push("Nos EUA, a conta supõe que o emprego paga parte do plano de saúde.");
       if (!ca && !cb) out.push("A entrada da casa fica fora da conta, e ela muda: " + a.fin[0] + "% do preço em " + esc(a.nome) + " e " + b.fin[0] + "% em " + esc(b.nome) + ".");
       if (base.m === 2) out.push("O que paga quem tem casa muda de país para país: " + [["BR", "no Brasil, IPTU e, onde há, condomínio"], ["CN", "na China, a taxa do prédio, menos no campo"], ["US", "nos EUA, imposto e seguro, sem condomínio"]].filter(function (x) { return tem(d, x[0]); }).map(function (x) { return x[1]; }).join("; ") + ".");
@@ -535,7 +535,7 @@
     if (!b) return;
     var k = b.getAttribute("data-i"), item = b.getAttribute("data-que") === "item", so = b.getAttribute("data-lado"), x = $("x-item");
     $("x-item-t").textContent = k === "caminho" ? TEXTOS.caminho[0] : item ? nomeItem(k) : TEXTOS[k][0];
-    $("x-item-c").innerHTML = item && k === "caminho" ? (par ? ["a", "b"] : ["a"]).map(function (y) { return daCidadeCaminho(lado(y)); }).join("") + "<h4>O que é esta linha</h4>" + TEXTOS.caminho[1] : item ? (par && !so ? ["a", "b"] : ["a"]).map(function (y) { return daCidade(lado(y), k); }).join("") + "<h4>O que entra nesta parte</h4><p>" + ITENS[k][1] + "</p>" + (k === "casa" && (POR[aberta].pais === "BR" || (par && POR[par].pais === "BR")) ? MORADIA.replace("{{familia}}", aberta === "BR-MEDALTA" || par === "BR-MEDALTA" ? MORADIAF : "").replace("{{escolha}}", base.m === 2 ? "" : " Para ver uma conta assim, escolha <b>sem prestação</b> na linha da casa.") : "") : TEXTOS[k][1];
+    $("x-item-c").innerHTML = item && k === "caminho" ? (par ? ["a", "b"] : ["a"]).map(function (y) { return daCidadeCaminho(lado(y)); }).join("") + "<h4>O que é esta linha</h4>" + TEXTOS.caminho[1] : item ? (par && !so ? ["a", "b"] : ["a"]).map(function (y) { return daCidade(lado(y), k); }).join("") + "<h4>O que entra nesta parte</h4><p>" + ITENS[k][1] + "</p>" + (k === "saude" ? faixaSaude() : "") + (k === "casa" && (POR[aberta].pais === "BR" || (par && POR[par].pais === "BR")) ? MORADIA.replace("{{familia}}", aberta === "BR-MEDALTA" || par === "BR-MEDALTA" ? MORADIAF : "").replace("{{escolha}}", base.m === 2 ? "" : " Para ver uma conta assim, escolha <b>sem prestação</b> na linha da casa.") : "") : TEXTOS[k][1];
     if (x.showPopover) x.showPopover();
     x.scrollTop = 0;
     quem = b;
@@ -564,6 +564,24 @@
     if (l.pais === "US") return "<p>É o <b>salário do meio</b> de quem mora " + (l.id === "US-NY" ? "na região metropolitana" : "no condado") + " e trabalhou em tempo integral o ano todo: metade ganha mais, metade ganha menos.</p><p>São " + din(l, x.mes * 12) + " por ano, em dinheiro de 2025. Tirando impostos, contribuições e a parte do plano de saúde que sai antes do imposto" + (base.g === "f" ? ", já com os créditos por filho" : "") + ", dá " + mao + " por mês.</p>";
     return "<p>É a <b>média</b>, não o salário do meio, porque a China não publica o do meio por cidade. A média fica acima dele, então a hora sai um pouco alta.</p><p>São " + din(l, x.mes) + " por mês " + (l.tipo === "rural" ? "nas empresas privadas" : "nas empresas e órgãos, públicos e privados") + ", em dinheiro de 2025. Tirando contribuições e imposto, dá " + mao + ".</p>";
   }
+  // O que a conta da saúde supõe em cada país e quem fica de fora (E149). O limite dos programas públicos dos EUA vale para o
+  // salário do meio: nas seis cidades, a família passa do limite das crianças, e quem mora só, do limite dos adultos.
+  function saudeDe(l) {
+    var f = base.g === "f", fora = function (u, t) { return '<a href="' + u + '" target="_blank" rel="noopener">' + t + "</a>"; };
+    if (l.pais === "BR") return "<p>A conta supõe tratamento <b>pelo SUS</b>, sem pagar consulta, exame nem internação. Entra o que as famílias ainda gastam por fora, com ou sem plano, como remédio, dentista e consulta particular. A mensalidade de plano de saúde não entra. O valor é o de famílias de 30 a 39 anos, que gastam menos que a média do país.</p>";
+    if (l.pais === "CN") return "<p>A conta supõe o <b>seguro público de saúde</b> de quem tem emprego formal, que já sai do salário. Entra o gasto médio das famílias com saúde, de todas as idades. A pesquisa não separa o que o seguro devolve, então o número pode estar alto.</p>" +
+      "<p>" + (f ? "<b>Ficam de fora</b> o seguro das crianças, pago à parte (em Pequim, 405 yuans por criança em 2025, segundo o " + fora("https://news.bjd.com.cn/2024/12/28/11017879.shtml", "Diário de Pequim") + "), e" : "<b>Fica de fora</b>") + " quem não tem emprego formal, que usa outro seguro público.</p>";
+    return "<p>A conta supõe um <b>plano de saúde pelo emprego</b>, em que o patrão paga uma parte. Entram a parte do trabalhador na mensalidade e o que ainda se paga ao usar o plano, na média de quem tem menos de 65 anos.</p>" +
+      "<p><b>Fica de fora quem não tem plano.</b> Nos EUA, 26,7 milhões de pessoas, 7,9% do país, passaram o ano de 2025 inteiro sem nenhuma cobertura (" + fora("https://www.census.gov/library/publications/2026/demo/p60-291.html", "Census, 2025") + "). Quem perde o emprego perde também a parte que o patrão paga: em 2025, o plano " + (f ? "da família custava US$ 26.993 por ano, em média, e o trabalhador pagava US$ 6.850" : "de uma pessoa custava US$ 9.325 por ano, em média, e o trabalhador pagava US$ 1.440") + " (" + fora("https://www.kff.org/health-costs/2025-employer-health-benefits-survey/", "KFF, 2025") + "). Quem compra um plano por conta própria, por não ter um acessível no emprego, pode receber ajuda do governo federal, conforme a renda (" + fora("https://www.irs.gov/credits-deductions/premium-tax-credit", "Receita dos EUA") + ").</p>" +
+      "<p>A saúde pública de lá é para idosos, pessoas com deficiência e quem ganha pouco. Com o salário do meio daqui, " + (f ? "esta família passa do limite de renda para tê-la de graça ou com desconto, até para as crianças (" + fora("https://www.macpac.gov/wp-content/uploads/2026/01/EXHIBIT-35.-Medicaid-and-CHIP-Income-Eligibility-Levels-as-a-Percentage-of-the-Federal-Poverty-Level-for-Children-and-Pregnant-Women-by-State-2025.pdf", "MACPAC, julho de 2025") : "quem mora só não tem direito a ela (" + fora("https://www.kff.org/state-health-policy-data/state-indicator/medicaid-income-eligibility-limits-for-adults-as-a-percent-of-the-federal-poverty-level/", "KFF, janeiro de 2026")) + ").</p>";
+  }
+  // Quanto a saúde leva nas seis cidades de cada país, com os salários do estudo, na casa e com quem mora que estão escolhidos.
+  function faixaSaude() {
+    return "<p>Nas seis cidades de cada país, com os salários do estudo, a saúde pede por mês" + (base.g === "f" ? ", de cada adulto," : "") + " " + [["BR", "no Brasil"], ["CN", "na China"], ["US", "nos EUA"]].map(function (p) {
+      var h = CIDADES.filter(function (l) { return l.pais === p[0]; }).map(function (l) { var r = faz(l, null, true); return r.horas.saude / r.quem; });
+      return "<b>de " + n0(Math.min.apply(null, h)) + " a " + n0(Math.max.apply(null, h)) + " horas</b> " + p[1];
+    }).join(", ").replace(/, (?=[^,]*$)/, " e ") + ".</p>";
+  }
   function daCidade(d, k) {
     var l = d.l, r = faz(l, d.e), e = r.est, o = origem(l, k), cada = r.quem === 2, s = "<h4>" + bandeira(l.pais) + " " + esc(l.nome) + "</h4>";
     if (k === "salario") return s + '<p class="conta">' + din(l, r.renda / r.quem) + " na mão por mês ÷ " + n0(r.jornada) + " horas = <b>" + din(l, r.hora, 2) + " por hora</b></p>" + qualSalario(l, r) + "<p>" + esc(FERIAS[l.pais][0]) + "</p>" + semJuros(l, r) + links({ f: (meu[l.id] ? [] : o.f).concat([[FERIAS[l.pais][2], FERIAS[l.pais][1]]]) });
@@ -584,6 +602,7 @@
       s += "<p>" + (e.b || e.j ? "Com as mudanças ligadas: " + (e.b ? "preço pelo custo da obra, " : "") + "financiamento" : "Financiamento") + " com " + l.fin[0] + "% de entrada, juro de " + juro + "% ao ano" + (l.pais === "BR" ? " mais a TR" : l.pais === "CN" ? ", com uma parte pelo fundo de habitação, a 2,6%" : "") + ", em " + l.fin[2] + " meses. A entrada fica fora da conta.</p>";
     }
     if (k === "contas" && e.m === 1 && l.pais === "US") s += "<p>Luz, gás e água já vêm no aluguel: aqui entram só celular e internet.</p>";
+    if (k === "saude") s += saudeDe(l);
     if (!o || !o.t.length) return s;
     if (base.g === "f") s += "<p>" + (o.a.length ? "Dados de " + (o.a.length > 1 ? o.a[0] + " a " + o.a[o.a.length - 1] : o.a[0]) + ": " : "Tipo de dado: ") + o.t.join("; ") + "." + (o.e >= 1 ? " " + (o.e >= 100 ? "Tudo" : "Cerca de " + o.e + "% do valor") + " vem de outra cidade: " + o.o.map(esc).join(", ") + "." : "") + "</p>";
     return s + links(o);

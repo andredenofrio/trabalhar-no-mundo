@@ -44,7 +44,7 @@ A China também tem o que falta: a jornada de verdade de lá é a mais longa dos
 
 ### O que a gente não quer: "viu, nos Estados Unidos tudo é melhor"
 
-Em muitas perguntas, os EUA aparecem com menos horas, porque o salário por hora de lá compra mais. A leitura marxista explica parte disso pela troca desigual: pelo comércio e pelos preços, uma parte da riqueza produzida nos países da periferia, como o Brasil, vai para os países do centro, como os EUA (Hickel, Dorninger, Wieland e Suwandi, "Imperialist appropriation in the world economy", *Global Environmental Change*, 2022). O que o número em horas não mostra:
+Em muitas perguntas, os EUA aparecem com menos horas, porque o salário por hora de lá compra mais. A leitura marxista explica parte disso pela troca desigual: pelo comércio e pelos preços, uma parte da riqueza produzida nos países da periferia, como o Brasil, vai para os países do centro, como os EUA (Hickel, Dorninger, Wieland e Suwandi, "Imperialist appropriation in the world economy", *Global Environmental Change*, 2022). É uma hipótese deste texto para a diferença nas horas: ninguém mediu quanto dela vem daí (`docs/troca-desigual.md`). O que o número em horas não mostra:
 
 - lá, o plano de saúde costuma vir do emprego: quem perde o emprego perde o plano e passa a pagar caro por outro, a depender de programa do governo ou a ficar sem cobertura;
 - a lei federal não garante férias pagas, 13º salário nem licença-maternidade com salário.

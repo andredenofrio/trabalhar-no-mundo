@@ -34,7 +34,7 @@ export function problemasDasFontes(fontes) {
     if (!/^https?:\/\//.test(f.link)) out.push(`${at}: link inválido`);
     if (!["BR", "CN", "US", "INT"].includes(f.pais)) out.push(`${at}: país inválido ${f.pais}`);
     if (!["oficial", "terceiros", "imprensa"].includes(f.tipo_fonte)) out.push(`${at}: tipo_fonte inválido ${f.tipo_fonte}`);
-    if (!["terminal", "navegador", "arquivo"].includes(f.acesso)) out.push(`${at}: acesso inválido ${f.acesso}`);
+    if (!["terminal", "navegador", "arquivo", "campo"].includes(f.acesso)) out.push(`${at}: acesso inválido ${f.acesso}`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(f.consultado_em)) out.push(`${at}: data de consulta inválida`);
     for (const c of ["instituicao", "titulo", "idioma", "por_que"]) if (!f[c]) out.push(`${at}: ${c} vazio`);
   }
@@ -45,10 +45,13 @@ export function build(root) {
   const ler = (rel) => (fs.existsSync(path.join(root, rel)) ? readObjects(fs.readFileSync(path.join(root, rel), "utf8").replace(/^﻿/, "")) : []);
   const listas = ler("contract/listas.csv").map((l, i) => ({ ...l, linha: String(i + 1) }));
   const precos = ler("data/precos_cesta.csv");
+  // Preço preenchido numa linha marcada como não achada ficaria fora da conta sem ninguém perceber (E148).
+  const comidaPrecos = ler("src/cesta/dados/comida_precos.csv"), esquecidos = comidaPrecos.filter((p) => p.preco && p.situacao !== "encontrado");
+  if (esquecidos.length) throw new Error(`src/cesta/dados/comida_precos.csv: ${esquecidos.map((p) => `${p.alimento} em ${p.lugar}`).join(", ")} tem preço, mas a coluna situacao diz ${esquecidos[0].situacao}; troque para encontrado`);
   const { linhas, faltas } = montarCesta({
     lugares: ler("contract/lugares.csv"), observacoes: ler("data/observacoes.csv"), indices: ler("src/cesta/dados/inflacao.csv"), projecao: ler("src/cesta/dados/inflacao_projetada.csv"),
     tarifasAgua: ler("src/cesta/dados/tarifas_agua.csv"), insumos: ler("src/cesta/dados/insumos.csv"), listas, precos,
-    comidaCandidatos: ler("src/cesta/dados/comida_candidatos.csv"), comidaPrecos: ler("src/cesta/dados/comida_precos.csv"),
+    comidaCandidatos: ler("src/cesta/dados/comida_candidatos.csv"), comidaPrecos,
     energia: ler("src/cesta/dados/energia_idade.csv"), wages: ler("data/wages.csv"),
   });
   const fontes = [...ler("src/cesta/dados/fontes_extra.csv"), ...ler("src/cesta/dados/fontes_comida.csv"), ...ler("src/cesta/dados/fontes_lacunas.csv"), ...fontesDosPrecos(precos)];

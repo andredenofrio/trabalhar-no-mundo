@@ -17,7 +17,7 @@ Hickel, Hanbury Lemos e Barbour, ["Unequal exchange of labour in the world econo
 3. **Pôr as horas no mapa.** Para cada setor de cada país, quantas horas de trabalho entram em cada unidade produzida.
 4. **Somar por quem consome.** As horas de toda a cadeia vão para o lugar onde o produto termina.
 5. **Subtrair.** Os países ricos receberam 906 bilhões de horas e mandaram 80 bilhões. A diferença é 826 bilhões, o trabalho de 369 milhões de pessoas no ano.
-6. **Comparar igual com igual.** O salário fora dos países ricos é de 87% a 95% menor para trabalho da mesma qualificação.
+6. **Comparar igual com igual.** Pela conta deles, o salário fora dos países ricos é de 87% a 95% menor para trabalho da mesma qualificação. A comparação é em euros, pelo câmbio de mercado, que faz a distância parecer maior do que a que se sente no custo de vida de cada lugar.
 
 "Países ricos" são a lista de economias avançadas do FMI. O resto inclui o Brasil **e a China**.
 
@@ -28,7 +28,7 @@ Para a América Latina, Hanbury Lemos e Hickel ([*Ecological Economics*, 2026](h
 | | O quê |
 |---|---|
 | **Firme** | O fluxo de horas: os países ricos recebem muito mais trabalho embutido no que compram do que mandam. A crítica que lemos aceita esse fato |
-| **Firme** | A distância entre os salários é enorme, mesmo na mesma qualificação |
+| **Uma equipe calculou** | A distância entre os salários é enorme, mesmo na mesma qualificação. O tamanho exato, de 87% a 95%, é pelo câmbio de mercado e ninguém mais refez |
 | **Em disputa** | Se a diferença é exploração ou reflexo de produzir mais por hora, com mais máquinas |
 | **Em disputa** | O valor em dinheiro: € 16,9 trilhões em 2021, contando essas horas pelo salário dos países ricos |
 | **Em disputa** | Se é isso que trava o desenvolvimento dos países pobres |

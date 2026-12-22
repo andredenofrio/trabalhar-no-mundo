@@ -14,6 +14,6 @@ test("as horas do painel são as do motor, no lugar mediano de cada país", () =
   assert.equal(painel.length, 3);
   for (const { pais, valor } of painel) {
     const r = dlh.find((x) => x.recorte === `${pais}-MED` && x.familia === "ref4" && x.trabalhadores === "2" && x.cenario === "sem_creche" && !x.variante);
-    assert.ok(Math.abs(Number(valor) - Number(r.dlh_horas)) <= 0.051, `${pais}: painel ${valor}, motor ${r.dlh_horas}`);
+    assert.ok(Math.abs(Number(valor) - Number(r.dlh_horas)) <= 0.051, `${pais}: data/dwi.csv tem ${valor}, e out/dlh.csv dá ${r.dlh_horas}; copie o valor novo para data/dwi.csv`);
   }
 });

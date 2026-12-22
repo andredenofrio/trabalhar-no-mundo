@@ -1,3 +1,5 @@
+> **Documento antigo, de novembro de 2026.** Ficou só como registro de como o trabalho começou. Para continuar o projeto, use [continuar.md](continuar.md).
+
 # Prompt para continuar o DWWF fase 1 numa sessão nova
 
 Abra o Claude Code na raiz de um clone de `trabalhonomundo`, no computador, e cole o texto abaixo.
@@ -24,7 +26,7 @@ Regras que valem o projeto inteiro:
 - Antes de dizer que acabou, remensure cada número e mostre a contagem de critérios cumpridos, não cumpridos e abandonados.
 
 Onde paramos (sessão anterior, na nuvem):
-- O projeto foi migrado do repositório callsync-spy para cá, com o histórico.
+- O projeto foi migrado de outro repositório para cá, com o histórico.
 - 26 CHECKs revisados; situação: 9 de 38 critérios cumpridos (os G0 de lint), 29 não cumpridos, 0 abandonados.
 - Pendência 1 (norma de cada dimensão da cesta) concluída nas emendas E1 a E14. Falta: (a) decidir se lazer e cultura entram na cesta como lista normativa revisada por mim (opção B) ou ficam fora (opção A); (b) o rascunho da lista de Outros, que eu reviso numa tabela do Doc antes do preço (critério leaf-1.1.2:G3).
 - Pendência 3 (região de custo mediano na China e nos EUA) ainda não foi discutida.

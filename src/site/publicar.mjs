@@ -12,6 +12,10 @@ import { gerarQuestionario } from "./questionario.mjs";
 import { gerarMetodo } from "./metodo.mjs";
 import { gerarCidades } from "../cidades/pagina.mjs";
 
+// O rodapé do site público: a licença (E148) e onde estão os dados e o código.
+const REPO = "https://github.com/andredenofrio/trabalhar-no-mundo";
+const RODAPE = `<footer class="licenca" style="padding:18px clamp(16px,3vw,56px) 40px;font-size:.88rem;line-height:1.5">Use e mude à vontade: textos e tabelas em <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br">CC BY-SA 4.0</a>, código em GPL 3. Se publicar a sua versão, diga de onde veio e deixe-a aberta. <a href="${REPO}">Todos os dados e contas estão no repositório</a>.</footer>`;
+
 // A página gerada vem sem doctype, html, head e body (contrato da página publicada como Artifact); aqui ela ganha o
 // documento inteiro, com o mesmo reset que o Artifact põe em volta.
 export function documento(pagina) {
@@ -26,7 +30,7 @@ export function documento(pagina) {
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 ${cabeca}
 </head>
-<body>${corpo}</body>
+<body>${corpo}${RODAPE}</body>
 </html>
 `;
 }

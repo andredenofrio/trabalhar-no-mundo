@@ -144,7 +144,7 @@ function listasDoLugar(ctx, L) {
     const p = porFonte.get(r.fonte_id.split(";")[0]);
     const f = ctx.fator(L.pais, p?.consultado_em || "");
     if (!Number.isFinite(f.fator)) { ctx.falta(L, r.familia, r.item, `${r.requisito}: ${f.aviso}`); continue; }
-    // E49: na coleta nacional da semana de Black Friday, o preço de promoção traz o de tabela na observação.
+    // E49: na coleta nacional de 12/11/2026, em promoção, o preço de promoção traz o de tabela na observação.
     const promo = r.fonte_id.split(";").some((id) => id.startsWith("cesta-br-nacional-") && /(?:^|[;.] )(?:Tabela|Preço de tabela exibido) R\$/.test(porFonte.get(id)?.observacao || "")) ? "preço de promoção, provisório (E49)" : "";
     out.push(linha(L, r.familia, r.item, {
       requisito: r.requisito, quantidade: Number(r.quantidade), unidade: r.unidade,

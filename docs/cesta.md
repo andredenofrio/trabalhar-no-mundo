@@ -64,7 +64,7 @@ Coleta pela internet, com o lugar do meio de cada país como modelo (Capivari, T
 - **Preço (E41):** os bens têm um preço por país (`preco_por = pais`). Os serviços têm o preço de cada cidade (`preco_por = cidade`). Os preços coletados ficam em `data/precos_cesta.csv`, com loja, link, data e tipo de dado.
 - **Item em partes:** no corte de cabelo, vale a média de mulher, homem e criança. Nos outros itens, as partes se somam, como entrada mais lanche. Se uma parte faltar, o item fica de fora como parcial, e não pela metade.
 - **Serviço que não existe no lugar:** fica registrado como indisponível, com a distância até o mais perto. Isso entra na regra de acesso efetivo da E15.
-- **Black Friday no Brasil (E49):** a coleta nacional do Brasil caiu na semana de Black Friday. Em 108 itens, o preço usado é o de promoção, provisório, com o preço de tabela em `observacao`; esses itens são recotados quando a promoção acabar.
+- **Preço de promoção no Brasil (E49):** a coleta nacional do Brasil foi em 12/11/2026, no mês da Black Friday. Em 108 itens, o preço usado é o de promoção, provisório, com o preço de tabela em `observacao`; esses itens são recotados quando a promoção acabar.
 - **Revisão:** o André revisa as listas no fim, antes da publicação (E30, critério GATES:R5).
 
 ## Limites a levar para a página de método

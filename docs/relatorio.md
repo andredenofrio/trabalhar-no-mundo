@@ -1,6 +1,6 @@
 # Relatório final da fase 1
 
-Quantas horas de trabalho por mês uma família precisa para pagar uma vida digna em 15 lugares do Brasil, da China e dos EUA, em 2025. Todos os números saem de `node src/build.mjs` (tabelas `out/dlh.csv`, `out/validation.csv` e `out/ppp_audit.csv`) e do painel em `data/dwi.csv`; são contas do WWF (tipo `conta_propria`) sobre os preços, salários e impostos do inventário, cada um com fonte, data e tipo de dado em `data/`. Remedidos em 19/11/2026; o aluguel do Brasil e as linhas de Itacoatiara, Bom Jardim e Tancheng, em 21/12/2026 (E122, E123, E129 e E130); as horas e a ida ao trabalho, sem as férias pagas (E135), e o salário-família, o abono do PIS (E139) e o terço de férias contado uma vez só (E141), no mesmo dia.
+Quantas horas de trabalho por mês uma família precisa para pagar uma vida digna em 18 lugares do Brasil, da China e dos EUA, em 2025. Todos os números saem de `npm run refazer` (tabelas `out/dlh.csv`, `out/validation.csv` e `out/ppp_audit.csv`) e do painel em `data/dwi.csv`; são contas do WWF (tipo `conta_propria`) sobre os preços, salários e impostos do inventário, cada um com fonte, data e tipo de dado em `data/`. Remedidos em 19/11/2026; o aluguel do Brasil e as linhas de Itacoatiara, Bom Jardim e Tancheng, em 21/12/2026 (E122, E123, E129 e E130); as horas e a ida ao trabalho, sem as férias pagas (E135), e o salário-família, o abono do PIS (E139) e o terço de férias contado uma vez só (E141), no mesmo dia.
 
 ## O que se mede
 
@@ -18,16 +18,19 @@ Família com 2 adultos e 2 crianças, horas por mês somadas pelos trabalhadores
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | São Paulo | 514 | 583 | 517 | 281 | 148% | −3.037 reais |
 | Belo Horizonte | 480 | 534 | 483 | 268 | 138% | −2.442 reais |
+| Palhoça | 482 | 534 | 487 | 249 | 139% | −2.196 reais |
 | Capivari (mediano) | 352 | 424 | 357 | 148 | 101% | −73 reais |
 | Itacoatiara | 581 | 654 | 586 | 263 | 167% | −2.793 reais |
 | Bom Jardim | 532 | 580 | 537 | 248 | 153% | −2.215 reais |
 | Xangai | 370 | 383 | 388 | 170 | 91% | 1.859 yuan |
 | Hangzhou | 302 | 332 | 319 | 132 | 74% | 5.049 yuan |
+| Lishui | 234 | 266 | 255 | 90 | 58% | 7.353 yuan |
 | Zhengzhou (mediano) | 275 | 308 | 294 | 100 | 68% | 4.180 yuan |
 | Hengshui | 309 | 355 | 331 | 108 | 76% | 2.519 yuan |
 | Tancheng | 342 | 413 | 364 | 123 | 84% | 1.394 yuan |
 | Nova York | 233 | 283 | 201 | 149 | 67% | 3.363 dólares |
 | Hennepin County (Minneapolis) | 160 | 217 | 140 | 85 | 46% | 5.717 dólares |
+| Butler County | 155 | 195 | 140 | 85 | 44% | 5.548 dólares |
 | Tarrant County (Fort Worth, mediano) | 175 | 211 | 151 | 104 | 50% | 4.477 dólares |
 | Jefferson County (Beaumont) | 179 | 208 | 146 | 93 | 51% | 3.774 dólares |
 | Fountain County | 201 | 258 | 163 | 123 | 58% | 3.157 dólares |
@@ -43,6 +46,10 @@ Família com 2 adultos e 2 crianças, horas por mês somadas pelos trabalhadores
 7. **A PPC esconderia a ordem real do esforço** (`out/ppp_audit.csv`, E88): em dólares, pelo câmbio ou pela PPC do FMI, a cesta é mais cara nos EUA (4.514), depois na China (1.432 pelo câmbio, 3.029 pela PPC) e no Brasil (1.175 e 2.571); em horas, a ordem se inverte (352, 275 e 175). A cesta do WWF custa no Brasil 43,0% menos do que a PPC indica, e na China 32,9% menos, em relação aos EUA. O que difere entre as fontes: a PPC do FMI é de base PIB e mede a cesta média de consumo; a do WWF é uma cesta de necessidades, com casa comprada e saúde e escola pagas do bolso só onde não há serviço público.
 8. **O painel aponta na mesma direção das horas, com medidas mais distantes entre si** (`data/dwi.csv`): horas trabalhadas por ano de 1.994 no Brasil, 2.328 na China e 1.789 nos EUA (2023); Gini de 0,503, 0,361 e 0,418; 23,7%, 12,2% e 4,5% da população sem dinheiro para uma dieta saudável (2024). O Gini é do ano da pesquisa de cada país (2022 na China) e, na China, mede renda ou consumo conforme a base do Banco Mundial, por isso fica marcado como medida parecida; o deslocamento casa e trabalho ficou sem medida igual para os três países inteiros; por cidade, em 15 das 18, está na página das horas, fora das horas necessárias (E133).
 
+## As cidades de renda média-alta
+
+Palhoça, Lishui e Butler County entraram em 20/12/2026 (E108), para o estudo servir à cidade onde ele nasceu. São lugares em que uns 7 em cada 10 habitantes do país vivem em lugar de renda menor. Pelo casal com 2 salários, sem creche, são 482, 234 e 155 horas: a mesma ordem das outras faixas. Três cuidados: o salário das empresas privadas de Lishui é o da província e pode estar alto, a creche de Butler é provisória, e as duas primeiras ainda não têm salário digno para comparar: o de Santa Catarina existe, mas pede cadastro e não foi baixado, e o de Lishui não foi achado. As conclusões acima foram escritas para os outros 15 lugares e conferidas com os números de hoje.
+
 ## Limites e incertezas
 
 Cada limite, com o efeito provável no resultado. A lista inteira está no PRD; aqui ficam os que mais mexem nos números acima.
@@ -53,7 +60,7 @@ Cada limite, com o efeito provável no resultado. A lista inteira está no PRD; 
 - **Salário-família e abono do PIS pelo limite de renda (E139):** a conta usa o salário do meio, então cada um entra inteiro ou não entra. O abono decide se a conta de Capivari chega perto de fechar: com ele, o básico leva 101% da renda; sem ele, levaria 106%. A conta supõe 12 meses trabalhados e 5 anos de cadastro no PIS.
 - **As horas do ano descontam as férias a que a pessoa tem direito, não as de fato tiradas (E135):** 6,4% no Brasil, 4,2% nos EUA e 3,8% na China. Na China se tiram menos dias (6,29, contra 10 de direito), então as horas de lá saem um pouco baixas. As pesquisas domiciliares contam férias de menos e não servem para isso.
 - **A prestação da casa descontada a inflação supõe que o salário acompanha a inflação por 30 anos (E70):** se o salário crescer menos, a casa pesa mais do que o número mostra.
-- **Quatro níveis de renda, não cinco, no Brasil e nos EUA (E86):** os lugares pobre e rural têm quase a mesma renda, e Belo Horizonte fica só 1,3% acima de São Paulo.
+- **Menos níveis de renda que lugares (E86):** no Brasil e nos EUA, o lugar pobre e o rural têm quase a mesma renda, e Belo Horizonte fica só 1,3% acima de São Paulo. Dos seis lugares de cada país, sobram na prática quatro níveis no Brasil e cinco nos EUA.
 - **A auditoria da PPC usa a PPC de base PIB do FMI (E89):** a de consumo das famílias e a por tipo de gasto do Banco Mundial não abriram, e o tamanho dessa diferença não foi medido; perto da distância da H1 (−43,0% no Brasil e −32,9% na China), ela dificilmente inverte a direção.
 - **Comparação com Anker e MIT por valores brutos:** no Brasil, o WWF vai a bruto pela regra completa do INSS, do imposto e dos benefícios; na China e nos EUA, pelos descontos do salário de hoje. Quando a fonte não diz se o valor é bruto ou líquido (Jornal da USP, GLWC em Minas Gerais), a diferença pode estar inflada.
 - **Dados oficiais dos três governos não têm auditoria independente**, e a fase 1 não mede patrimônio, satisfação com a vida nem liberdades no trabalho.
@@ -61,10 +68,8 @@ Cada limite, com o efeito provável no resultado. A lista inteira está no PRD; 
 ## Como refazer
 
 ```
-node src/salarios/salarios.mjs
-node src/cesta/build.mjs
-node src/build.mjs
-node tools/check.mjs repro
+npm run refazer
+npm run conferir
 ```
 
 O dicionário de todas as colunas está em `data/dictionary.csv`; a estrutura das tabelas, em `docs/estrutura-dados.md`; o método, em `docs/metodologia.md`.

@@ -143,6 +143,21 @@ for (const h of ["cidade/BR-MEDALTA/CN-MEDALTA", "cidade/US-RURAL/CN-POBRE", "ci
   for (const j of await pg.evaluate(() => [...document.querySelectorAll(".d:not([hidden]) .i")].map((i) => { i.click(); const x = document.getElementById("x-item"), r = [i.getAttribute("aria-label"), x.matches(":popover-open"), x.scrollWidth <= x.clientWidth, /undefined|NaN|null/.test(x.innerText)]; x.hidePopover(); return r; }))) { janelas++; ok(j[1] && j[2] && !j[3], h + " janela " + j.join(" ")); }
 }
 
+// o "i" da saúde diz o que cada país conta e quem fica de fora, e a faixa das seis cidades é a da conta (E149)
+for (const g of ["f", "a"]) {
+  await abre("cidade/BR-MEDALTA/US-MEDALTA"); await pg.evaluate((g) => document.getElementById("quem-" + g).click(), g);
+  const t = await pg.evaluate(() => { const x = document.getElementById("x-item"); document.querySelector('.d:not([hidden]) .i[data-i="saude"]').click(); const s = x.innerText; x.hidePopover(); return s; });
+  const faixa = (p) => { const h = cidades.filter((l) => l.pais === p).map((l) => { const r = espera(l, g, 1); return r.horas.saude / r.quem; }); return `de ${n0(Math.min(...h))} a ${n0(Math.max(...h))} horas`; };
+  ok(/pelo SUS/.test(t) && /plano de saúde pelo emprego/.test(t) && /Fica de fora quem não tem plano/.test(t), `saúde ${g}: o que cada país conta: ${t}`);
+  for (const p of ["BR", "CN", "US"]) ok(t.includes(faixa(p)), `saúde ${g}: falta "${faixa(p)}" de ${p}`);
+  // o que a releitura independente pediu: a idade do gasto do Brasil, a ajuda para comprar plano, os valores publicados e o seguro das crianças na China
+  ok(/30 a 39 anos/.test(t) && /com os salários do estudo/.test(t) && /ajuda do governo federal/.test(t) && (g === "f" ? /26\.993.*6\.850/ : /9\.325.*1\.440/).test(t), `saúde ${g}: ressalvas do Brasil e dos EUA: ${t}`);
+  await abre("cidade/CN-MEDALTA/BR-MEDALTA"); await pg.evaluate((g) => document.getElementById("quem-" + g).click(), g);
+  const c = await pg.evaluate(() => { const x = document.getElementById("x-item"); document.querySelector('.d:not([hidden]) .i[data-i="saude"]').click(); const s = x.innerText; x.hidePopover(); return s; });
+  ok(/quem não tem emprego formal, que usa outro seguro público/.test(c) && /seguro das crianças/.test(c) === (g === "f"), `saúde ${g}: ressalvas da China: ${c}`);
+}
+await pg.evaluate(() => document.getElementById("quem-f").click());
+
 // voltar não desfaz a escolha da casa, nos dois sentidos, e um endereço sem marca abre no aluguel
 for (const [antes, depois] of [[2, 1], [1, 2], [0, 1]]) {
   await pg.goto(U + "metodo.html"); await pg.goto(U + "index.html"); await pg.click("#l-BR-MEDALTA"); await pg.click("#casa-" + antes); await pg.click("#b-par"); await pg.click("#casa-" + depois); await pg.goBack(); await pg.waitForTimeout(80);

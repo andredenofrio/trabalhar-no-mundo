@@ -1,11 +1,16 @@
 {
-  "name": "dwwf",
+  "name": "trabalhar-no-mundo",
   "version": "0.1.0",
   "private": true,
   "description": "Horas de trabalho para uma vida digna no Brasil, na China e nos EUA.",
+  "license": "GPL-3.0-only",
   "type": "module",
   "scripts": {
-    "status": "node tools/unlazy/scripts/gate-check.mjs --root . --status .unlazy/dwwf-f1/GATES.md .unlazy/dwwf-f1/gates/*.md"
+    "refazer": "node src/salarios/salarios.mjs && node src/cesta/build.mjs && node src/salarios/salarios.mjs && node src/cesta/build.mjs && node src/build.mjs && node src/familias/build.mjs && node src/site/metodo.mjs && node src/site/questionario.mjs && node src/alavancas/pagina.mjs && node src/cidades/pagina.mjs && node src/site/publicar.mjs",
+    "testar": "node --test \"src/**/*.test.mjs\"",
+    "conferir": "node tools/check.mjs inputs && node tools/check.mjs basket && node tools/check.mjs wages && node tools/check.mjs dlh && node tools/check.mjs validation && node tools/check.mjs dwi && node tools/check.mjs ppp && node tools/check.mjs dictionary && node tools/check.mjs fontes-lugar && node tools/check.mjs familias-cesta && node tools/check.mjs familias-salarios && node tools/check.mjs familias-horas && node tools/check.mjs repro && node tools/check.mjs site && node tools/check.mjs faq && node tools/check.mjs enquadramento",
+    "conferir-telas": "node tools/check.mjs layout && node src/cidades/confere-tela.mjs && node src/cidades/confere-salario.mjs",
+    "status": "node tools/unlazy/scripts/gate-check.mjs --status --root . --scope dwwf-f1"
   },
   "devDependencies": {
     "playwright": "1.63.0"

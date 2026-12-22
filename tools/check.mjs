@@ -74,7 +74,7 @@ const COLS = {
   buscas: ["indicador", "pais", "lugar", "link", "idioma", "por_que", "resultado", "formato", "fonte_id", "data"],
   lugares: ["lugar", "pais", "tipo", "nome", "unidade_geografica", "variavel_ordenacao", "valor_ordenacao", "percentil", "populacao", "ano", "fonte_id", "por_que", "referencias"],
 };
-const ACESSOS = ["terminal", "navegador", "arquivo"];
+const ACESSOS = ["terminal", "navegador", "arquivo", "campo"]; // campo: visto na loja, com a foto em data/brutos/campo/ (E148)
 const TIPOS_FONTE = ["oficial", "terceiros", "imprensa"];
 const COMPARA = ["mesma", "parecida", "diferente"];
 const SITU_IP = ["encontrado", "nao_localizado", "indisponivel"];
@@ -459,8 +459,9 @@ function site() {
   const mh = fs.readFileSync(m, "utf8"), qh = fs.readFileSync(q, "utf8"), ch = fs.readFileSync(cid, "utf8");
   // C14 (emenda E21): nomes públicos WWF, LHM e WIM, sem o sobrenome; "científico" só depois da revisão externa.
   const proibidos = [[/Den[oó]frio/i, "Denófrio"], [/\bDWWF\b/, "DWWF"], [/\bDLH\b/, "DLH"], [/\bDWI\b/, "DWI"], [/cient[ií]fic/i, "científico"]];
+  // O endereço do repositório, que é a fonte das fotos de etiqueta (E148), leva o nome do usuário e não conta.
   for (const [f, h] of [["metodo.html", mh], ["questionario.html", qh], ["cidades.html", ch]])
-    for (const [re, termo] of proibidos) if (re.test(h)) fail(`site: ${f} usa "${termo}" (C14: nomes públicos WWF, LHM e WIM, sem o sobrenome; "científico" só depois da revisão externa)`);
+    for (const [re, termo] of proibidos) if (re.test(h.split("github.com/andredenofrio/").join("github.com/"))) fail(`site: ${f} usa "${termo}" (C14: nomes públicos WWF, LHM e WIM, sem o sobrenome; "científico" só depois da revisão externa)`);
   for (const nome of ["WWF", "LHM", "WIM"]) if (!new RegExp(`\\b${nome}\\b`).test(mh)) fail(`site: método não cita ${nome} (C14)`);
   for (const id of ["objetivo", "formulas", "cesta", "regioes", "resultados", "painel", "ppc", "fontes", "limites", "faq"]) if (!mh.includes(`id="${id}"`)) fail(`site: método sem a seção #${id}`);
   // E126, E127: o mesmo menu nas três páginas, e cada entrada leva a uma página que existe.

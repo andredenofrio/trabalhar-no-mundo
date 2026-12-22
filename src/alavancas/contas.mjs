@@ -158,6 +158,6 @@ function contar(root) {
 // O abono do PIS está na conta (E139), e nem todo mundo recebe: quanto as horas e a parte da renda crescem para o casal sem ele (E143).
 export function foraDoAbono(P) {
   const liq = Number(P.salario.salario_mensal_liquido), ganha = P.rendaBruta / 2, b = beneficiosBR(ganha, 2);
-  if (!(b.abono > 0) || b.salarioFamilia || !(ABONO_PIS.limite - ganha < 200)) throw new Error("alavancas: Palhoça devia receber só o abono e ficar perto do limite dele");
+  if (!(b.abono > 0) || b.salarioFamilia || !(ABONO_PIS.limite - ganha < 200)) throw new Error("alavancas: Palhoça devia receber só o abono do PIS e ficar perto do limite dele; reescreva o quadro do abono em src/alavancas/historia.mjs e em src/alavancas/pagina.mjs e ajuste esta trava");
   return { fator: liq / (liq - b.abono / 12), ganha, valor: ABONO_PIS.valor, limite: ABONO_PIS.limite };
 }

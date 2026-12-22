@@ -1,5 +1,5 @@
 preparação: projeto em dwwf/, skill unlazy em ~/.claude/skills/unlazy, Playwright 1.63.0; lint OK em 13 ledgers; 26 CHECKs do repositório revisados e aprovados; met 9/37 (os 9 G0)
-rede: ambiente pessoal callsync-spy com acesso irrestrito, aprovado pelo André; bloqueios de robô em gov.br, IBGE, BVS, BLS e data.stats.gov.cn viram a pendência 9 do PRD
+rede: ambiente pessoal com acesso irrestrito, aprovado pelo André; bloqueios de robô em gov.br, IBGE, BVS, BLS e data.stats.gov.cn viram a pendência 9 do PRD
 Stop hook instalado com OK do André: .claude/settings.local.json da raiz (fora do git) chama tools/stop-hook-dwwf.mjs, que aponta para dwwf/; testado (bloqueia com 28 abertos) e --uninstall testado numa cópia
 emenda E1 (contrato rev 3): norma da comida = opção C (piso comum da cesta da FAO + composição nacional + preço da cidade; cenários A e B), decidida pelo André; registrada na aba Metodologia do Doc, em docs/metodologia.md, no PRD.md e no PLAN.md (C18 rev 3, C21 nova)
 emenda E2 (contrato rev 4): família de referência com crianças de 2 e 8 anos, decidida pelo André; registrada no Doc (aba Metodologia e aba principal), docs/metodologia.md, PRD.md e PLAN.md (C22 nova)
@@ -16,7 +16,7 @@ emenda E12 (contrato rev 14): comunicação = celular 4G por adulto + banda larg
 emenda E13 (contrato rev 15): outros = lista normativa com quantidade e vida útil; critério de entrada em aberto
 emenda E14 (contrato rev 16): critério da lista de Outros (maioria possui; rascunho revisado pelo André); novo gate manual leaf-1.1.2:G3; pendência 1 concluída; status: 38 critérios, 9 cumpridos, 29 não cumpridos, 0 abandonados
 mod progresso-unlazy criado a pedido do André (painel com barras indentadas projeto > etapas > tarefas, expandir e recolher, lido do pipeline e de $.agent.list); validado, 4 testes passando, leitura conferida contra o gate-check (9/38); cópia em tools/progresso-unlazy
-migração: projeto movido de callsync-spy/dwwf para o repositório trabalhonomundo (público, a pedido do André), com o histórico; conferido arquivo a arquivo (75 arquivos idênticos, nenhum do app callsync); 26 CHECKs reaprovados no caminho novo; status 9/38; Stop hook e mod apontados para cá
+migração: projeto movido de outro repositório para o repositório trabalhonomundo (público, a pedido do André), com o histórico; conferido arquivo a arquivo (75 arquivos idênticos, nenhum de outro aplicativo); 26 CHECKs reaprovados no caminho novo; status 9/38; Stop hook e mod apontados para cá
 prompt de migração para sessão nova em docs/prompt-nova-sessao.md, começando pela auditoria do mod progresso-unlazy; cesta (lazer e cultura) e pendência 3 ficam para depois da auditoria
 preparação nesta máquina (Windows, VS Code): clone em D:\Projetos\Pessoal\Trabalho no mundo; skill unlazy copiada; npm ci e Chromium do Playwright; lint OK em 13 ledgers; 26 CHECKs revisados e aprovados (G0 com --reverify); tools/check.mjs corrigido para caminhos do Windows; Stop hook instalado com --scope dwwf-f1, sem tools/stop-hook-dwwf.mjs; claude 2.1.280 -> 2.1.322; status 9/38
 auditoria do mod progresso-unlazy (tools/progresso-unlazy/AUDITORIA-GATES.md): 23 cumpridos, 0 não cumpridos, 1 abandonado (D1, app Desktop, que o André deixou de usar); painel visto pelo André no terminal do VS Code e no chat da extensão 2.1.322; defeitos corrigidos com teste: data dos ledgers em gates/ e testes com caminhos do Windows; status do pipeline 9/38
@@ -304,3 +304,10 @@ emenda E141: terço de férias contado uma vez só, sobre achado da releitura da
 1.5.10: reserva liberada; arquivos devolvidos à sessão das cidades
 emendas E142 a E145: página das horas na tela inteira, abono do PIS dito onde entra, salário que se troca e o que fecha a conta, página das horas na entrada do site; releitura em andamento
 1.5.8 VERIFIED: 8 de 8; emenda E146; página das horas publicada como entrada do site, igual a deploy/; falta o commit, que espera o André
+emendas E139 e E141: PRD atualizado no projeto e no Claude Docs com o sim do dono; hora de Capivari corrigida na aba Metodologia (352)
+1.5.6 VERIFIED: 4 de 4, com a aprovação do André; commit 47204ba enviado ao repositório público
+1.5.3 em andamento: reserva e IN-FLIGHT
+emenda E147: guia, pendências, pesquisas e comandos curtos; clone limpo refeito em 60 s sem diferença; leitura por quem não conhece o projeto em andamento
+emenda E148: licença CC BY-SA 4.0 e GPL 3; duas leituras independentes do guia registradas; clone limpo refeito sem diferença; espera o André: commit, publicação e destino do site e do banco
+emenda E149: o "i" da Saúde diz o que a conta supõe em cada país e quem fica de fora; releitura independente em andamento
+E149 conferida: 6 pontos da releitura independente corrigidos no "i" da Saúde; 1.5.8 reverificada inteira; falta o sim do André para commit e publicação
